@@ -21,12 +21,13 @@ ATTRIBUTION = {
     "ar": (
         "نص السنكسار من قاعدة بيانات مشروع "
         '<a href="https://github.com/pierresaid/katameros-api">katameros-api</a> '
-        "(رخصة MIT)، منقول كما هو."
+        "(رخصة MIT على الكود)، والأصل التقليدي للسنكسار القبطي، ومنقول كما هو."
     ),
     "en": (
         "The Synaxarium text comes from the "
         '<a href="https://github.com/pierresaid/katameros-api">katameros-api</a> '
-        "project (MIT licence), reproduced as published."
+        "project's database (MIT covers its code); the text itself is the traditional "
+        "Coptic Synaxarium, reproduced as published."
     ),
 }
 

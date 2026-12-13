@@ -22,13 +22,12 @@ the upstream Katameros database, which is published under the MIT licence.
 * book names, and the section, sub-section and reading titles and
   introductions in Arabic and English;
 * feast and fast names in both languages;
-* the Synaxarium titles for both languages;
+* the Synaxarium in full, body text included, for both languages;
 * the versification offsets used when an edition numbers Psalms differently.
 
 ## What it leaves out
 
 * the other ten Bibles, so the file stays small;
-* the Synaxarium body text (only titles ship);
 * the C# API itself, which we reimplemented in Python.
 
 ## Refreshing it

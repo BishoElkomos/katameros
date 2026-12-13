@@ -26,8 +26,8 @@
     items.slice(0, 40).forEach(function (row) {
       var li = document.createElement('li');
       var a = document.createElement('a');
-      a.href = base + '/' + row.d;
-      a.textContent = row.d + ' — ' + row.c + (row.t ? ' — ' + row.t : '');
+      a.href = row.u ? row.u : base + '/' + row.d;
+      a.textContent = (row.d ? row.d + ' — ' : '') + row.c + (row.t ? ' — ' + row.t : '');
       li.appendChild(a);
       list.appendChild(li);
     });
@@ -42,7 +42,8 @@
     render(rows.filter(function (row) {
       return normalise(row.d).indexOf(q) >= 0 ||
              normalise(row.c).indexOf(q) >= 0 ||
-             normalise(row.t).indexOf(q) >= 0;
+             normalise(row.t).indexOf(q) >= 0 ||
+             normalise(row.x).indexOf(q) >= 0;
     }));
   }
 

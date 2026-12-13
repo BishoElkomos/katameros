@@ -48,6 +48,38 @@ def _write_file(root: str, relative: str, text: str) -> None:
         handle.write(text)
 
 
+def synaxarion_search_rows(snapshot, lang: str) -> list:
+    """One search row per Coptic day, carrying a slice of the day's text."""
+    from . import synaxarion as syn
+
+    rows = []
+    table = snapshot.synaxarium.get(syn.LANG_KEY[lang], {})
+    for key in table:
+        month_text, _, day_text = key.partition(".")
+        try:
+            month, day = int(month_text), int(day_text)
+        except ValueError:
+            continue
+        entries = syn.entries(snapshot, month, day, lang)
+        if not entries:
+            continue
+        body = " ".join(entry["text"] for entry in entries)
+        rows.append(
+            {
+                "d": "",
+                "c": "%d %s" % (day, cal.month_name(month, lang)),
+                "t": syn.day_title(month, day, lang),
+                "x": body[:280],
+                "u": (
+                    "/synaxarion/%d/%d" % (month, day)
+                    if lang == "ar"
+                    else "/en/synaxarion/%d/%d" % (month, day)
+                ),
+            }
+        )
+    return rows
+
+
 def build(args) -> int:
     started = time.time()
     snapshot = Snapshot(args.data)
@@ -108,7 +140,11 @@ def build(args) -> int:
             path, page = render.synaxarion_page(snapshot, month_number, day_number, lang, args.base)
             _write_file(out, path.lstrip("/") + ".html", page)
             count += 1
-        _write_file(out, "days-%s.json" % lang, render.search_index_json(index, lang))
+        _write_file(
+            out,
+            "days-%s.json" % lang,
+            render.search_index_json(index, lang, synaxarion_search_rows(snapshot, lang)),
+        )
 
 
     sitemap_pairs = pairs + [

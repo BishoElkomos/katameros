@@ -894,8 +894,9 @@ def sitemap_xml(pairs, base: str) -> str:
     return "\n".join(lines) + "\n"
 
 
-def search_index_json(index: dict, lang: str) -> str:
-    rows = []
+def search_index_json(index: dict, lang: str, synaxarion_rows=None) -> str:
+    """The search index: every day, plus the Synaxarium entries if given."""
+    rows = list(synaxarion_rows or [])
     for day in sorted(index):
         info = index[day]
         rows.append(
