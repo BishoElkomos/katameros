@@ -933,8 +933,7 @@ def bible_chapter_page(book_id: str, number: int, lang: str, base: str) -> tuple
     return path, shell(
         lang,
         path,
-        "%s %s | %s | القطمارس"
-        % (item["name_ar"], digits(str(number), lang), SITE_NAME[lang]),
+        "%s %s | الكتاب المقدس | القطمارس" % (item["name_ar"], digits(str(number), lang)),
         "%s %s من %s بالتشكيل الكامل." % (label, digits(str(number), lang), item["name_ar"]),
         "".join(body),
         base,
