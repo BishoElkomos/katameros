@@ -26,6 +26,7 @@ import os
 import re
 
 from . import agpeya as agp
+from . import bible as bib
 from . import calendar as cal
 from . import programme
 from . import readings as rd
@@ -75,6 +76,7 @@ NAV = {
         ("/occasions", "الأعياد والأصوام"),
         ("/synaxarion", "السنكسار"),
         ("/agpeya", "الأجبية"),
+        ("/bible", "الكتاب المقدس"),
         ("/search", "بحث"),
     ],
     "en": [
@@ -273,9 +275,20 @@ def shell(
 def _render_reading(reading: dict, lang: str, show_text: bool) -> str:
     parts = []
     for passage in reading["passages"]:
+        # The book name opens the chapter in the Bible section, so a reader can
+        # go on reading where the lection stops.
+        book_name = esc(passage["book_name"])
+        if lang == "ar":
+            entry = bib.for_upstream(passage["book"])
+            if entry and 1 <= passage["chapter"] <= len(entry["chapters"]):
+                book_name = '<a href="/bible/%s/%d">%s</a>' % (
+                    entry["id"],
+                    passage["chapter"],
+                    book_name,
+                )
         parts.append(
             '<div class="passage"><p class="ref">%s <span dir="ltr">%s</span></p>'
-            % (esc(passage["book_name"]), esc(reading_ref_label(passage, lang)))
+            % (book_name, esc(reading_ref_label(passage, lang)))
         )
         if show_text and passage["verses"]:
             verses = " ".join(
@@ -805,12 +818,135 @@ def agpeya_page(slug: str, lang: str, base: str) -> tuple[str, str]:
     )
 
 
+# --------------------------------------------------------------------------- #
+# the Bible section
+# --------------------------------------------------------------------------- #
+def bible_index_page(lang: str, base: str) -> tuple[str, str]:
+    """Every book the site carries, in three groups."""
+    body = ['<section class="page-head">']
+    body.append('<p class="eyebrow">القطمارس</p>')
+    body.append("<h1>الكتاب المقدس</h1>")
+    body.append(
+        '<p class="lead">النص الكامل بالتشكيل، %s سفرًا. القراءات في صفحات الأيام '
+        "مأخوذة من هذا النص نفسه.</p>" % digits(str(len(bib.books())), lang)
+    )
+    body.append("</section>")
+    for group in ("old", "new", "deut"):
+        items = bib.books(group)
+        if not items:
+            continue
+        body.append('<section class="browse">')
+        body.append("<h2>%s</h2>" % esc(bib.GROUPS[group]))
+        if group in bib.GROUP_NOTE:
+            body.append('<p class="note">%s</p>' % esc(bib.GROUP_NOTE[group]))
+        body.append('<ul class="months">')
+        for item in items:
+            body.append(
+                '<li><a href="/bible/%s"><b>%s</b><span>%s إصحاح</span></a></li>'
+                % (item["id"], esc(item["name_ar"]), digits(str(len(item["chapters"])), lang))
+            )
+        body.append("</ul>")
+        body.append("</section>")
+    path = "/bible"
+    return path, shell(
+        lang,
+        path,
+        "الكتاب المقدس | القطمارس",
+        "الكتاب المقدس كاملًا بالتشكيل: العهد القديم والعهد الجديد والأسفار القانونية الثانية.",
+        "".join(body),
+        base,
+    )
+
+
+def bible_book_page(book_id: str, lang: str, base: str) -> tuple[str, str]:
+    """One book: its chapters, and nothing else, so the page stays light."""
+    item = bib.book(book_id)
+    if item is None:
+        return "/bible", ""
+    chapters = item["chapters"]
+    label = "المزمور" if item["id"] == "psalms" else "الإصحاح"
+    body = ['<section class="page-head">']
+    body.append(
+        '<p class="eyebrow"><a href="/bible">الكتاب المقدس</a> · %s</p>'
+        % esc(bib.GROUPS[item["group"]])
+    )
+    body.append("<h1>%s</h1>" % esc(item["name_ar"]))
+    body.append(
+        '<p class="summary">%s %s · %s آية</p>'
+        % (
+            digits(str(len(chapters)), lang),
+            "مزمورًا" if item["id"] == "psalms" else "إصحاحًا",
+            digits(str(sum(len(chapter) for chapter in chapters)), lang),
+        )
+    )
+    body.append("</section>")
+    body.append('<ul class="months">')
+    for number in range(1, len(chapters) + 1):
+        body.append(
+            '<li><a href="/bible/%s/%d"><b>%s %s</b></a></li>'
+            % (item["id"], number, label, digits(str(number), lang))
+        )
+    body.append("</ul>")
+    path = "/bible/%s" % book_id
+    return path, shell(
+        lang,
+        path,
+        "%s | الكتاب المقدس | القطمارس" % item["name_ar"],
+        "%s كاملًا بالتشكيل، %s إصحاحًا." % (item["name_ar"], digits(str(len(chapters)), lang)),
+        "".join(body),
+        base,
+    )
+
+
+def bible_chapter_page(book_id: str, number: int, lang: str, base: str) -> tuple[str, str]:
+    """One chapter, with the neighbours one tap away."""
+    item = bib.book(book_id)
+    if item is None or not 1 <= number <= len(item["chapters"]):
+        return "/bible", ""
+    verses = bib.chapter(book_id, number)
+    label = "المزمور" if item["id"] == "psalms" else "الإصحاح"
+    body = ['<article class="bible">']
+    body.append('<section class="page-head">')
+    body.append(
+        '<p class="eyebrow"><a href="/bible">الكتاب المقدس</a> · '
+        '<a href="/bible/%s">%s</a></p>' % (item["id"], esc(item["name_ar"]))
+    )
+    body.append("<h1>%s %s</h1>" % (label, digits(str(number), lang)))
+    body.append("</section>")
+    nav = ['<nav class="chapnav" aria-label="التنقل بين الإصحاحات">']
+    if number > 1:
+        nav.append('<a href="/bible/%s/%d">→ %s السابق</a>' % (item["id"], number - 1, label))
+    nav.append('<a href="/bible/%s">كل الإصحاحات</a>' % item["id"])
+    if number < len(item["chapters"]):
+        nav.append('<a href="/bible/%s/%d">%s التالي ←</a>' % (item["id"], number + 1, label))
+    nav.append("</nav>")
+    body.append("".join(nav))
+    rendered = " ".join(
+        '<span class="v"><i>%s</i> %s</span>' % (esc(digits(str(verse), lang)), esc(text))
+        for verse, text in verses
+        if text
+    )
+    body.append('<p class="text">%s</p>' % rendered)
+    body.append("".join(nav))
+    body.append("</article>")
+    path = "/bible/%s/%d" % (book_id, number)
+    return path, shell(
+        lang,
+        path,
+        "%s %s | %s | القطمارس"
+        % (item["name_ar"], digits(str(number), lang), SITE_NAME[lang]),
+        "%s %s من %s بالتشكيل الكامل." % (label, digits(str(number), lang), item["name_ar"]),
+        "".join(body),
+        base,
+    )
+
+
 def rights_page(lang: str, base: str) -> tuple[str, str]:
     """What is the author's work here, and what belongs to someone else."""
     if lang == "ar":
         rows = [
             ("المولّد والتصميم", "كود بايثون الذي يبني الموقع، والتصميم والواجهة، وتنظيم البيانات، وبنية الصفحات، والاختبارات: من عمل %s، © ٢٠٢٦، برخصة MIT." % AUTHOR_AR),
-            ("الكتاب المقدس — فان دايك", "ملك عام. النص العربي المنشور هنا من طبعة فان دايك المتداولة."),
+            ("الكتاب المقدس — النص العربي المشكول", "النسخة المشكولة التي وصلت من المالك (St-Takla.org)، منشورة كما هي. تصحيحات الترقيم الأربعة مسجّلة في corrections.md، ولا تغيير في النص غيرها."),
             ("الكتاب المقدس — NKJV", "غير منشور في الموقع. الصفحات الإنجليزية تعرض المراجع فقط، والنص يبقى عند ناشره."),
             ("بيانات القطمارس", "من مشروع katameros-api برخصة MIT (جداول القراءات والأعياد والأصوام)."),
             ("نص السنكسار", "النص التقليدي للسنكسار القبطي، منقول كما هو من قاعدة بيانات katameros-api."),
@@ -827,7 +963,7 @@ def rights_page(lang: str, base: str) -> tuple[str, str]:
     else:
         rows = [
             ("The generator and the design", "The Python that builds this site, the design and interface, the arrangement of the data, the page structure and the tests are %s's work, © 2026, MIT licensed." % AUTHOR_EN),
-            ("Bible text — Van Dyck", "Public domain. The Arabic text published here is the circulating Van Dyck edition."),
+            ("Bible text — diacritised Arabic", "The diacritised edition supplied by the project owner (St-Takla.org), published as received. The four numbering corrections are recorded in corrections.md; nothing else was changed."),
             ("Bible text — NKJV", "Not published here. The English pages list references only; the text stays with its publisher."),
             ("Lectionary data", "From the katameros-api project under the MIT licence (reading, feast and fast tables)."),
             ("Synaxarium text", "The traditional Coptic Synaxarium, reproduced as published in the katameros-api database."),

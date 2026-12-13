@@ -25,6 +25,8 @@ import gzip
 import json
 import re
 
+from . import bible
+
 # --- enum values, mirroring the upstream database -------------------------- #
 PSALM, GOSPEL, PAULINE, CATHOLIC, ACTS, SYNAXARIUM, PROPHECY, GOSPEL_LENT = 1, 2, 3, 4, 5, 6, 7, 8
 
@@ -58,9 +60,16 @@ LANG_ID = {"ar": "3", "en": "2"}
 class Snapshot:
     """Read-only view over the extracted data file."""
 
-    def __init__(self, path: str):
+    def __init__(self, path: str, bible_text: bool = True):
         with gzip.open(path, "rt", encoding="utf-8") as handle:
             self.data = json.load(handle)
+        #: The owner's Arabic Bible, which supplies the verse text the Arabic
+        #: pages show.  ``None`` keeps the upstream text (used by tests that
+        #: check the upstream data itself).
+        self.bible = bible.load() if bible_text else None
+        #: Chapters where this edition and the upstream one number verses
+        #: differently, filled while reading.  The build prints them.
+        self.bible_notes: list = []
         self.meta = self.data["meta"]
         self.bibles = self.data["bibles"]
         self.books = self.data["books"]
@@ -84,7 +93,19 @@ class Snapshot:
         return table.get(str(book_id)) or self.books["names"].get(str(book_id), "")
 
     def verses_for(self, bible_id: str, book_id: int, chapter: int):
-        return self.verses[bible_id].get("%d.%d" % (book_id, chapter), [])
+        upstream = self.verses[bible_id].get("%d.%d" % (book_id, chapter), [])
+        entry = None
+        if self.bible is not None and self.bibles.get(bible_id, {}).get("language") == 3:
+            entry = self.bible["by_upstream"].get(book_id)
+        if entry is None or not 1 <= chapter <= len(entry["chapters"]):
+            return upstream
+        raw = entry["chapters"][chapter - 1]
+        if not raw:
+            return upstream
+        if upstream and len(upstream) != len(raw):
+            self.bible_notes.append((entry["name_ar"], chapter, len(raw), len(upstream)))
+        # A verse the source leaves empty keeps its number but shows nothing.
+        return [[number, text] for number, text in raw if text]
 
     def last_verse_number(self, bible_id: str, book_id: int, chapter: int) -> int:
         verses = self.verses_for(bible_id, book_id, chapter)

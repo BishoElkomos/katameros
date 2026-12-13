@@ -25,6 +25,30 @@ the upstream Katameros database, which is published under the MIT licence.
 * the Synaxarium in full, body text included, for both languages;
 * the versification offsets used when an edition numbers Psalms differently.
 
+## The Arabic Bible text (the second data file)
+
+The Arabic pages show the readings from the diacritised Bible the owner
+supplied, not from the Van Dyck text inside the snapshot. It is its own file,
+built by `data/extract/bible.py`, so the two sources can be refreshed apart.
+
+| Field | Value |
+| --- | --- |
+| Source | the owner's 76-document set, St-Takla.org, Arabic Bible with diacritics |
+| Text files | Word 6/95, converted with `soffice --headless --convert-to "txt:Text (encoded):UTF8"` |
+| Books / chapters / verses | 76 / 1,337 / 35,797 |
+| Corrections | 4, each recorded in `corrections.md` |
+| File SHA-256 | `9e3f6d6845ce9222277b05389b56d32e14dbe462822dbb7e63e5ea6f4e404c7a` |
+| File size | 1715357 bytes gzipped |
+
+Books the lectionary numbers (1-73) are mapped to these books by the
+`upstream` field in `data/extract/bible.py`; three books here have no upstream
+number (the rest of Esther, Psalm 151, the rest of Daniel).
+
+## The English pages
+
+The English pages list references only, so the snapshot's English Bible text
+(id 2) is used for nothing that gets published.
+
 ## What it leaves out
 
 * the other ten Bibles, so the file stays small;

@@ -150,6 +150,19 @@ def build(args) -> int:
                 _write_file(out, path.lstrip("/") + ".html", page)
                 count += 1
         if lang == "ar":
+            # The Bible text the site carries is the Arabic edition, so the
+            # section that publishes it is Arabic only, like the Agpeya.
+            path, page = render.bible_index_page(lang, args.base)
+            _write_file(out, path.lstrip("/") + ".html", page)
+            count += 1
+            for item in render.bib.books():
+                path, page = render.bible_book_page(item["id"], lang, args.base)
+                _write_file(out, path.lstrip("/") + ".html", page)
+                count += 1
+                for number in range(1, len(item["chapters"]) + 1):
+                    path, page = render.bible_chapter_page(item["id"], number, lang, args.base)
+                    _write_file(out, path.lstrip("/") + ".html", page)
+                    count += 1
             # the Agpeya text the site carries is the Arabic edition only
             path, page = render.agpeya_index_page(lang, args.base)
             _write_file(out, path.lstrip("/") + ".html", page)
@@ -190,10 +203,17 @@ def build(args) -> int:
         ("/search", "/en/search"),
         ("/synaxarion", "/en/synaxarion"),
         ("/agpeya", "/agpeya"),
+        ("/bible", "/bible"),
         ("/rights", "/en/rights"),
     ]
     for item in render.agp.hours():
         sitemap_pairs.append(("/agpeya/%s" % item["slug"], "/agpeya/%s" % item["slug"]))
+    for item in render.bib.books():
+        sitemap_pairs.append(("/bible/%s" % item["id"], "/bible/%s" % item["id"]))
+        for number in range(1, len(item["chapters"]) + 1):
+            sitemap_pairs.append(
+                ("/bible/%s/%d" % (item["id"], number), "/bible/%s/%d" % (item["id"], number))
+            )
     for key in snapshot.synaxarium.get("3", {}):
         month_text, _, day_text = key.partition(".")
         try:
@@ -240,6 +260,10 @@ def build(args) -> int:
     if os.path.exists(service_worker):
         shutil.copyfile(service_worker, os.path.join(out, "sw.js"))
 
+    if snapshot.bible_notes:
+        print("chapters where this edition numbers verses differently:")
+        for name, chapter, ours, upstream in sorted(set(snapshot.bible_notes)):
+            print("  %s %d: %d verses here, %d upstream" % (name, chapter, ours, upstream))
     elapsed = time.time() - started
     print(
         "built %d pages for %d days in %.1fs (%.0f pages/s)"

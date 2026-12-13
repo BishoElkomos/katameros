@@ -23,8 +23,13 @@ licences of the data we ship travel with the data.
    (titles and full text, as that database carries it). The pinned snapshot in data/ records the upstream commit, the date
    and the SHA-256 of the database it was extracted from.
 
-2. Bible text — Arabic Van Dyck (الكتاب المقدس — فان دايك)
-   Public domain. Shipped in the data snapshot as the Arabic reading text.
+2. Bible text — Arabic, diacritised edition (الكتاب المقدس بالتشكيل)
+   The edition supplied by the project owner (St-Takla.org), published as it
+   arrived: 76 books, 1,337 chapters, 35,797 verses, with the full diacritics.
+   It is the text the Arabic readings are shown from. Four places where it
+   departs from the standard numbering are corrected and recorded in
+   corrections.md; nothing else in the text was changed. The Van Dyck text in
+   the pinned snapshot is no longer used for the Arabic pages.
 
 3. English Bible text — NKJV
    Not shipped. The English pages list references only; the text stays with

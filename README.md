@@ -15,8 +15,13 @@
 
 ## الحالة
 
-المولّد شغّال وبيطلّع ٢,٢٦٨ صفحة (٧٣١ يوم × عربي/إنجليزي + التقويم + المناسبات + السنكسار
-+ البحث) في **ثانية واحدة** تقريبًا.
+المولّد شغّال وبيطلّع ٣,٦٨٥ صفحة (٧٣١ يوم × عربي/إنجليزي + التقويم + المناسبات + السنكسار
++ الأجبية + الكتاب المقدس كاملًا + البحث) في **ثانية واحدة** تقريبًا.
+
+**الكتاب المقدس:** النص العربي بالتشكيل الكامل (٧٦ سفرًا، ١٬٣٣٧ إصحاحًا، ٣٥٬٧٩٧ آية)
+منشور في قسم خاص، والقراءات في صفحات الأيام تُعرض من هذا النص نفسه. الأسفار
+القانونية الثانية في قسم منفصل. كل تصحيح في الترقيم مسجَّل في
+[corrections.md](corrections.md).
 
 نتيجة التحقق مقابل الموقع الشغّال: في عيّنة ٢٠ يوم عشوائي، **٤٠ من ٤٠ مقارنة
 مطابقة** (القراءات ونصوص الآيات وأسماء الكتب بالعربي والإنجليزي). وفي عيّنة
@@ -30,7 +35,7 @@
 
 ```bash
 ./run.sh build      # يبني الموقع كله في dist/
-./run.sh test       # ٣٢ اختبار: التقويم، الأيام المتحركة، الأعياد، القراءات، المخرجات
+./run.sh test       # ٤٣ اختبار: التقويم، الأيام المتحركة، الأعياد، القراءات، المخرجات
 ./run.sh check      # فحص النسبة وحجم الصفحات والروابط الخارجة والاتجاه
 ./run.sh verify --days 20   # مقارنة مباشرة مع الموقع الشغّال
 ./run.sh all        # الاختبارات + البناء + الفحص
@@ -50,27 +55,32 @@ src/katameros/
   calendar.py     التقويم القبطي، عيد القيامة، الصوامع، الأعياد
   lectionary.py   قراءات اليوم: الحالات الخاصة، الأعياد، الصوم، العنصرة، السنوي
   readings.py     تحويل مرجع القراءة إلى نص من البيانات المثبتة
+  bible.py        نص الكتاب المقدس المشكول، ومصدر نص القراءات العربي
   render.py       صفحات اليوم والتقويم والمناسبات والبحث
   cli.py          build / check / verify / renew
 templates/        القوالب منفصلة عن الكود
 data/
   snapshots/katameros-snapshot.json.gz   بيانات مثبتة (٤.١ ميجا)
+  bible.json.gz                          الكتاب المقدس بالتشكيل (١.٧ ميجا)
   extract/extract.py                     سكربت استخراج البيانات
+  extract/bible.py                       استخراج نص الكتاب المقدس وتصحيحاته
 docs/             DATA.md (المصادر والبصمات) و ARCHITECTURE.md
 assets/           CSS و JS وفافيكون — من غير أي طلب خارجي
-tests/            ٣٢ اختبار
+tests/            ٤٣ اختبار
 ```
 
 ## البيانات والحقوق
 
 القراءات من بيانات [pierresaid/katameros-api](https://github.com/pierresaid/katameros-api)
-(رخصة MIT)، ونص الكتاب المقدس العربي هو فان دايك (ملك عام). إشعارات المصادر
+(رخصة MIT). نص الكتاب المقدس العربي المنشور هو النسخة المشكولة التي وصلت من
+المالك (St-Takla.org)، وهو مصدر نص القراءات على الصفحات العربية. إشعارات المصادر
 كلها في [NOTICE](NOTICE)، ورخصة المصدر في `data/LICENSE-katameros-api`.
 
 ---
 
 Katameros is an open-source static-site generator for the Coptic Orthodox daily
-readings, by Dr. Bishoy El Komos. One command builds 1,526 pages in about a
+readings, by Dr. Bishoy El Komos. One command builds 3,685 pages in about a
 second, with no server, no database at visit time and no external requests.
 MIT licensed; the generator reimplements the upstream reading rules in Python
-and reads a pinned, self-contained data snapshot (see `data/SOURCE.md`).
+and reads a pinned, self-contained data snapshot (see `data/SOURCE.md`) and the
+diacritised Arabic Bible the owner supplied (`data/bible.json.gz`).

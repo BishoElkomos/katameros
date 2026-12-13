@@ -292,3 +292,21 @@ footer nav { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 8px; }
 .rights-list { margin: 0 0 24px; }
 .rights-list dt { font-weight: 700; margin-top: 16px; }
 .rights-list dd { margin: 4px 0 0; line-height: 1.8; }
+
+/* The Bible section: a chapter page carries one chapter and its neighbours. */
+.bible-chapter { margin: 0 0 34px; }
+.bible-chapter h2 { font-size: 19px; color: var(--ink); margin: 0 0 8px; }
+.chapnav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0 0 22px;
+}
+.chapnav a {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 3px 10px;
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+.chapnav a:hover { text-decoration: none; border-color: var(--gold); }
