@@ -517,7 +517,9 @@ def day_page(
         '<p class="sources">%s</p>'
         % (
             "القراءات من بيانات مشروع <a href=\"https://github.com/pierresaid/katameros-api\" "
-            'rel="noopener">katameros-api</a> (رخصة MIT). نص الكتاب المقدس: الترجمة العربية (فان دايك).'
+            'rel="noopener">katameros-api</a> (رخصة MIT). نص الكتاب المقدس: الطبعة العربية المشكولة '
+            'من <a href="https://st-takla.org/Bibles/Download-Arabic-Bible-Doc.html" rel="nofollow noopener" '
+            'target="_blank">st-takla.org</a> — منشورة كما وصلت من صاحب المشروع، والنص مش من عندنا.'
             if lang == "ar"
             else 'Readings from the open <a href="https://github.com/pierresaid/katameros-api" '
             'rel="noopener">katameros-api</a> dataset (MIT). English pages list the references only.'
@@ -865,6 +867,7 @@ def bible_index_page(lang: str, base: str) -> tuple[str, str]:
             )
         body.append("</ul>")
         body.append("</section>")
+    body.append(bible_attribution(lang))
     path = "/bible"
     return path, shell(
         lang,
@@ -905,6 +908,7 @@ def bible_book_page(book_id: str, lang: str, base: str) -> tuple[str, str]:
             % (item["id"], number, label, digits(str(number), lang))
         )
     body.append("</ul>")
+    body.append(bible_attribution(lang))
     path = "/bible/%s" % book_id
     return path, shell(
         lang,
@@ -945,6 +949,7 @@ def bible_chapter_page(book_id: str, number: int, lang: str, base: str) -> tuple
         if text
     )
     body.append('<p class="text">%s</p>' % rendered)
+    body.append(bible_attribution(lang))
     body.append("".join(nav))
     body.append("</article>")
     path = "/bible/%s/%d" % (book_id, number)
@@ -1357,6 +1362,29 @@ def rite_book_page(slug: str, lang: str, base: str) -> tuple[str, str]:
     title = "%s | القطمارس" % item["title"]
     description = "ترتيب خدمة %s بأرقام الصفحات، والأعياد اللي يخدمها." % item["title"]
     return path, shell(lang, path, title, description, "".join(body), base)
+
+
+BIBLE_SOURCE_URL = "https://st-takla.org/Bibles/Download-Arabic-Bible-Doc.html"
+
+
+def bible_attribution(lang: str) -> str:
+    """The line that names where the diacritised text comes from.
+
+    The Arabic text is the edition the project owner supplied, taken from
+    st-takla.org. It is not our text, so every page that shows it says where it
+    came from and links back to the source.
+    """
+    if lang != "ar":
+        return ""
+    return (
+        '<p class="note">%s <a href="%s" rel="nofollow noopener" target="_blank">%s</a> %s</p>'
+        % (
+            esc("النص العربي المشكول من طبعة موقع st-takla.org — منشور كما وصل من صاحب المشروع، والنص مش من عندنا."),
+            BIBLE_SOURCE_URL,
+            esc("st-takla.org"),
+            esc("(المصدر)"),
+        )
+    )
 
 
 # --------------------------------------------------------------------------- #

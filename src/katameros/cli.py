@@ -338,6 +338,8 @@ def check(args) -> int:
                     continue
                 if "github.com/BishoElkomos/katameros" in url:
                     continue
+                if "st-takla.org" in url:
+                    continue
                 problems.append("%s: unexpected external link %s" % (relative, url))
             if 'dir="rtl"' not in text and not relative.startswith("en/"):
                 problems.append("%s: Arabic page is not right-to-left" % relative)

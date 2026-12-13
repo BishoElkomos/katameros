@@ -68,7 +68,8 @@ class GeneratedSite(unittest.TestCase):
                     "katameros-api" in url
                     or "katameros.app" in url
                     or "BishoElkomos/katameros" in url
-                    or "katameros.pages.dev" in url,
+                    or "katameros.pages.dev" in url
+                    or "st-takla.org" in url,
                     url,
                 )
             self.assertNotIn("fonts.googleapis.com", text)
