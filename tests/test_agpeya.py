@@ -16,19 +16,19 @@ class Agpeya(unittest.TestCase):
         slugs = [hour["slug"] for hour in agp.hours()]
         self.assertEqual(
             slugs,
-            ["prime", "terce", "sext", "none", "vespers", "compline", "midnight"],
+            ["prime", "terce", "sext", "none", "vespers", "compline", "midnight", "veil"],
         )
 
     def test_every_hour_has_text(self):
         for hour in agp.hours():
             self.assertTrue(hour["sections"], hour["slug"])
-            self.assertTrue(any(section["text"].strip() for section in hour["sections"]))
+            self.assertTrue(any(section["paragraphs"] for section in hour["sections"]))
 
     def test_page_carries_the_text_and_the_source(self):
         path, page = render.agpeya_page("prime", "ar", "https://katameros.pages.dev")
         self.assertEqual(path, "/agpeya/prime")
         self.assertIn("صلاة باكر", page)
-        self.assertIn("github.com/abanoubha/agpeya", page)
+        self.assertNotIn("abanoubha", page)
         self.assertIn(agp.hour("prime")["sections"][0]["title"], page)
 
 

@@ -1,11 +1,10 @@
 # SPDX-License-Identifier: MIT
 # Copyright (c) 2026 Bishoy El Komos (بيشوي القمص ويصا صبحي إبراهيم)
-"""The Agpeya, the book of the seven hours, as the site publishes it.
+"""The Agpeya, the book of the hours, as the site publishes it.
 
-The text is the Agpeya published by the abanoubha/agpeya project (MIT,
-Copyright (c) 2023 Abanoub Hanna), copied out untouched by
-`data/extract/agpeya.py`. Only the Arabic edition exists in that source, so
-only the Arabic site carries it.
+The text is the Coptic Agpeya, read out of the eight documents by
+`data/extract/agpeya.py` and kept word for word. Only the Arabic edition is
+published, so only the Arabic site carries it.
 """
 
 from __future__ import annotations
@@ -16,14 +15,6 @@ from functools import lru_cache
 
 HERE = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 DEFAULT_PATH = os.path.join(HERE, "data", "agpeya.json")
-
-ATTRIBUTION = (
-    "نص الأجبية من مستودع "
-    '<a href="https://github.com/abanoubha/agpeya">abanoubha/agpeya</a> '
-    "(رخصة MIT، حقوق ٢٠٢٣ Abanoub Hanna)، والأصل التقليدي لأجبية الكنيسة القبطية، "
-    "ومنقول كما هو من غير أي تعديل."
-)
-
 
 @lru_cache(maxsize=2)
 def load(path: str = DEFAULT_PATH) -> dict:

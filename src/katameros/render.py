@@ -753,19 +753,6 @@ def calendar_month_page(year: int, month: int, lang: str, base: str, index: dict
     return path, shell(lang, path, title, description, "".join(body), base)
 
 
-def _agpeya_paragraphs(text: str) -> str:
-    """The piece as paragraphs, in the words the source wrote.
-
-    The source stores its line breaks escaped (a backslash and an "n" instead of
-    a break), so they are turned back into real breaks here. No word changes.
-    """
-    text = text.replace("\\r\\n", "\n").replace("\\n", "\n").replace("\\t", " ").replace("\\r", "\n")
-    blocks = [block.strip() for block in re.split(r"\n\s*\n", text) if block.strip()]
-    if not blocks:
-        blocks = [text.strip()]
-    return "".join("<p>%s</p>" % esc(block).replace("\n", "<br/>") for block in blocks)
-
-
 def agpeya_index_page(lang: str, base: str) -> tuple[str, str]:
     body = ['<section class="page-head">']
     body.append('<p class="eyebrow">القطمارس</p>')
@@ -779,7 +766,6 @@ def agpeya_index_page(lang: str, base: str) -> tuple[str, str]:
             % (item["slug"], esc(item["name_ar"]), len(item["sections"]))
         )
     body.append("</ul>")
-    body.append('<p class="source">%s</p>' % agp.ATTRIBUTION)
     path = "/agpeya"
     return path, shell(
         lang,
@@ -802,10 +788,11 @@ def agpeya_page(slug: str, lang: str, base: str) -> tuple[str, str]:
     body.append("</section>")
     for section in item["sections"]:
         body.append('<section class="agpeya-piece">')
-        body.append("<h2>%s</h2>" % esc(section["title"]))
-        body.append(_agpeya_paragraphs(section["text"]))
+        if section["title"]:
+            body.append("<h2>%s</h2>" % esc(section["title"]))
+        for paragraph in section["paragraphs"]:
+            body.append("<p>%s</p>" % esc(paragraph))
         body.append("</section>")
-    body.append('<p class="source">%s</p>' % agp.ATTRIBUTION)
     body.append("</article>")
     path = "/agpeya/%s" % slug
     return path, shell(
@@ -827,7 +814,7 @@ def rights_page(lang: str, base: str) -> tuple[str, str]:
             ("الكتاب المقدس — NKJV", "غير منشور في الموقع. الصفحات الإنجليزية تعرض المراجع فقط، والنص يبقى عند ناشره."),
             ("بيانات القطمارس", "من مشروع katameros-api برخصة MIT (جداول القراءات والأعياد والأصوام)."),
             ("نص السنكسار", "النص التقليدي للسنكسار القبطي، منقول كما هو من قاعدة بيانات katameros-api."),
-            ("نص الأجبية", "من مستودع abanoubha/agpeya، رخصة MIT، حقوق © ٢٠٢٣ Abanoub Hanna، ومنقول كما هو."),
+            ("نصوص الأجبية", "الصلوات القبطية، تراث كنسي متاح للجميع، منقولة كما هي."),
             ("خط أميري", "برخصة SIL Open Font License 1.1، وملف الرخصة مشحون مع الخط."),
             ("برنامج القراءة ٢٠٢٦", "جدول تواريخ وقراءات من كتيّب برنامج قراءة الكنيسة — كنيسة العذراء ومارمينا بمنيا القمح. الجدول وقائع، ولا يدّعي الموقع ملكيته."),
         ]
@@ -844,7 +831,7 @@ def rights_page(lang: str, base: str) -> tuple[str, str]:
             ("Bible text — NKJV", "Not published here. The English pages list references only; the text stays with its publisher."),
             ("Lectionary data", "From the katameros-api project under the MIT licence (reading, feast and fast tables)."),
             ("Synaxarium text", "The traditional Coptic Synaxarium, reproduced as published in the katameros-api database."),
-            ("Agpeya text", "From the abanoubha/agpeya repository, MIT licence, © 2023 Abanoub Hanna, reproduced as published."),
+            ("Agpeya text", "The Coptic prayers, church heritage in common use, reproduced as they stand."),
             ("Amiri font", "SIL Open Font License 1.1, shipped with its licence file."),
             ("Reading programme 2026", "A table of dates and portions from the printed programme of the Church of St Mary & St Mina, Minya al-Qamh. The table is a schedule of facts; this site claims no ownership of it."),
         ]

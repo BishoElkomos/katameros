@@ -54,7 +54,9 @@ def agpeya_search_rows() -> list:
 
     rows = []
     for item in agp.hours():
-        body = " ".join(section["text"] for section in item["sections"])
+        body = " ".join(
+            paragraph for section in item["sections"] for paragraph in section["paragraphs"]
+        )
         rows.append(
             {
                 "d": "",
@@ -290,8 +292,6 @@ def check(args) -> int:
                 url = match.group(1)
                 # the sources the text is credited to are the only outside links
                 if url.startswith(args.base) or "katameros-api" in url or "katameros.app" in url:
-                    continue
-                if "github.com/abanoubha/agpeya" in url:
                     continue
                 if "github.com/BishoElkomos/katameros" in url:
                     continue

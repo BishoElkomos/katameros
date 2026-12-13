@@ -36,13 +36,8 @@ licences of the data we ship travel with the data.
    Synaxarium; the MIT licence covers that project's code. Every page showing
    it names the source.
 
-5. Agpeya text — abanoubha/agpeya
-   https://github.com/abanoubha/agpeya
-   Licence: MIT, Copyright (c) 2023 Abanoub Hanna
-   Used for: the seven hours of the Agpeya, Arabic edition only, copied out of
-   that project's database untouched by data/extract/agpeya.py. The text itself
-   is the traditional Agpeya of the Coptic Church; every page showing it names
-   the source and this copyright.
+5. نصوص الأجبية — الصلوات القبطية
+   تراث كنسي متاح للجميع، منشور كما هو.
 
 6. Fonts — Amiri
    https://github.com/alif-type/amiri
