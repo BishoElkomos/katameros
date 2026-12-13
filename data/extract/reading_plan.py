@@ -248,17 +248,30 @@ TOKEN_RE = re.compile(
 )
 
 
+def _is_arabic(character):
+    return bool(character) and "\u0621" <= character <= "\u064A"
+
+
 def max_chapters(book):
     return MAX_CHAPTERS.get(book, 150)
 
 
 def tokens(line):
-    """Book names and digit runs, in the order the extractor laid them out."""
+    """Book names and digit runs, in the order the extractor laid them out.
+
+    Each item also carries the text between it and the previous token, because
+    a number standing on its own in the notes column ("50 يوم", "16 هاتور") is
+    not a chapter of the book before it.
+    """
+    last = 0
     for match in TOKEN_RE.finditer(line):
+        gap = line[last: match.start()]
+        last = match.end()
+        after = line[match.end(): match.end() + 1]
         if match.group("book"):
-            yield "book", match.group("book")
+            yield "book", match.group("book"), gap, after
         else:
-            yield "digits", [int(n) for n in re.findall(r"\d+", match.group("digits"))]
+            yield "digits", [int(n) for n in re.findall(r"\d+", match.group("digits"))], gap, after
 
 
 def resolve(book_token, ordinal):
@@ -289,11 +302,24 @@ def parse_row(day, line, expected_coptic=None):
         index += 1
     segments = []
     while index < len(items):
+        if items[index][0] != "book":
+            # a number that was not a chapter (a note figure) is skipped here
+            index += 1
+            continue
         token = items[index][1]
         index += 1
         chapters = []
         while index < len(items) and items[index][0] == "digits":
-            chapters.extend(items[index][1])
+            kind, values, gap, after = items[index]
+            # a number belongs to the book only while it sits right next to it
+            if chapters and len(gap.strip()) > 2:
+                break
+            # and only while it can be a chapter of that book: "16 هاتور" in the
+            # notes column is a date, not Joel 16
+            bound = max_chapters(resolve(token, None) or "")
+            if any(value > bound for value in values):
+                break
+            chapters.extend(values)
             index += 1
         segments.append({"token": token, "ordinal": None, "chapters": chapters})
 
