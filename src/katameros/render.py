@@ -1298,14 +1298,14 @@ def rites_index_page(lang: str, base: str) -> tuple[str, str]:
         body.append(
             '<h2><a href="/rites/%s">%s</a></h2>' % (esc(item["id"]), esc(item["title"]))
         )
+        body.append('<p class="rite-meta">%s</p>' % esc("الأعياد: " + "، ".join(item["feasts"])))
         body.append(
-            '<p>%s</p>'
+            '<p class="rite-meta">%s</p>'
             % esc(
-                "الأعياد: %s · الصفحات: %s · الأقسام: %s"
+                "الصفحات: %s · الأقسام: %s"
                 % (
-                    "، ".join(item["feasts"]),
                     digits(str(item["pages"]), lang),
-                    rit.count_word(item["section_count"]),
+                    digits(str(item["section_count"]), lang),
                 )
             )
         )
@@ -1336,7 +1336,7 @@ def rite_book_page(slug: str, lang: str, base: str) -> tuple[str, str]:
         '<p class="lede">%s</p>'
         % esc(
             "الصفحات: %s · الأقسام: %s"
-            % (digits(str(item["pages"]), lang), rit.count_word(item["section_count"]))
+            % (digits(str(item["pages"]), lang), digits(str(item["section_count"]), lang))
         )
     )
     body.append("</section>")
