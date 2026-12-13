@@ -83,6 +83,10 @@ tests/            ٤٣ اختبار
 كتابي من صاحب الحقوق. الكود نفسه يفضل تحت MIT زي ما هو، ومفيش ترخيص تاني
 بيغطي البيانات دي.
 
+**استثناء تاني — مكتبة الطقوس:** `data/rites.json` (أسماء أقسام خمسة كتب طقس
+مطبوعة، وترتيبها، وأرقام صفحاتها) حقوق محفوظة لأصحاب الكتب، ومش مشمول برخصة MIT.
+المنشور فهرس وترتيب بس — مفيش أي نص من الكتب في المستودع ولا على الموقع.
+
 ---
 
 Katameros is an open-source static-site generator for the Coptic Orthodox daily
@@ -90,6 +94,9 @@ readings, by Dr. Bishoy El Komos. One command builds 3,685 pages in about a
 second, with no server, no database at visit time and no external requests.
 MIT licensed, except `data/hymns/` (the hymn index and its page data), which is
 © Bishoy El Komos / Mina Sobhy, all rights reserved, and is not covered by the
-MIT licence. The generator reimplements the upstream reading rules in Python
+MIT licence, and `data/rites.json` (the rite books' section names, order and
+page numbers), which belongs to the books' publishers, all rights reserved, and
+is not covered by the MIT licence. Only that index is published; no text from
+those books is reproduced. The generator reimplements the upstream reading rules in Python
 and reads a pinned, self-contained data snapshot (see `data/SOURCE.md`) and the
 diacritised Arabic Bible the owner supplied (`data/bible.json.gz`).

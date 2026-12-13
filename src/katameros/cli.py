@@ -152,6 +152,13 @@ def build(args) -> int:
         if lang == "ar":
             # The hymn index and the Bible text the site carries are Arabic
             # editions, so their sections are Arabic only, like the Agpeya.
+            path, page = render.rites_index_page("ar", args.base)
+            _write_file(out, path.lstrip("/") + ".html", page)
+            count += 1
+            for item in render.rit.books():
+                path, page = render.rite_book_page(item["id"], "ar", args.base)
+                _write_file(out, path.lstrip("/") + ".html", page)
+                count += 1
             path, page = render.hymns_page("ar", args.base)
             _write_file(out, path.lstrip("/") + ".html", page)
             count += 1
@@ -209,11 +216,14 @@ def build(args) -> int:
         ("/occasions", "/en/occasions"),
         ("/search", "/en/search"),
         ("/hymns", "/hymns"),
+        ("/rites", "/rites"),
         ("/synaxarion", "/en/synaxarion"),
         ("/agpeya", "/agpeya"),
         ("/bible", "/bible"),
         ("/rights", "/en/rights"),
     ]
+    for item in render.rit.books():
+        sitemap_pairs.append(("/rites/%s" % item["id"], "/rites/%s" % item["id"]))
     for item in render.agp.hours():
         sitemap_pairs.append(("/agpeya/%s" % item["slug"], "/agpeya/%s" % item["slug"]))
     for item in render.bib.books():

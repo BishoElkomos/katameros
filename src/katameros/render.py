@@ -27,6 +27,7 @@ import re
 
 from . import agpeya as agp
 from . import hymns as hym
+from . import rites as rit
 from . import bible as bib
 from . import calendar as cal
 from . import programme
@@ -79,6 +80,7 @@ NAV = {
         ("/agpeya", "الأجبية"),
         ("/bible", "الكتاب المقدس"),
         ("/hymns", "فهرس الألحان"),
+        ("/rites", "مكتبة الطقوس"),
         ("/search", "بحث"),
     ],
     "en": [
@@ -402,6 +404,20 @@ def day_page(
         )
     )
     body.append("</header>")
+
+    # The printed service book that carries this feast's rite, when one does.
+    rite_books = rit.match_day(heading) if lang == "ar" else []
+    if rite_books:
+        body.append(
+            '<p class="synaxarion-link">%s %s</p>'
+            % (
+                esc("طقس العيد في كتاب:"),
+                " · ".join(
+                    '<a href="/rites/%s">%s</a>' % (esc(b["id"]), esc(b["title"]))
+                    for b in rite_books
+                ),
+            )
+        )
 
     # What the church's reading programme asks for this day, beside the day's
     # lectionary readings. The programme is a separate table from the lectionary
@@ -1247,6 +1263,99 @@ def hymns_page(lang: str, base: str) -> tuple[str, str]:
     path = "/hymns"
     title = "فهرس الألحان | القطمارس"
     description = "فهرس ألحان الكنيسة القبطية: الاسم والكتاب والصفحة والنوع والطقس، مع فلترة بالكتاب والنوع والطقس."
+    return path, shell(lang, path, title, description, "".join(body), base)
+
+
+def rites_index_page(lang: str, base: str) -> tuple[str, str]:
+    """The rite books library: five printed books, their feasts and their order."""
+    body = ['<section class="page-head">']
+    body.append("<h1>مكتبة الطقوس</h1>")
+    body.append(
+        '<p class="lede">%s</p>'
+        % esc("خمس كتب طقس مطبوعة: كل كتاب والأعياد اللي يخدمها، وترتيب أقسامه بأرقام صفحاته.")
+    )
+    body.append("</section>")
+    body.append(
+        '<div class="h-intro">'
+        "<h2>عن المكتبة</h2>"
+        "<p>كل كتاب طقس مطبوع بيخدم عيد أو مجموعة أعياد. هنا تلاقي الكتاب، والأعياد اللي "
+        "بيخدمها، وعدد صفحاته، وترتيب أقسامه بالصفحات — عشان تعرف تفتح على الجزء اللي "
+        "محتاجه في الخدمة من غير ما تقلّب الكتاب كله.</p>"
+        "<h2>فيمَ يفيد</h2>"
+        "<p>تدوس على اسم الكتاب تشوف ترتيب خدمته كامل، وتدوس على اسم العيد في التقويم "
+        "تلاقي كتاب طقسه لو موجود.</p>"
+        "<p><strong>تنبيه:</strong> المكتبة بيانات بس — أسماء أقسام وترتيب وصفحات، "
+        "ومفيش أي نص من نصوص الكتب.</p>"
+        "</div>"
+    )
+    for item in rit.books():
+        body.append('<section class="rite-book">')
+        body.append(
+            '<h2><a href="/rites/%s">%s</a></h2>' % (esc(item["id"]), esc(item["title"]))
+        )
+        body.append(
+            '<p>%s</p>'
+            % esc(
+                "الأعياد: %s · الصفحات: %s · الأقسام: %s"
+                % (
+                    "، ".join(item["feasts"]),
+                    digits(str(item["pages"]), lang),
+                    digits(str(item["section_count"]), lang),
+                )
+            )
+        )
+        body.append('<ol class="rite-sections">')
+        for section in item["sections"]:
+            body.append(
+                "<li>%s <b>%s</b></li>"
+                % (esc(section["title"]), esc("ص " + digits(str(section["page"]), lang)))
+            )
+        body.append("</ol>")
+        body.append("</section>")
+    body.append('<p class="note">%s</p>' % esc(rit.notice()))
+    path = "/rites"
+    title = "مكتبة الطقوس | القطمارس"
+    description = "خمس كتب طقس مطبوعة: الأعياد اللي يخدمها كل كتاب، وعدد صفحاته، وترتيب أقسامه بأرقام الصفحات."
+    return path, shell(lang, path, title, description, "".join(body), base)
+
+
+def rite_book_page(slug: str, lang: str, base: str) -> tuple[str, str]:
+    """One rite book: what it serves and the order of its service."""
+    item = rit.book(slug)
+    if item is None:
+        raise KeyError(slug)
+    body = ['<section class="page-head">']
+    body.append('<p class="eyebrow"><a href="/rites">%s</a></p>' % esc("مكتبة الطقوس"))
+    body.append("<h1>%s</h1>" % esc(item["title"]))
+    body.append(
+        '<p class="lede">%s</p>'
+        % esc(
+            "الصفحات: %s · الأقسام: %s"
+            % (digits(str(item["pages"]), lang), digits(str(item["section_count"]), lang))
+        )
+    )
+    body.append("</section>")
+    body.append("<h2>%s</h2>" % esc("الأعياد اللي يخدمها"))
+    body.append(
+        '<ul class="rite-feasts">%s</ul>'
+        % "".join("<li>%s</li>" % esc(feast) for feast in item["feasts"])
+    )
+    body.append("<h2>%s</h2>" % esc("ترتيب الخدمة"))
+    body.append('<table class="month"><thead><tr>')
+    body.append("<th>%s</th><th>%s</th></tr></thead><tbody>" % (esc("القسم"), esc("الصفحة")))
+    for section in item["sections"]:
+        body.append(
+            "<tr><td>%s</td><td>%s</td></tr>"
+            % (esc(section["title"]), esc(digits(str(section["page"]), lang)))
+        )
+    body.append("</tbody></table>")
+    body.append('<p class="note">%s</p>' % esc(rit.notice()))
+    body.append('<p class="note">%s</p>' % esc("المصدر: " + item["toc"] + "."))
+    if item.get("note"):
+        body.append('<p class="note">%s</p>' % esc(item["note"]))
+    path = "/rites/%s" % item["id"]
+    title = "%s | القطمارس" % item["title"]
+    description = "ترتيب خدمة %s بأرقام الصفحات، والأعياد اللي يخدمها." % item["title"]
     return path, shell(lang, path, title, description, "".join(body), base)
 
 

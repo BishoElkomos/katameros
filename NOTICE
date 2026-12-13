@@ -50,5 +50,16 @@ licences of the data we ship travel with the data.
    Shipped subset to Arabic only, in assets/fonts/amiri-ar.woff2. The UI uses
    the reader's own system fonts, so no other font is downloaded.
 
+7. بيانات كتب الطقوس — data/rites.json
+   أسماء أقسام خمسة كتب طقس مطبوعة، وترتيبها، وأرقام صفحاتها، مقروءة من صور
+   صفحات الكتب. المنشور هنا فهرس وترتيب فقط؛ نصوص الكتب نفسها حقوق محفوظة
+   لأصحابها (كتاب أعياد السيدة العذراء مكتوب في آخره: «جميع حقوق الطبع محفوظة
+   © للمرتل مينا صبحي»)، ومش منشورة في هذا المستودع، والبيانات دي مش مشمولة
+   برخصة MIT.
+   The section names, their order and their printed page numbers for five printed
+   service books, read from page images. Only the index is published: no text from
+   the books is reproduced, the books stay the property of their publishers, and
+   this data is not covered by the MIT licence.
+
 Nothing in this repository relicenses the material listed above. Where a
 source's licence is stricter than ours, that licence wins for that material.
