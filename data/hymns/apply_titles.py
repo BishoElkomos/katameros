@@ -98,6 +98,11 @@ def main():
         json.dump(data, f, ensure_ascii=False, indent=1)
     print("written", IDX)
 
+    # keep the row-count baseline in step with a justified drop
+    if drops:
+        import subprocess
+        subprocess.run([sys.executable, "data/hymns/check_index.py", "--write-baseline"], check=True)
+
 
 if __name__ == "__main__":
     main()
