@@ -62,7 +62,7 @@
   var date = box.getAttribute('data-date');
   var doneKey = 'katameros:done:' + date;
   var button = box.querySelector('.done-button');
-  var timeInput = box.querySelector('.reminder-time');
+  var timeInput = box.querySelector('.reminder-time');  /* a select of the day's hours */
 
   function paint() {
     var done = localStorage.getItem(doneKey) === '1';

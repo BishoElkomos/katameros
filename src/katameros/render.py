@@ -280,6 +280,29 @@ def _render_section(section: dict, lang: str, show_text: bool) -> str:
     return "".join(out)
 
 
+
+
+#: The hours the reminder offers, as the reader says them: 12 is noon, then
+#: 1 to 11 through the afternoon and evening.
+REMINDER_HOURS = (
+    [(12, "١٢ الضهر")]
+    + [(h, str(h - 12).translate(ARABIC_DIGITS)) for h in range(13, 23)]
+    + [(23, "١١ بالليل")]
+)
+
+
+def reminder_select(lang: str, selected: int = 17) -> str:
+    """The daily reminder picker, in the hours people actually use."""
+    options = []
+    for hour, label in REMINDER_HOURS:
+        if lang != "ar":
+            label = "%d:00" % hour
+        chosen = " selected" if hour == selected else ""
+        options.append('<option value="%02d:00"%s>%s</option>' % (hour, chosen, label))
+    return '<select class="reminder-time">%s</select>' % "".join(options)
+
+
+
 def day_page(
     snapshot,
     day: _dt.date,
@@ -348,10 +371,10 @@ def day_page(
             '<button type="button" class="done-button">%s</button>'
             % ("تم القراءة" if lang == "ar" else "Mark as read")
         )
-        body.append(
-            '<label class="reminder">%s <input type="time" class="reminder-time" value="17:00"></label>'
-            % ("تذكير يومي" if lang == "ar" else "Daily reminder")
-        )
+        body.append('<label class="reminder">%s %s</label>' % (
+            "تذكير يومي" if lang == "ar" else "Daily reminder",
+            reminder_select(lang),
+        ))
         body.append("</div>")
         body.append("</section>")
 
