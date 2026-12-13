@@ -27,28 +27,64 @@ def quality(part):
     return (len(norm(part)), -scraps)
 
 
-def collapse(title, threshold=0.9, vocab=frozenset()):
+JUNK = re.compile(r"^[\s_\-.\u060C\u061B\u061F\u0660-\u0669\u200e\u200f\u0640]+|[\s_\-.\u060C\u061B\u061F\u200e\u200f\u0640]+$")
+
+
+def tidy(text):
+    """Drop the underscores, stray digits and dots the OCR leaves at the edges."""
+    prev = None
+    while prev != text:
+        prev = text
+        text = JUNK.sub("", text).strip()
+        text = re.sub(r"(?:\s+[\u0660-\u0669\d\u0627\u0638])+$", "", text).strip()
+    return text
+
+
+def collapse(title, threshold=0.8, vocab=frozenset()):
     words = title.split()
     if len(words) < 4:
         return title, None
     best = None
+    best_prefix = None
     for i in range(2, len(words) - 1):
         left, right = " ".join(words[:i]), " ".join(words[i:])
         if len(norm(left)) < 6 or len(norm(right)) < 6:
             continue
         ratio = SequenceMatcher(None, norm(left), norm(right)).ratio()
-        if ratio >= threshold and (best is None or ratio > best[0]):
+        lw0, rw0 = norm(left).split(), norm(right).split()
+        prefix = (lw0 == rw0[:len(lw0)] or rw0 == lw0[:len(rw0)]) and min(len(lw0), len(rw0)) >= 2
+        if ratio < threshold and not (prefix and ratio >= 0.6):
+            continue
+        if best is None or ratio > best[0]:
             best = (ratio, left, right)
+        # one half is the other's opening words: the longer half is the title
+        lw, rw = norm(left).split(), norm(right).split()
+        if lw == rw[:len(lw)] or rw == lw[:len(rw)]:
+            if best_prefix is None or ratio > best_prefix[0]:
+                best_prefix = (ratio, left, right)
+    if best_prefix is not None and best_prefix[0] >= threshold - 0.05:
+        ratio, left, right = best_prefix
+        keep = right if len(norm(right)) > len(norm(left)) else left
+        return tidy(keep), (title, tidy(keep), round(ratio, 3))
     if best is None:
         return title, None
     ratio, left, right = best
+    # the fuller copy wins when the halves differ by more than a letter or two:
+    # the OCR's first pass is the one that gets cut short
+    ll, rl = len(norm(left)), len(norm(right))
+    if abs(ll - rl) >= 4:
+        keep = left if ll > rl else right
+        keep = tidy(keep)
+        return keep, (title, keep, round(ratio, 3))
     left_ok = norm(left.split()[0]) in vocab
     right_ok = norm(right.split()[0]) in vocab
     if left_ok != right_ok:
         # one half opens with a word that opens real titles, the other is scrap
         keep = left if left_ok else right
     else:
-        keep = left if quality(left) >= quality(right) else right
+        # the fuller copy is the title; the truncated one is the OCR's first pass
+        keep = left if len(norm(left)) >= len(norm(right)) else right
+    keep = tidy(keep)
     return keep, (title, keep, round(ratio, 3))
 
 
@@ -56,6 +92,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry", action="store_true")
     ap.add_argument("--show", type=int, default=10)
+    ap.add_argument("--threshold", type=float, default=0.8)
     a = ap.parse_args()
     data = json.load(open(IDX, encoding="utf-8"))
     # words that open real titles in this corpus, learned from the index itself
@@ -66,7 +103,7 @@ def main():
     vocab = frozenset(w for w, n in counts.items() if n >= 3)
     fixed, samples = 0, []
     for row in data["rows"]:
-        new, info = collapse(row["title"], vocab=vocab)
+        new, info = collapse(row["title"], threshold=a.threshold, vocab=vocab)
         if info:
             fixed += 1
             if len(samples) < a.show:
