@@ -1174,15 +1174,32 @@ def hymns_page(lang: str, base: str) -> tuple[str, str]:
     body = ['<section class="page-head">']
     body.append("<h1>%s</h1>" % "فهرس الألحان"
                 if lang == "ar" else "<h1>Hymn index</h1>")
-    body.append(
-        "<p>%s</p>"
-        % (
-            "أسماء الألحان ومواضعها في كتب الألحان المطبوعة: %s بندًا. البيانات بس — "
-            "أسماء وصفحات وأنواع، من غير أي نص من الكتب." % total
-            if lang == "ar"
-            else "%s entries: hymn names, their books and their pages. Index data only, no hymn text." % total
+    if lang == "ar":
+        body.append(
+            '<div class="h-intro">'
+            "<h2>عن هذا الفهرس</h2>"
+            "<p>فهرس لأسماء الألحان في خمسة عشر كتابًا من كتب الألحان المطبوعة، ومع كل اسم: "
+            "الكتاب الذي ورد فيه، ورقم الصفحة المطبوعة، ونوعه (لحن أو ترتيب أو قراءة)، "
+            "والطقس الذي يُقال فيه.</p>"
+            "<h2>فيمَ يفيد</h2>"
+            "<p>تجد اللحن بالاسم في لحظة، وتعرف ألحان عيد أو طقس بعينه، ويصير أساسًا لربط "
+            "كل يوم في القطمارس بألحانه.</p>"
+            "<p><strong>تنبيه:</strong> الفهرس بيانات فقط — أسماء وصفحات وأنواع، "
+            "ولا يتضمن أي نص من نصوص الألحان.</p>"
+            "<h2>الاستخدام</h2>"
+            "<p>اكتب جزءًا من الاسم، أو اختر الكتاب أو الموسم أو النوع أو الطقس. "
+            "الافتراضي يعرض الأسماء المتحققة فقط؛ لرؤية ما هو تحت المراجعة اختر «الكل» "
+            "في فلتر الحالة.</p>"
+            "</div>"
         )
-    )
+    else:
+        body.append(
+            '<div class="h-intro">'
+            "<h2>About this index</h2>"
+            "<p>%s entries: hymn names, their books and their printed pages. Index data only, "
+            "no hymn text.</p>"
+            "</div>" % total
+        )
     body.append("</section>")
     body.append(
         '<section class="filters">'

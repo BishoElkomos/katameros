@@ -312,6 +312,29 @@ footer nav { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 8px; }
 .chapnav a:hover { text-decoration: none; border-color: var(--gold); }
 
 /* فهرس الألحان */
+.h-intro {
+  max-width: 46rem;
+  margin: 0.4rem 0 1.1rem;
+  font-size: 0.97rem;
+  line-height: 1.95;
+}
+.h-intro h2 {
+  margin: 1rem 0 0.2rem;
+  font-size: 1rem;
+  font-weight: 700;
+}
+.h-intro h2:first-child {
+  margin-top: 0;
+}
+.h-intro p {
+  margin: 0 0 0.5rem;
+}
+@media (max-width: 40rem) {
+  .h-intro {
+    font-size: 0.98rem;
+    line-height: 2;
+  }
+}
 .filters {
   display: grid;
   gap: 0.6rem;
