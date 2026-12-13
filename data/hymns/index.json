@@ -3599,7 +3599,7 @@
   },
   {
    "book": "08 مزامير البصخة",
-   "printed_page": 6,
+   "printed_page": 167,
    "title": "مزمور الساعة الثانية عشرة ( لحن بيك إثرونوس )",
    "tune": "—",
    "pdf_page": 168,
@@ -3609,13 +3609,13 @@
    "verified": "نهائي",
    "second_read": "ؤ 1 مزمور الساعة الثانية عشرة ( لحن بيك إثرونوس ) ----------. دا ؤ",
    "agreement": 0.85,
-   "printed_page_basis": "مقروءة من الصفحة نفسها (طبقة النص)",
+   "printed_page_basis": "مقروءة من صورة الصفحة (OCR)",
    "title_raw": "مزمور الساعة الثانية عشرة لحن بيك إثروتوس -------- ل",
    "basis": "مراجعة بصرية على صورة الصفحة"
   },
   {
    "book": "08 مزامير البصخة",
-   "printed_page": 3,
+   "printed_page": 168,
    "title": "كتاب ألحان التسبحة الجزه الأول . 0",
    "tune": "—",
    "pdf_page": 169,
@@ -3623,12 +3623,12 @@
    "ocr_variants": 1,
    "kind": "ترتيب",
    "verified": "مش متحقق",
-   "printed_page_basis": "مقروءة من الصفحة نفسها (طبقة النص)",
+   "printed_page_basis": "مقروءة من صورة الصفحة (OCR)",
    "basis": "سطر إحالة لكتاب تاني مش عنوان لحن — محتاج مراجعة"
   },
   {
    "book": "08 مزامير البصخة",
-   "printed_page": 3,
+   "printed_page": 168,
    "title": "ا ‎١‏ كتاب ألحان التسبحة الجزة الفا ‎0١ ١...‏",
    "tune": "—",
    "pdf_page": 169,
@@ -3636,12 +3636,12 @@
    "ocr_variants": 1,
    "kind": "ترتيب",
    "verified": "مش متحقق",
-   "printed_page_basis": "مقروءة من الصفحة نفسها (طبقة النص)",
+   "printed_page_basis": "مقروءة من صورة الصفحة (OCR)",
    "basis": "سطر إحالة لكتاب تاني مش عنوان لحن — محتاج مراجعة"
   },
   {
    "book": "08 مزامير البصخة",
-   "printed_page": 3,
+   "printed_page": 168,
    "title": "ألحان طقس صلاة السجدة وصوم الرسل",
    "tune": "—",
    "pdf_page": 169,
@@ -3651,7 +3651,7 @@
    "verified": "نهائي",
    "second_read": "ظ ‎١‏ . ألحان طقس صلاة السجدة وصوم الرسل. ظ",
    "agreement": 0.89,
-   "printed_page_basis": "مقروءة من الصفحة نفسها (طبقة النص)",
+   "printed_page_basis": "مقروءة من صورة الصفحة (OCR)",
    "title_raw": "١ ‏ ألحان طقس صلاة السجدة وصوم الرسل",
    "basis": "مراجعة بصرية على صورة الصفحة"
   },
@@ -4621,7 +4621,7 @@
   },
   {
    "book": "11 ألحان التسبحة ج١",
-   "printed_page": "—",
+   "printed_page": 14,
    "title": "لحن ني إثنوس تيرو",
    "tune": "—",
    "pdf_page": 15,
@@ -4629,13 +4629,13 @@
    "ocr_variants": 1,
    "kind": "لحن",
    "verified": "نهائي",
-   "printed_page_basis": "مفيش رقم مطبوع في طبقة نص الصفحة",
+   "printed_page_basis": "مقروءة من صورة الصفحة (OCR)",
    "title_raw": "لحن ني انوس تيرم",
    "basis": "مراجعة بصرية على صورة الصفحة"
   },
   {
    "book": "11 ألحان التسبحة ج١",
-   "printed_page": "—",
+   "printed_page": 29,
    "title": "لحن مارين أوأونه",
    "tune": "—",
    "pdf_page": 30,
@@ -4643,13 +4643,13 @@
    "ocr_variants": 1,
    "kind": "لحن",
    "verified": "نهائي",
-   "printed_page_basis": "مفيش رقم مطبوع في طبقة نص الصفحة",
+   "printed_page_basis": "مقروءة من صورة الصفحة (OCR)",
    "title_raw": "لحن مارين أوأونه",
    "basis": "مراجعة بصرية على صورة الصفحة"
   },
   {
    "book": "11 ألحان التسبحة ج١",
-   "printed_page": "—",
+   "printed_page": 46,
    "title": "لحن تين أو إيه إنسوك",
    "tune": "—",
    "pdf_page": 47,
@@ -4657,12 +4657,12 @@
    "ocr_variants": 1,
    "kind": "لحن",
    "verified": "نهائي",
-   "printed_page_basis": "مفيش رقم مطبوع في طبقة نص الصفحة",
+   "printed_page_basis": "مقروءة من صورة الصفحة (OCR)",
    "basis": "مراجعة بصرية على صورة الصفحة"
   },
   {
    "book": "11 ألحان التسبحة ج١",
-   "printed_page": "—",
+   "printed_page": 52,
    "title": "لحن شيريه نيه ماريا",
    "tune": "—",
    "pdf_page": 53,
@@ -4670,13 +4670,13 @@
    "ocr_variants": 1,
    "kind": "لحن",
    "verified": "نهائي",
-   "printed_page_basis": "مفيش رقم مطبوع في طبقة نص الصفحة",
+   "printed_page_basis": "مقروءة من صورة الصفحة (OCR)",
    "title_raw": "لحن شيريه نيه ماريا",
    "basis": "مراجعة بصرية على صورة الصفحة"
   },
   {
    "book": "11 ألحان التسبحة ج١",
-   "printed_page": "—",
+   "printed_page": 55,
    "title": "لحن سيمؤتي",
    "tune": "—",
    "pdf_page": 56,
@@ -4684,13 +4684,13 @@
    "ocr_variants": 1,
    "kind": "لحن",
    "verified": "نهائي",
-   "printed_page_basis": "مفيش رقم مطبوع في طبقة نص الصفحة",
+   "printed_page_basis": "مقروءة من صورة الصفحة (OCR)",
    "title_raw": "لحن سيو",
    "basis": "مراجعة بصرية على صورة الصفحة"
   },
   {
    "book": "11 ألحان التسبحة ج١",
-   "printed_page": "—",
+   "printed_page": 59,
    "title": "لحن تيه أوى إن هيكانوس",
    "tune": "—",
    "pdf_page": 60,
@@ -4698,13 +4698,13 @@
    "ocr_variants": 1,
    "kind": "لحن",
    "verified": "نهائي",
-   "printed_page_basis": "مفيش رقم مطبوع في طبقة نص الصفحة",
+   "printed_page_basis": "مقروءة من صورة الصفحة (OCR)",
    "title_raw": "لحن تيه أوى إن هيكانوس",
    "basis": "مراجعة بصرية على صورة الصفحة"
   },
   {
    "book": "11 ألحان التسبحة ج١",
-   "printed_page": "—",
+   "printed_page": 63,
    "title": "لحن آف إيهن بى آرشى",
    "tune": "—",
    "pdf_page": 64,
@@ -4712,13 +4712,13 @@
    "ocr_variants": 1,
    "kind": "لحن",
    "verified": "نهائي",
-   "printed_page_basis": "مفيش رقم مطبوع في طبقة نص الصفحة",
+   "printed_page_basis": "مقروءة من صورة الصفحة (OCR)",
    "title_raw": "لحن آف إيهن بى آرشى",
    "basis": "مراجعة بصرية على صورة الصفحة"
   },
   {
    "book": "11 ألحان التسبحة ج١",
-   "printed_page": "—",
+   "printed_page": 65,
    "title": "لحن آفشوليه م إيروف",
    "tune": "—",
    "pdf_page": 66,
@@ -4726,13 +4726,13 @@
    "ocr_variants": 1,
    "kind": "لحن",
    "verified": "نهائي",
-   "printed_page_basis": "مفيش رقم مطبوع في طبقة نص الصفحة",
+   "printed_page_basis": "مقروءة من صورة الصفحة (OCR)",
    "title_raw": "لحن آفشوليه م لحن افشونيه م إيروف",
    "basis": "مراجعة بصرية على صورة الصفحة"
   },
   {
    "book": "11 ألحان التسبحة ج١",
-   "printed_page": "—",
+   "printed_page": 69,
    "title": "لحن إيقول هيتين ماريا (الصغير)",
    "tune": "—",
    "pdf_page": 70,
@@ -4742,13 +4742,13 @@
    "verified": "نهائي",
    "second_read": "لحن إيفول هيتين ماريا (الصغير) أ",
    "agreement": 0.64,
-   "printed_page_basis": "مفيش رقم مطبوع في طبقة نص الصفحة",
+   "printed_page_basis": "مقروءة من صورة الصفحة (OCR)",
    "title_raw": "لحن إيقول هيتين ماريا ‎١ ‏ لحن إيفول هيتين ماريا الصغير",
    "basis": "مراجعة بصرية على صورة الصفحة"
   },
   {
    "book": "11 ألحان التسبحة ج١",
-   "printed_page": "—",
+   "printed_page": 70,
    "title": "المقدمة السنوي للطرح والدفنار في الأيام الآدام",
    "tune": "—",
    "pdf_page": 71,
@@ -4758,13 +4758,13 @@
    "verified": "نهائي",
    "second_read": "المقدمة السنوي للطرح والدفنار في الأيام الآدام",
    "agreement": 0.89,
-   "printed_page_basis": "مفيش رقم مطبوع في طبقة نص الصفحة",
+   "printed_page_basis": "مقروءة من صورة الصفحة (OCR)",
    "title_raw": "ظ المقدمة السنو يي للطر 54 الدفنار في الأيام الآدام ظ",
    "basis": "مراجعة بصرية على صورة الصفحة"
   },
   {
    "book": "11 ألحان التسبحة ج١",
-   "printed_page": "—",
+   "printed_page": 72,
    "title": "المقدمة السنوي للطرح والدفنار في الأيام",
    "tune": "سنوي",
    "pdf_page": 73,
@@ -4775,11 +4775,11 @@
    "second_read": "المقدمة السنوي للطرح و الدفنار في الأيام",
    "agreement": 0.99,
    "basis": "قراءتان متطابقتان",
-   "printed_page_basis": "مفيش رقم مطبوع في طبقة نص الصفحة"
+   "printed_page_basis": "مقروءة من صورة الصفحة (OCR)"
   },
   {
    "book": "11 ألحان التسبحة ج١",
-   "printed_page": "—",
+   "printed_page": 73,
    "title": "لبش آدام ليوم الاثنين",
    "tune": "—",
    "pdf_page": 74,
@@ -4787,13 +4787,13 @@
    "ocr_variants": 1,
    "kind": "لحن",
    "verified": "نهائي",
-   "printed_page_basis": "مفيش رقم مطبوع في طبقة نص الصفحة",
+   "printed_page_basis": "مقروءة من صورة الصفحة (OCR)",
    "title_raw": "لبش آدام ليوم أبش آدام ليوم لاثنين_",
    "basis": "مراجعة بصرية على صورة الصفحة"
   },
   {
    "book": "11 ألحان التسبحة ج١",
-   "printed_page": "—",
+   "printed_page": 76,
    "title": "لبش آدام ليوم الثلاثاء",
    "tune": "—",
    "pdf_page": 77,
@@ -4801,13 +4801,13 @@
    "ocr_variants": 1,
    "kind": "لحن",
    "verified": "نهائي",
-   "printed_page_basis": "مفيش رقم مطبوع في طبقة نص الصفحة",
+   "printed_page_basis": "مقروءة من صورة الصفحة (OCR)",
    "title_raw": "لبش آدام ليوم الثلاثا",
    "basis": "مراجعة بصرية على صورة الصفحة"
   },
   {
    "book": "11 ألحان التسبحة ج١",
-   "printed_page": "—",
+   "printed_page": 78,
    "title": "ظ لبش واطس ليوم الأربعاء بشن سنوي",
    "tune": "سنوي",
    "pdf_page": 79,
@@ -4818,11 +4818,11 @@
    "second_read": "لبش واطس ليوم الأربعاء بشن اسنوي)",
    "agreement": 0.94,
    "basis": "قراءتان متطابقتان",
-   "printed_page_basis": "مفيش رقم مطبوع في طبقة نص الصفحة"
+   "printed_page_basis": "مقروءة من صورة الصفحة (OCR)"
   },
   {
    "book": "11 ألحان التسبحة ج١",
-   "printed_page": "—",
+   "printed_page": 82,
    "title": "لبش واطس ليوم الخميس (بالحن السنوي)",
    "tune": "سنوي",
    "pdf_page": 83,
@@ -4830,13 +4830,13 @@
    "ocr_variants": 1,
    "kind": "لحن",
    "verified": "نهائي",
-   "printed_page_basis": "مفيش رقم مطبوع في طبقة نص الصفحة",
+   "printed_page_basis": "مقروءة من صورة الصفحة (OCR)",
    "title_raw": "لبش واطس ليوم الخميس ‎١‏ بالحن السنوي",
    "basis": "مراجعة بصرية على صورة الصفحة"
   },
   {
    "book": "11 ألحان التسبحة ج١",
-   "printed_page": "—",
+   "printed_page": 85,
    "title": "لُبش واطس ليوم الجمعة ( باللحن السنوي )",
    "tune": "سنوي",
    "pdf_page": 86,
@@ -4846,13 +4846,13 @@
    "verified": "نهائي",
    "second_read": "ظ لبش واطس ليوم اله لجمعة ( بالئحن السنوي) ظ",
    "agreement": 0.89,
-   "printed_page_basis": "مفيش رقم مطبوع في طبقة نص الصفحة",
+   "printed_page_basis": "مقروءة من صورة الصفحة (OCR)",
    "title_raw": "لبش واطس ليوم الج لجمعة بالئحن السنوي",
    "basis": "مراجعة بصرية على صورة الصفحة"
   },
   {
    "book": "11 ألحان التسبحة ج١",
-   "printed_page": "—",
+   "printed_page": 91,
    "title": "لحن آريه تين ثونتى",
    "tune": "—",
    "pdf_page": 92,
@@ -4860,13 +4860,13 @@
    "ocr_variants": 1,
    "kind": "لحن",
    "verified": "نهائي",
-   "printed_page_basis": "مفيش رقم مطبوع في طبقة نص الصفحة",
+   "printed_page_basis": "مقروءة من صورة الصفحة (OCR)",
    "title_raw": "لحن آريه تين ثونتى",
    "basis": "مراجعة بصرية على صورة الصفحة"
   },
   {
    "book": "11 ألحان التسبحة ج١",
-   "printed_page": "—",
+   "printed_page": 97,
    "title": "لحن بى أؤواى إيقول",
    "tune": "—",
    "pdf_page": 98,
@@ -4874,13 +4874,13 @@
    "ocr_variants": 1,
    "kind": "لحن",
    "verified": "نهائي",
-   "printed_page_basis": "مفيش رقم مطبوع في طبقة نص الصفحة",
+   "printed_page_basis": "مقروءة من صورة الصفحة (OCR)",
    "title_raw": "لحن بى أؤواى إيقول",
    "basis": "مراجعة بصرية على صورة الصفحة"
   },
   {
    "book": "11 ألحان التسبحة ج١",
-   "printed_page": "—",
+   "printed_page": 100,
    "title": "لحن تى بارثينوس",
    "tune": "—",
    "pdf_page": 101,
@@ -4888,7 +4888,7 @@
    "ocr_variants": 1,
    "kind": "لحن",
    "verified": "نهائي",
-   "printed_page_basis": "مفيش رقم مطبوع في طبقة نص الصفحة",
+   "printed_page_basis": "مقروءة من صورة الصفحة (OCR)",
    "title_raw": "لحن تى بارثينوس",
    "basis": "مراجعة بصرية على صورة الصفحة"
   },
