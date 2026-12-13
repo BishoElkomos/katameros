@@ -26,6 +26,7 @@ import os
 import re
 
 from . import agpeya as agp
+from . import hymns as hym
 from . import bible as bib
 from . import calendar as cal
 from . import programme
@@ -77,6 +78,7 @@ NAV = {
         ("/synaxarion", "السنكسار"),
         ("/agpeya", "الأجبية"),
         ("/bible", "الكتاب المقدس"),
+        ("/hymns", "فهرس الألحان"),
         ("/search", "بحث"),
     ],
     "en": [
@@ -1154,6 +1156,73 @@ def search_page(lang: str, base: str) -> tuple[str, str]:
         if lang == "ar"
         else "Search the Katameros days by date or occasion."
     )
+    return path, shell(lang, path, title, description, "".join(body), base)
+
+
+def hymns_page(lang: str, base: str) -> tuple[str, str]:
+    """The hymn index: a filterable table of names, books and pages, no text."""
+    rows = hym.rows()
+    seasons = sorted({r["book"] for r in rows})
+    kinds = sorted({r["kind"] for r in rows})
+    tunes = sorted({r["tune"] for r in rows})
+    notations = sorted({r["notation"] for r in rows})
+    total = digits(len(rows), lang)
+
+    def options(values):
+        return "".join('<option value="%s">%s</option>' % (esc(v), esc(v)) for v in values)
+
+    body = ['<section class="page-head">']
+    body.append("<h1>%s</h1>" % "فهرس الألحان"
+                if lang == "ar" else "<h1>Hymn index</h1>")
+    body.append(
+        "<p>%s</p>"
+        % (
+            "أسماء الألحان ومواضعها في كتب الألحان المطبوعة: %s بندًا. البيانات بس — "
+            "أسماء وصفحات وأنواع، من غير أي نص من الكتب." % total
+            if lang == "ar"
+            else "%s entries: hymn names, their books and their pages. Index data only, no hymn text." % total
+        )
+    )
+    body.append("</section>")
+    body.append(
+        '<section class="filters">'
+        '<label>%s<input id="h-q" type="search" autocomplete="off" placeholder="%s"/></label>'
+        '<label>%s<select id="h-book"><option value="">%s</option>%s</select></label>'
+        '<label>%s<select id="h-kind"><option value="">%s</option>%s</select></label>'
+        '<label>%s<select id="h-tune"><option value="">%s</option>%s</select></label>'
+        '<label>%s<select id="h-notation"><option value="">%s</option>%s</select></label>'
+        '<p class="count" id="h-count"></p>'
+        "</section>"
+        % (
+            "ابحث باسم اللحن",
+            "مزمور، ذكصولوجية، أوشية…",
+            "الموسم",
+            "كل المواسم",
+            options(seasons),
+            "النوع",
+            "كل الأنواع",
+            options(kinds),
+            "الطقس",
+            "كل الأطقس",
+            options(tunes),
+            "التدوين",
+            "الكل",
+            options(notations),
+        )
+    )
+    body.append(
+        '<section class="hymns"><table id="h-table"><thead><tr>'
+        "<th>%s</th><th>%s</th><th>%s</th><th>%s</th><th>%s</th>"
+        "</tr></thead><tbody></tbody></table></section>"
+        % ("اسم اللحن", "الموسم", "الصفحة", "النوع", "الطقس")
+    )
+    body.append('<p class="note">%s</p>' % esc(hym.COPYRIGHT))
+    body.append('<noscript><p>%s</p></noscript>'
+                % "الفهرس بيتفلتر بالجافاسكريبت. من غيرها تقدر تشوف كل البنود في /hymns.json.")
+    body.append('<script src="/assets/hymns.js" defer></script>')
+    path = "/hymns"
+    title = "فهرس الألحان | القطمارس"
+    description = "فهرس ألحان الكنيسة القبطية: الاسم والكتاب والصفحة، مع فلترة بالموسم والنوع والطقس."
     return path, shell(lang, path, title, description, "".join(body), base)
 
 

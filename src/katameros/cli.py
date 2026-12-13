@@ -150,6 +150,11 @@ def build(args) -> int:
                 _write_file(out, path.lstrip("/") + ".html", page)
                 count += 1
         if lang == "ar":
+            # The hymn index and the Bible text the site carries are Arabic
+            # editions, so their sections are Arabic only, like the Agpeya.
+            path, page = render.hymns_page("ar", args.base)
+            _write_file(out, path.lstrip("/") + ".html", page)
+            count += 1
             # The Bible text the site carries is the Arabic edition, so the
             # section that publishes it is Arabic only, like the Agpeya.
             path, page = render.bible_index_page(lang, args.base)
@@ -184,6 +189,8 @@ def build(args) -> int:
             path, page = render.synaxarion_page(snapshot, month_number, day_number, lang, args.base)
             _write_file(out, path.lstrip("/") + ".html", page)
             count += 1
+        if lang == "ar":
+            _write_file(out, "hymns.json", render.hym.site_json())
         _write_file(
             out,
             "days-%s.json" % lang,
@@ -201,6 +208,7 @@ def build(args) -> int:
         ("/calendar", "/en/calendar"),
         ("/occasions", "/en/occasions"),
         ("/search", "/en/search"),
+        ("/hymns", "/hymns"),
         ("/synaxarion", "/en/synaxarion"),
         ("/agpeya", "/agpeya"),
         ("/bible", "/bible"),

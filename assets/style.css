@@ -310,3 +310,66 @@ footer nav { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 8px; }
   font-variant-numeric: tabular-nums;
 }
 .chapnav a:hover { text-decoration: none; border-color: var(--gold); }
+
+/* فهرس الألحان */
+.filters {
+  display: grid;
+  gap: 0.6rem;
+  grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr));
+  margin: 1rem 0;
+}
+.filters label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-size: 0.9rem;
+}
+.filters input,
+.filters select {
+  font: inherit;
+  padding: 0.45rem 0.5rem;
+  border: 1px solid var(--line, #cfd6e4);
+  border-radius: 0.4rem;
+  background: #fff;
+  color: inherit;
+  width: 100%;
+}
+.filters .count {
+  grid-column: 1 / -1;
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--muted, #55617a);
+}
+.hymns {
+  overflow-x: auto;
+}
+.hymns table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+.hymns th,
+.hymns td {
+  text-align: start;
+  padding: 0.45rem 0.5rem;
+  border-bottom: 1px solid var(--line, #e2e7f0);
+  vertical-align: top;
+}
+.hymns th {
+  background: var(--wash, #f3f6fb);
+  font-weight: 600;
+  position: sticky;
+  top: 0;
+}
+.hymns td.title {
+  min-width: 14rem;
+}
+@media (max-width: 40rem) {
+  .hymns table {
+    font-size: 0.88rem;
+  }
+  .hymns th:nth-child(4),
+  .hymns td:nth-child(4) {
+    display: none;
+  }
+}
