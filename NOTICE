@@ -11,7 +11,7 @@ licences of the data we ship travel with the data.
    Licence: MIT (full text in data/LICENSE-katameros-api)
    Used for: the annual, Sunday, Great Lent and Pentecost reading tables, the
    feast and fast names, the section and reading metadata, and the Synaxarium
-   titles. The pinned snapshot in data/ records the upstream commit, the date
+   (titles and full text, as that database carries it). The pinned snapshot in data/ records the upstream commit, the date
    and the SHA-256 of the database it was extracted from.
 
 2. Bible text — Arabic Van Dyck (الكتاب المقدس — فان دايك)
@@ -22,10 +22,20 @@ licences of the data we ship travel with the data.
    its publisher and is never copied into this repository.
 
 4. Synaxarium text
-   Only the titles are shipped, as a list of the commemorations of the day.
-   The full text is not reproduced here; the pages link to the source.
+   Reproduced in full from the katameros-api database named in 1, in Arabic and
+   English, without edits. The text itself is the traditional Coptic
+   Synaxarium; the MIT licence covers that project's code. Every page showing
+   it names the source.
 
-5. Fonts — Amiri
+5. Agpeya text — abanoubha/agpeya
+   https://github.com/abanoubha/agpeya
+   Licence: MIT, Copyright (c) 2023 Abanoub Hanna
+   Used for: the seven hours of the Agpeya, Arabic edition only, copied out of
+   that project's database untouched by data/extract/agpeya.py. The text itself
+   is the traditional Agpeya of the Coptic Church; every page showing it names
+   the source and this copyright.
+
+6. Fonts — Amiri
    https://github.com/alif-type/amiri
    Licence: SIL Open Font License 1.1 (full text in assets/fonts/OFL.txt)
    Shipped subset to Arabic only, in assets/fonts/amiri-ar.woff2. The UI uses

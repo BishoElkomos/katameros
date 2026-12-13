@@ -721,7 +721,12 @@ def calendar_month_page(year: int, month: int, lang: str, base: str, index: dict
 
 
 def _agpeya_paragraphs(text: str) -> str:
-    """The piece as paragraphs, exactly as the source wrote it."""
+    """The piece as paragraphs, in the words the source wrote.
+
+    The source stores its line breaks escaped (a backslash and an "n" instead of
+    a break), so they are turned back into real breaks here. No word changes.
+    """
+    text = text.replace("\\r\\n", "\n").replace("\\n", "\n").replace("\\t", " ").replace("\\r", "\n")
     blocks = [block.strip() for block in re.split(r"\n\s*\n", text) if block.strip()]
     if not blocks:
         blocks = [text.strip()]
