@@ -40,14 +40,13 @@ def _dash(value) -> str:
 
 
 def season_of(book: str) -> str:
-    """A short season label, with the book number in the page's own digits.
+    """The book's name alone: «السنوي», «كيهك والميلاد».
 
-    No zero padding: the Arabic-Indic zero is a bare dot, so a padded «٠١»
-    reads as «١.» on the page.  Order comes from the index, not the label.
+    The number stays in the index, where it orders the rows; on the page it only
+    added noise, and the Arabic-Indic zero reads as a stray dot in this font.
     """
     label = book.replace("— ", "").strip()
-    label = re.sub(r"^0(\d)\s", lambda m: m.group(1) + " ", label)
-    return label.translate(ARABIC_DIGITS)
+    return re.sub(r"^\d+\s+", "", label).strip()
 
 
 def rows() -> list[dict]:
