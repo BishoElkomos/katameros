@@ -259,3 +259,25 @@ footer nav { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 8px; }
   color: var(--ink, #1d1b18);
 }
 .reminder input { font: inherit; padding: 4px 8px; border: 1px solid var(--line); border-radius: 8px; }
+
+/* The Synaxarium: a month of day links, then the day's entries */
+.month-block { margin: 0 0 28px; }
+.day-links { list-style: none; padding: 0; margin: 8px 0 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.day-links a {
+  display: inline-block;
+  padding: 6px 14px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--ink);
+}
+.synaxarion-entry { line-height: 1.95; margin: 0 0 24px; }
+.synaxarion-entry p { margin: 0 0 14px; }
+.synaxarion-link { margin: 0 0 24px; }
+.synaxarion-link a {
+  display: inline-block;
+  padding: 8px 16px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--ink);
+}
+.source { font-size: 13px; color: var(--ink-soft); border-top: 1px solid var(--line); padding-top: 12px; margin-top: 28px; }

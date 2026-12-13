@@ -95,6 +95,19 @@ def build(args) -> int:
                 path, page = render.calendar_month_page(year, month, lang, args.base, index)
                 _write_file(out, path.lstrip("/") + ".html", page)
                 count += 1
+        path, page = render.synaxarion_index_page(snapshot, lang, args.base)
+        _write_file(out, path.lstrip("/") + ".html", page)
+        count += 1
+        table = snapshot.synaxarium.get(render.syn.LANG_KEY[lang], {})
+        for key in table:
+            month_text, _, day_text = key.partition(".")
+            try:
+                month_number, day_number = int(month_text), int(day_text)
+            except ValueError:
+                continue
+            path, page = render.synaxarion_page(snapshot, month_number, day_number, lang, args.base)
+            _write_file(out, path.lstrip("/") + ".html", page)
+            count += 1
         _write_file(out, "days-%s.json" % lang, render.search_index_json(index, lang))
 
 
@@ -103,7 +116,17 @@ def build(args) -> int:
         ("/calendar", "/en/calendar"),
         ("/occasions", "/en/occasions"),
         ("/search", "/en/search"),
+        ("/synaxarion", "/en/synaxarion"),
     ]
+    for key in snapshot.synaxarium.get("3", {}):
+        month_text, _, day_text = key.partition(".")
+        try:
+            sitemap_pairs.append(
+                ("/synaxarion/%d/%d" % (int(month_text), int(day_text)),
+                 "/en/synaxarion/%d/%d" % (int(month_text), int(day_text)))
+            )
+        except ValueError:
+            continue
     for year in years:
         sitemap_pairs.append(("/calendar/%d" % year, "/en/calendar/%d" % year))
         for month in range(1, 14):

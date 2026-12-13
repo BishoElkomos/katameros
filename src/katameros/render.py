@@ -27,6 +27,7 @@ import os
 from . import calendar as cal
 from . import programme
 from . import readings as rd
+from . import synaxarion as syn
 from .lectionary import DayReadings
 
 SITE_NAME = {"ar": "القطمارس", "en": "Katameros"}
@@ -70,12 +71,14 @@ NAV = {
         ("/", "القطمارس"),
         ("/calendar", "التقويم القبطي"),
         ("/occasions", "الأعياد والأصوام"),
+        ("/synaxarion", "السنكسار"),
         ("/search", "بحث"),
     ],
     "en": [
         ("/en/", "Katameros"),
         ("/en/calendar", "Coptic calendar"),
         ("/en/occasions", "Feasts &amp; fasts"),
+        ("/en/synaxarion", "Synaxarium"),
         ("/en/search", "Search"),
     ],
 }
@@ -380,6 +383,22 @@ def day_page(
         ))
         body.append("</div>")
         body.append("</section>")
+
+    coptic_year, coptic_month, coptic_day = cal.to_coptic(day)
+    body.append(
+        '<p class="synaxarion-link"><a href="%s">%s</a></p>'
+        % (
+            ("/synaxarion/%d/%d" % (coptic_month, coptic_day))
+            if lang == "ar"
+            else ("/en/synaxarion/%d/%d" % (coptic_month, coptic_day)),
+            esc(
+                "سنكسار %d %s" % (coptic_day, cal.month_name(coptic_month, "ar"))
+                if lang == "ar"
+                else "Synaxarium for %d %s"
+                % (coptic_day, cal.month_name(coptic_month, "en"))
+            ),
+        )
+    )
 
     nav = []
     if first_day <= day - _dt.timedelta(days=1) <= last_day:
@@ -692,6 +711,91 @@ def calendar_month_page(year: int, month: int, lang: str, base: str, index: dict
         else "Every day of %s %d with its Gregorian date and occasion."
         % (cal.month_name(month, lang), year)
     )
+    return path, shell(lang, path, title, description, "".join(body), base)
+
+
+def synaxarion_index_page(snapshot, lang: str, base: str) -> tuple[str, str]:
+    """Every day of the Coptic year that has a Synaxarium entry."""
+    from . import synaxarion as syn
+
+    table = snapshot.synaxarium.get(syn.LANG_KEY[lang], {})
+    days_by_month: dict = {}
+    for key in table:
+        month_text, _, day_text = key.partition(".")
+        try:
+            days_by_month.setdefault(int(month_text), []).append(int(day_text))
+        except ValueError:
+            continue
+
+    body = ['<section class="page-head">']
+    body.append(
+        '<p class="eyebrow">%s</p>' % ("القطمارس" if lang == "ar" else "Katameros")
+    )
+    body.append("<h1>%s</h1>" % ("السنكسار" if lang == "ar" else "The Synaxarium"))
+    body.append(
+        '<p class="lede">%s</p>'
+        % (
+            "سير القديسين والشهداء لكل يوم من أيام السنة القبطية."
+            if lang == "ar"
+            else "The lives of the saints and martyrs for every day of the Coptic year."
+        )
+    )
+    body.append("</section>")
+    for month in sorted(days_by_month):
+        body.append('<section class="month-block">')
+        body.append("<h2>%s</h2>" % esc(cal.month_name(month, lang)))
+        body.append('<ul class="day-links">')
+        for day in sorted(set(days_by_month[month])):
+            href = (
+                "/synaxarion/%d/%d" % (month, day)
+                if lang == "ar"
+                else "/en/synaxarion/%d/%d" % (month, day)
+            )
+            body.append(
+                '<li><a href="%s">%s</a></li>'
+                % (href, esc(digits("%d %s" % (day, cal.month_name(month, lang)), lang)))
+            )
+        body.append("</ul>")
+        body.append("</section>")
+    body.append('<p class="source">%s</p>' % syn.ATTRIBUTION[lang])
+
+    path = "/synaxarion" if lang == "ar" else "/en/synaxarion"
+    title = "السنكسار | القطمارس" if lang == "ar" else "The Synaxarium | Katameros"
+    description = (
+        "سنكسار الكنيسة القبطية لكل يوم من أيام السنة، بالنص الكامل."
+        if lang == "ar"
+        else "The Coptic Synaxarium for every day of the year, in full."
+    )
+    return path, shell(lang, path, title, description, "".join(body), base)
+
+
+def synaxarion_page(snapshot, month: int, day: int, lang: str, base: str) -> tuple[str, str]:
+    """One Coptic day's Synaxarium, in full."""
+    from . import synaxarion as syn
+
+    items = syn.entries(snapshot, month, day, lang)
+    path = (
+        "/synaxarion/%d/%d" % (month, day)
+        if lang == "ar"
+        else "/en/synaxarion/%d/%d" % (month, day)
+    )
+    index_path = "/synaxarion" if lang == "ar" else "/en/synaxarion"
+
+    body = ['<article class="synaxarion">']
+    body.append('<section class="page-head">')
+    body.append(
+        '<p class="eyebrow"><a href="%s">%s</a></p>'
+        % (index_path, "السنكسار" if lang == "ar" else "The Synaxarium")
+    )
+    body.append("<h1>%s</h1>" % esc(syn.day_title(month, day, lang)))
+    body.append("</section>")
+    for item in items:
+        body.append('<section class="synaxarion-entry">%s</section>' % item["html"])
+    body.append('<p class="source">%s</p>' % syn.ATTRIBUTION[lang])
+    body.append("</article>")
+
+    title = "%s | %s" % (syn.day_title(month, day, lang), SITE_NAME[lang])
+    description = (items[0]["text"][:155] + "…") if items else syn.day_title(month, day, lang)
     return path, shell(lang, path, title, description, "".join(body), base)
 
 
