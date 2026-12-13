@@ -21,6 +21,14 @@ class RiteData(unittest.TestCase):
         for slug in slugs:
             self.assertRegex(slug, r"^[a-z0-9-]+$")
 
+    def test_the_count_matches_the_rows(self):
+        for book in rites.books():
+            self.assertEqual(book["section_count"], len(book["sections"]), book["id"])
+
+    def test_the_count_is_written_as_a_word(self):
+        for book in rites.books():
+            self.assertRegex(rites.count_word(book["section_count"]), r"^[\u0600-\u06FF ]+$")
+
     def test_sections_are_ordered_and_inside_the_book(self):
         for book in rites.books():
             pages = [s["page"] for s in book["sections"]]

@@ -46,6 +46,32 @@ def book(slug: str):
     return None
 
 
+COUNT_WORDS = {
+    0: "صفر",
+    1: "واحد",
+    2: "اثنان",
+    3: "ثلاثة",
+    4: "أربعة",
+    5: "خمسة",
+    6: "ستة",
+    7: "سبعة",
+    8: "ثمانية",
+    9: "تسعة",
+    10: "عشرة",
+    11: "أحد عشر",
+    12: "اثنا عشر",
+}
+
+
+def count_word(number: int) -> str:
+    """A small count as an Arabic word.
+
+    Arabic-Indic ٥ is a bare circle and reads as a zero at small sizes, so the
+    number of sections is written out rather than set in digits.
+    """
+    return COUNT_WORDS.get(int(number), str(number))
+
+
 def match_day(title: str) -> list:
     """The books that serve a day whose occasion title is ``title``.
 
