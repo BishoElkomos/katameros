@@ -70,7 +70,9 @@ def clean_lines(text: str) -> list:
     for symbol in NOISE:
         text = text.replace(symbol, "")
     lines = [re.sub(r"[ \t]+", " ", line).strip() for line in text.split("\n")]
-    lines = [line for line in lines if line]
+    # a line with no letters or digits at all is layout noise (a stray bracket,
+    # a diaeresis), never text: dropping it keeps it out of the section headings
+    lines = [line for line in lines if any(ch.isalnum() for ch in line)]
     merged = []
     for line in lines:
         if merged and not merged[-1].endswith(SENTENCE_END) and len(merged[-1]) > 25:
