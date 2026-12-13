@@ -368,15 +368,6 @@ def day_page(
         )
         if programme_note:
             body.append('<p class="programme-note">%s</p>' % esc(programme_note))
-        body.append(
-            '<p class="programme-source">%s</p>'
-            % (
-                "بيانات البرنامج من كتيّب برنامج قراءة الكنيسة — كنيسة العذراء ومارمينا بمنيا القمح"
-                if lang == "ar"
-                else "The programme's dates and portions come from the church's printed reading "
-                "programme (Church of St Mary &amp; St Mina, Minya al-Qamh)."
-            )
-        )
         if programme_portions:
             body.append('<ul class="programme-list">')
             for portion in programme_portions:

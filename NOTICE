@@ -44,13 +44,5 @@ licences of the data we ship travel with the data.
    Shipped subset to Arabic only, in assets/fonts/amiri-ar.woff2. The UI uses
    the reader's own system fonts, so no other font is downloaded.
 
-7. Reading programme 2026 — كتيّب برنامج قراءة الكنيسة
-   Church of St Mary & St Mina, Minya al-Qamh (كنيسة العذراء ومارمينا بمنيا القمح).
-   Used for: data/programme-2026.json, the day-by-day portions read in that
-   programme, read out of the printed booklet by data/extract/reading_plan.py.
-   The booklet states no licence. The table itself is a schedule of dates and
-   readings; the compilation is the church's. Every page that shows it names
-   the booklet and the church, and permission to republish is being sought.
-
 Nothing in this repository relicenses the material listed above. Where a
 source's licence is stricter than ours, that licence wins for that material.
