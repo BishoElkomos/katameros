@@ -25,6 +25,7 @@ import json
 import os
 
 from . import calendar as cal
+from . import programme
 from . import readings as rd
 from .lectionary import DayReadings
 
@@ -321,6 +322,38 @@ def day_page(
         )
     )
     body.append("</header>")
+
+    # What the church's reading programme asks for this day, beside the day's
+    # lectionary readings. The programme is a separate table from the lectionary
+    # and covers the 2026 calendar year.
+    programme_portions = programme.portions(day, lang)
+    programme_note = programme.note(day) if lang == "ar" else ""
+    if programme_portions or programme_note:
+        body.append('<section class="programme">')
+        body.append(
+            "<h2>%s</h2>"
+            % ("برنامج قراءة الكنيسة" if lang == "ar" else "The church's reading programme")
+        )
+        if programme_note:
+            body.append('<p class="programme-note">%s</p>' % esc(programme_note))
+        if programme_portions:
+            body.append('<ul class="programme-list">')
+            for portion in programme_portions:
+                body.append("<li>%s</li>" % esc(portion["label"]))
+            body.append("</ul>")
+        body.append(
+            '<div class="programme-actions" data-date="%s">' % day.isoformat()
+        )
+        body.append(
+            '<button type="button" class="done-button">%s</button>'
+            % ("تم القراءة" if lang == "ar" else "Mark as read")
+        )
+        body.append(
+            '<label class="reminder">%s <input type="time" class="reminder-time" value="17:00"></label>'
+            % ("تذكير يومي" if lang == "ar" else "Daily reminder")
+        )
+        body.append("</div>")
+        body.append("</section>")
 
     nav = []
     if first_day <= day - _dt.timedelta(days=1) <= last_day:

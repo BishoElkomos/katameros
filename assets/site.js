@@ -53,3 +53,53 @@
 
   input.addEventListener('input', function () { if (rows) search(input.value); });
 })();
+
+/* The reading programme on a day page: a local "done" mark and a daily
+   reminder. Both live in localStorage; nothing leaves the device. */
+(function () {
+  var box = document.querySelector('.programme-actions');
+  if (!box) return;
+  var date = box.getAttribute('data-date');
+  var doneKey = 'katameros:done:' + date;
+  var button = box.querySelector('.done-button');
+  var timeInput = box.querySelector('.reminder-time');
+
+  function paint() {
+    var done = localStorage.getItem(doneKey) === '1';
+    button.classList.toggle('is-done', done);
+    button.textContent = done ? 'تم ✓' : 'تم القراءة';
+    button.setAttribute('aria-pressed', done ? 'true' : 'false');
+  }
+
+  button.addEventListener('click', function () {
+    if (localStorage.getItem(doneKey) === '1') {
+      localStorage.removeItem(doneKey);
+    } else {
+      localStorage.setItem(doneKey, '1');
+    }
+    paint();
+  });
+
+  var saved = localStorage.getItem('katameros:reminder');
+  if (saved) timeInput.value = saved;
+  timeInput.addEventListener('change', function () {
+    localStorage.setItem('katameros:reminder', timeInput.value);
+    if (window.Notification && Notification.permission === 'default') {
+      Notification.requestPermission();
+    }
+  });
+
+  paint();
+
+  if (!window.Notification || Notification.permission !== 'granted') return;
+  var parts = (localStorage.getItem('katameros:reminder') || '17:00').split(':');
+  var now = new Date();
+  var target = new Date(now.getFullYear(), now.getMonth(), now.getDate(),
+                        Number(parts[0]), Number(parts[1]), 0, 0);
+  var wait = target - now;
+  if (wait <= 0 || wait > 12 * 60 * 60 * 1000) return;
+  setTimeout(function () {
+    if (localStorage.getItem(doneKey) === '1') return;
+    new Notification('برنامج القراءة', { body: 'قراءة النهارده مستنياك', icon: '/icon-192.png' });
+  }, wait);
+})();

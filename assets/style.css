@@ -229,3 +229,24 @@ footer nav { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 8px; }
   body { background: #fff; color: #000; font-size: 12pt; }
   .text { font-size: 13pt; }
 }
+
+/* The reading programme card on a day page */
+.programme {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 16px 18px;
+  margin: 0 0 24px;
+  background: var(--paper, #fffdf8);
+}
+.programme h2 { font-size: 18px; margin: 0 0 8px; }
+.programme-note { margin: 0 0 8px; color: var(--accent, #a3123a); font-weight: 600; }
+.programme-list { margin: 0; padding-inline-start: 20px; line-height: 1.9; }
+.programme-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 14px; }
+.done-button {
+  font: inherit; padding: 8px 18px; border-radius: 999px;
+  border: 1px solid var(--accent, #a3123a); background: transparent;
+  color: var(--accent, #a3123a); cursor: pointer;
+}
+.done-button.is-done { background: var(--accent, #a3123a); color: #fff; }
+.reminder { font-size: 14px; color: var(--ink-soft); display: inline-flex; gap: 6px; align-items: center; }
+.reminder input { font: inherit; padding: 4px 8px; border: 1px solid var(--line); border-radius: 8px; }
