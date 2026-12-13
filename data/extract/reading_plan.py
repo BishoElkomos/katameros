@@ -112,6 +112,8 @@ WORD_FIXES = {
     "اخلميس": "الخميس",
     "اجلمعة": "الجمعة",
     "مالحظات": "ملاحظات",
+    "الميالد": "الميلاد",
+    "العبدر": "عيد النيروز",
     "الثالثاء": "الثلاثاء",
 }
 
@@ -128,6 +130,10 @@ def normalise(line: str) -> str:
     text = text.replace("األ", "الأ").replace("اإل", "الإ").replace("اآل", "الآ")
     for broken, fixed in WORD_FIXES.items():
         text = text.replace(broken, fixed)
+    # The same ligature reversal inside a word: "اخلميس" for "الخميس",
+    # "امليالد" for "الميلاد". A word that opens with alef + one letter + lam is
+    # that shape; real "ال" words have the lam second, so they do not match.
+    text = re.sub(r"(?<![\u0621-\u064A])ا([\u0621-\u064A])ل", r"ال\1", text)
     return re.sub(r"\s+", " ", text).strip()
 
 
@@ -224,7 +230,11 @@ NUMBERED = {
 }
 
 BOOK_ALT = "|".join(sorted((re.escape(name) for name in BOOKS), key=len, reverse=True))
-TOKEN_RE = re.compile(r"(?P<book>%s)|(?P<digits>\d+(?:\s*[،,]\s*\d+)*)" % BOOK_ALT)
+# A book name only counts as a whole word: "الميلاد" is a feast, not "مل".
+TOKEN_RE = re.compile(
+    r"(?P<book>(?<![\u0621-\u064A])(?:%s)(?![\u0621-\u064A]))|(?P<digits>\d+(?:\s*[،,]\s*\d+)*)"
+    % BOOK_ALT
+)
 
 
 def max_chapters(book):
@@ -322,10 +332,17 @@ def parse_row(day, line, expected_coptic=None):
         if over:
             problems.append("%s: chapters past the end of the book %s" % (book, over))
         portions.append({"book": book, "book_token": segment["token"], "chapters": chapters})
+    # Whatever is left once the books and numbers are gone is the notes cell:
+    # a feast name on a day with no portions, or a remark beside one.
+    leftover = TOKEN_RE.sub(" ", rest)
+    notes = re.sub(r"[\d\s،,.()]+", " ", leftover).strip()
+    if not portions and not notes:
+        problems.append("no reading and no note in this row")
     return {
         "day": day,
         "coptic_day": coptic,
         "readings": portions,
+        "notes": notes,
         "problems": problems,
     }
 
