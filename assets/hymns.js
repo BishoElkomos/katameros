@@ -57,7 +57,7 @@
   }
 
   function paint() {
-    var shown = rows.filter(matches);
+    var shown = rows.filter(function (row) { return matches(row, false); });
     var frag = document.createDocumentFragment();
     shown.forEach(function (row) {
       var tr = document.createElement("tr");
