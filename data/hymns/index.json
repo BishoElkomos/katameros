@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-13",
  "copyright": "حقوق محفوظة © مينا صبحي — الأسماء والصفحات بيانات فهرس، والنشر الحرفي لنصوص الكتب موقوف على إذن المؤلف",
- "note": "فهرس ألحان مبني على استخراج آلي (قصّ سطر العنوان + OCR). «نظيف» = عنوان بصيغة واحدة بدون تشويش، «مرشح» = محتاج تنضيف يدوي. الإزاحات محفوظة في offsets.md. ألحان البشارة وقانا وقراءات ٢٣ كيهك اتقرأت بالـOCR الكامل، فكل صفوفها «مرشح».",
+ "note": "فهرس ألحان مبني على استخراج آلي (قصّ سطر العنوان + OCR). «نظيف» = عنوان بصيغة واحدة بدون تشويش، «مرشح» = محتاج تنضيف يدوي. الإزاحات محفوظة في offsets.md. ألحان البشارة وقانا وقراءات ٢٣ كيهك اتقرأت بالـOCR الكامل، فكل صفوفها «مرشح». عمود title_raw بيحفظ نص OCR قبل التنظيم الآلي، وعمود kind بيفرّق بين لحن/ترتيب/قراءة.",
  "columns": [
   "book",
   "printed_page",
@@ -18,7 +18,9 @@
    "tune": "—",
    "pdf_page": 28,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "01 السنوي",
@@ -27,7 +29,9 @@
    "tune": "—",
    "pdf_page": 30,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "01 السنوي",
@@ -36,7 +40,9 @@
    "tune": "—",
    "pdf_page": 36,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "01 السنوي",
@@ -45,7 +51,9 @@
    "tune": "—",
    "pdf_page": 37,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "01 السنوي",
@@ -54,7 +62,9 @@
    "tune": "—",
    "pdf_page": 38,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "01 السنوي",
@@ -63,7 +73,9 @@
    "tune": "—",
    "pdf_page": 40,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "01 السنوي",
@@ -72,7 +84,9 @@
    "tune": "—",
    "pdf_page": 42,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "01 السنوي",
@@ -81,7 +95,9 @@
    "tune": "—",
    "pdf_page": 43,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "01 السنوي",
@@ -90,7 +106,9 @@
    "tune": "—",
    "pdf_page": 50,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "01 السنوي",
@@ -99,7 +117,9 @@
    "tune": "—",
    "pdf_page": 52,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "01 السنوي",
@@ -108,7 +128,9 @@
    "tune": "—",
    "pdf_page": 56,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "قراءة",
+   "verified": "نهائي"
   },
   {
    "book": "01 السنوي",
@@ -117,7 +139,9 @@
    "tune": "—",
    "pdf_page": 60,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "نهائي"
   },
   {
    "book": "01 السنوي",
@@ -126,7 +150,9 @@
    "tune": "—",
    "pdf_page": 70,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "01 السنوي",
@@ -135,7 +161,9 @@
    "tune": "—",
    "pdf_page": 87,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "01 السنوي",
@@ -144,7 +172,9 @@
    "tune": "—",
    "pdf_page": 94,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "01 السنوي",
@@ -153,7 +183,9 @@
    "tune": "—",
    "pdf_page": 96,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "01 السنوي",
@@ -162,7 +194,9 @@
    "tune": "سنوي",
    "pdf_page": 106,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "01 السنوي",
@@ -171,7 +205,9 @@
    "tune": "—",
    "pdf_page": 112,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "01 السنوي",
@@ -180,7 +216,9 @@
    "tune": "سنوي",
    "pdf_page": 115,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "01 السنوي",
@@ -189,7 +227,9 @@
    "tune": "—",
    "pdf_page": 116,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "01 السنوي",
@@ -198,7 +238,9 @@
    "tune": "—",
    "pdf_page": 120,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "01 السنوي",
@@ -207,7 +249,9 @@
    "tune": "—",
    "pdf_page": 130,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "01 السنوي",
@@ -216,7 +260,9 @@
    "tune": "—",
    "pdf_page": 138,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "01 السنوي",
@@ -225,7 +271,10 @@
    "tune": "—",
    "pdf_page": 153,
    "status": "مرشح",
-   "ocr_variants": 3
+   "ocr_variants": 3,
+   "title_raw": "ظ ما يُقال في مقدمة الإنجيل في وجود الأب البطريرك ظ",
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "01 السنوي",
@@ -234,7 +283,10 @@
    "tune": "—",
    "pdf_page": 158,
    "status": "مرشح",
-   "ocr_variants": 3
+   "ocr_variants": 3,
+   "title_raw": "مردات الأواشي التي تقال بعد قراءة الإنجيل",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "01 السنوي",
@@ -243,7 +295,9 @@
    "tune": "—",
    "pdf_page": 166,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "01 السنوي",
@@ -252,7 +306,9 @@
    "tune": "—",
    "pdf_page": 175,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "نهائي"
   },
   {
    "book": "01 السنوي",
@@ -261,7 +317,9 @@
    "tune": "—",
    "pdf_page": 195,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "01 السنوي",
@@ -270,7 +328,9 @@
    "tune": "—",
    "pdf_page": 198,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "01 السنوي",
@@ -279,7 +339,9 @@
    "tune": "—",
    "pdf_page": 218,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "01 السنوي",
@@ -288,7 +350,9 @@
    "tune": "—",
    "pdf_page": 227,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "01 السنوي",
@@ -297,7 +361,9 @@
    "tune": "—",
    "pdf_page": 236,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "01 السنوي",
@@ -306,7 +372,9 @@
    "tune": "—",
    "pdf_page": 248,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "نهائي"
   },
   {
    "book": "02 النيروز والصليب",
@@ -315,16 +383,20 @@
    "tune": "—",
    "pdf_page": 2,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "02 النيروز والصليب",
    "printed_page": -5,
-   "title": "0 لمع الناقوس لعيد أرباع الناقوس لعيد النيروز",
+   "title": "لمع الناقوس لعيد أرباع الناقوس لعيد النيروز",
    "tune": "—",
    "pdf_page": 5,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "02 النيروز والصليب",
@@ -333,7 +405,9 @@
    "tune": "—",
    "pdf_page": 11,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "02 النيروز والصليب",
@@ -342,7 +416,9 @@
    "tune": "—",
    "pdf_page": 13,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "02 النيروز والصليب",
@@ -351,7 +427,9 @@
    "tune": "—",
    "pdf_page": 14,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "02 النيروز والصليب",
@@ -360,7 +438,9 @@
    "tune": "—",
    "pdf_page": 16,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "02 النيروز والصليب",
@@ -369,7 +449,9 @@
    "tune": "—",
    "pdf_page": 20,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "قراءة",
+   "verified": "نهائي"
   },
   {
    "book": "02 النيروز والصليب",
@@ -378,7 +460,9 @@
    "tune": "—",
    "pdf_page": 23,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "02 النيروز والصليب",
@@ -387,16 +471,20 @@
    "tune": "—",
    "pdf_page": 26,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "02 النيروز والصليب",
    "printed_page": 18,
-   "title": "ااسبزموس الواطصس لعيد النيروز 00",
+   "title": "اسبزموس الواطصس لعيد النيروز 00",
    "tune": "—",
    "pdf_page": 28,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "02 النيروز والصليب",
@@ -405,16 +493,20 @@
    "tune": "—",
    "pdf_page": 37,
    "status": "مرشح",
-   "ocr_variants": 4
+   "ocr_variants": 4,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "02 النيروز والصليب",
    "printed_page": 30,
-   "title": "0 أرباع الناقوس لعيدي ‎١‏ أرباع الناقوس لعيدي الصليب",
+   "title": "أرباع الناقوس لعيدي ‎١‏ أرباع الناقوس لعيدي الصليب",
    "tune": "—",
    "pdf_page": 40,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "02 النيروز والصليب",
@@ -423,7 +515,9 @@
    "tune": "—",
    "pdf_page": 47,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "02 النيروز والصليب",
@@ -432,7 +526,9 @@
    "tune": "—",
    "pdf_page": 51,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "02 النيروز والصليب",
@@ -441,7 +537,9 @@
    "tune": "—",
    "pdf_page": 52,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "02 النيروز والصليب",
@@ -450,7 +548,9 @@
    "tune": "—",
    "pdf_page": 54,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "02 النيروز والصليب",
@@ -459,7 +559,9 @@
    "tune": "—",
    "pdf_page": 59,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "02 النيروز والصليب",
@@ -468,7 +570,9 @@
    "tune": "—",
    "pdf_page": 64,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "02 النيروز والصليب",
@@ -477,7 +581,9 @@
    "tune": "—",
    "pdf_page": 90,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "02 النيروز والصليب",
@@ -486,7 +592,9 @@
    "tune": "—",
    "pdf_page": 92,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "02 النيروز والصليب",
@@ -495,7 +603,9 @@
    "tune": "—",
    "pdf_page": 96,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "02 النيروز والصليب",
@@ -504,7 +614,9 @@
    "tune": "—",
    "pdf_page": 101,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "02 النيروز والصليب",
@@ -513,7 +625,9 @@
    "tune": "—",
    "pdf_page": 102,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "02 النيروز والصليب",
@@ -522,7 +636,9 @@
    "tune": "—",
    "pdf_page": 111,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "قراءة",
+   "verified": "نهائي"
   },
   {
    "book": "02 النيروز والصليب",
@@ -531,7 +647,9 @@
    "tune": "—",
    "pdf_page": 123,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "02 النيروز والصليب",
@@ -540,16 +658,21 @@
    "tune": "—",
    "pdf_page": 135,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "02 النيروز والصليب",
    "printed_page": 127,
-   "title": "ذكصولوجية اسيدة العذراء في رفع بخور باكر",
+   "title": "ذكصولوجية السيدة العذراء في رفع بخور باكر",
    "tune": "—",
    "pdf_page": 137,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "title_raw": "ذكصولوجية اسيدة العذراء في رفع بخور باكر",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "02 النيروز والصليب",
@@ -558,16 +681,20 @@
    "tune": "—",
    "pdf_page": 141,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "02 النيروز والصليب",
    "printed_page": 136,
-   "title": "‏من اشير تتطى‎ ٠ ‏مره مزمور اخرت‎ ١",
+   "title": "من اشير تتطى‎ ٠ ‏مره مزمور اخرت‎ ١",
    "tune": "—",
    "pdf_page": 146,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "قراءة",
+   "verified": "نهائي"
   },
   {
    "book": "02 النيروز والصليب",
@@ -576,7 +703,9 @@
    "tune": "—",
    "pdf_page": 159,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "03 كيهك والميلاد",
@@ -585,25 +714,33 @@
    "tune": "—",
    "pdf_page": 7,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "نهائي"
   },
   {
    "book": "03 كيهك والميلاد",
    "printed_page": 8,
-   "title": "الذكصولوجية الأولى لشهر النكصولوجية الأولى لشهر كيهك",
+   "title": "الذكصولوجية الأولى لشهر الذكصولوجية الأولى لشهر كيهك",
    "tune": "—",
    "pdf_page": 9,
    "status": "مرشح",
-   "ocr_variants": 4
+   "ocr_variants": 4,
+   "title_raw": "الذكصولوجية الأولى لشهر النكصولوجية الأولى لشهر كيهك",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "03 كيهك والميلاد",
    "printed_page": 10,
-   "title": "الذكصولوجية الثانية لشهر الذهصولوجية الثانية لشهر كيهك",
+   "title": "الذكصولوجية الثانية لشهر الذكصولوجية الثانية لشهر كيهك",
    "tune": "—",
    "pdf_page": 11,
    "status": "مرشح",
-   "ocr_variants": 4
+   "ocr_variants": 4,
+   "title_raw": "الذكصولوجية الثانية لشهر الذهصولوجية الثانية لشهر كيهك",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "03 كيهك والميلاد",
@@ -612,7 +749,9 @@
    "tune": "—",
    "pdf_page": 20,
    "status": "مرشح",
-   "ocr_variants": 4
+   "ocr_variants": 4,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "03 كيهك والميلاد",
@@ -621,16 +760,21 @@
    "tune": "—",
    "pdf_page": 21,
    "status": "مرشح",
-   "ocr_variants": 6
+   "ocr_variants": 6,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "03 كيهك والميلاد",
    "printed_page": 21,
-   "title": "مرد إنجيل عشية الأحد الثاني لشهر عيهك ظ",
+   "title": "مرد إنجيل عشية الأحد الثاني لشهر كيهك ظ",
    "tune": "—",
    "pdf_page": 22,
    "status": "مرشح",
-   "ocr_variants": 19
+   "ocr_variants": 19,
+   "title_raw": "مرد إنجيل عشية الأحد الثاني لشهر عيهك ظ",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "03 كيهك والميلاد",
@@ -639,7 +783,10 @@
    "tune": "—",
    "pdf_page": 23,
    "status": "مرشح",
-   "ocr_variants": 5
+   "ocr_variants": 5,
+   "title_raw": "مرد إنجيل عشية الأحد الرابع لشهر كيهك",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "03 كيهك والميلاد",
@@ -648,7 +795,10 @@
    "tune": "—",
    "pdf_page": 23,
    "status": "مرشح",
-   "ocr_variants": 9
+   "ocr_variants": 9,
+   "title_raw": "مرد إنجيل باكر الأحد الثاني لشهر كيهك",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "03 كيهك والميلاد",
@@ -657,7 +807,10 @@
    "tune": "—",
    "pdf_page": 23,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "title_raw": "ْ مره إنجيل باكر الأ الثاني لشهر عييد",
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "03 كيهك والميلاد",
@@ -666,7 +819,10 @@
    "tune": "—",
    "pdf_page": 24,
    "status": "مرشح",
-   "ocr_variants": 13
+   "ocr_variants": 13,
+   "title_raw": "مرد إنجيل باكر الأحد الثالث لشهر كيهك",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "03 كيهك والميلاد",
@@ -675,16 +831,21 @@
    "tune": "—",
    "pdf_page": 25,
    "status": "مرشح",
-   "ocr_variants": 5
+   "ocr_variants": 5,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "03 كيهك والميلاد",
    "printed_page": 30,
-   "title": "ظ مرد الإبركسيس للأحد الأول والثالث في شهر كيهك",
+   "title": "ظ مرد الإبركسيس للأحد الأول والثالثث في شهر كيهك",
    "tune": "—",
    "pdf_page": 31,
    "status": "مرشح",
-   "ocr_variants": 7
+   "ocr_variants": 7,
+   "title_raw": "ظ مرد الإبركسيس للأحد الأول والثالث في شهر كيهك",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "03 كيهك والميلاد",
@@ -693,7 +854,9 @@
    "tune": "—",
    "pdf_page": 32,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "03 كيهك والميلاد",
@@ -702,7 +865,9 @@
    "tune": "—",
    "pdf_page": 33,
    "status": "مرشح",
-   "ocr_variants": 5
+   "ocr_variants": 5,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "03 كيهك والميلاد",
@@ -711,7 +876,9 @@
    "tune": "—",
    "pdf_page": 35,
    "status": "مرشح",
-   "ocr_variants": 6
+   "ocr_variants": 6,
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "03 كيهك والميلاد",
@@ -720,16 +887,22 @@
    "tune": "—",
    "pdf_page": 38,
    "status": "مرشح",
-   "ocr_variants": 13
+   "ocr_variants": 13,
+   "title_raw": "مرد إنجيل قداس الأحد الثاني لشهر كيهك",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "03 كيهك والميلاد",
    "printed_page": 38,
-   "title": "ظ مرد إنجيل قداس الأحد الثانث لشهر كييك",
+   "title": "ظ مرد إنجيل قداس الأحد الثانث لشهر كيهك",
    "tune": "—",
    "pdf_page": 39,
    "status": "مرشح",
-   "ocr_variants": 14
+   "ocr_variants": 14,
+   "title_raw": "ظ مرد إنجيل قداس الأحد الثانث لشهر كييك",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "03 كيهك والميلاد",
@@ -738,7 +911,9 @@
    "tune": "—",
    "pdf_page": 40,
    "status": "مرشح",
-   "ocr_variants": 6
+   "ocr_variants": 6,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "03 كيهك والميلاد",
@@ -747,7 +922,9 @@
    "tune": "—",
    "pdf_page": 41,
    "status": "مرشح",
-   "ocr_variants": 6
+   "ocr_variants": 6,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "03 كيهك والميلاد",
@@ -756,7 +933,9 @@
    "tune": "—",
    "pdf_page": 42,
    "status": "مرشح",
-   "ocr_variants": 6
+   "ocr_variants": 6,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "03 كيهك والميلاد",
@@ -765,7 +944,9 @@
    "tune": "—",
    "pdf_page": 44,
    "status": "مرشح",
-   "ocr_variants": 7
+   "ocr_variants": 7,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "03 كيهك والميلاد",
@@ -774,16 +955,21 @@
    "tune": "—",
    "pdf_page": 46,
    "status": "مرشح",
-   "ocr_variants": 6
+   "ocr_variants": 6,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "03 كيهك والميلاد",
    "printed_page": 69,
-   "title": "مديح لتوزيع الأحد الأول من شهر مديح لتوزيع الأحد الأول من شهر كييك",
+   "title": "مديح لتوزيع الأحد الأول من شهر مديح لتوزيع الأحد الأول من شهر كيهك",
    "tune": "—",
    "pdf_page": 70,
    "status": "مرشح",
-   "ocr_variants": 3
+   "ocr_variants": 3,
+   "title_raw": "مديح لتوزيع الأحد الأول من شهر مديح لتوزيع الأحد الأول من شهر كييك",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "03 كيهك والميلاد",
@@ -792,7 +978,9 @@
    "tune": "—",
    "pdf_page": 74,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "03 كيهك والميلاد",
@@ -801,7 +989,9 @@
    "tune": "—",
    "pdf_page": 77,
    "status": "مرشح",
-   "ocr_variants": 3
+   "ocr_variants": 3,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "03 كيهك والميلاد",
@@ -810,7 +1000,9 @@
    "tune": "—",
    "pdf_page": 82,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "03 كيهك والميلاد",
@@ -819,7 +1011,9 @@
    "tune": "—",
    "pdf_page": 85,
    "status": "مرشح",
-   "ocr_variants": 4
+   "ocr_variants": 4,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "03 كيهك والميلاد",
@@ -828,7 +1022,9 @@
    "tune": "—",
    "pdf_page": 87,
    "status": "مرشح",
-   "ocr_variants": 4
+   "ocr_variants": 4,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "03 كيهك والميلاد",
@@ -837,7 +1033,9 @@
    "tune": "—",
    "pdf_page": 88,
    "status": "مرشح",
-   "ocr_variants": 3
+   "ocr_variants": 3,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "03 كيهك والميلاد",
@@ -846,7 +1044,9 @@
    "tune": "—",
    "pdf_page": 89,
    "status": "مرشح",
-   "ocr_variants": 3
+   "ocr_variants": 3,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "03 كيهك والميلاد",
@@ -855,7 +1055,9 @@
    "tune": "—",
    "pdf_page": 91,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "03 كيهك والميلاد",
@@ -864,7 +1066,9 @@
    "tune": "—",
    "pdf_page": 92,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "نهائي"
   },
   {
    "book": "03 كيهك والميلاد",
@@ -873,7 +1077,9 @@
    "tune": "فرايحي",
    "pdf_page": 94,
    "status": "مرشح",
-   "ocr_variants": 5
+   "ocr_variants": 5,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "03 كيهك والميلاد",
@@ -882,7 +1088,9 @@
    "tune": "—",
    "pdf_page": 94,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "03 كيهك والميلاد",
@@ -891,16 +1099,21 @@
    "tune": "—",
    "pdf_page": 110,
    "status": "مرشح",
-   "ocr_variants": 3
+   "ocr_variants": 3,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "03 كيهك والميلاد",
    "printed_page": 122,
-   "title": "مقدمة الذكصو لو جيات",
+   "title": "مقدمة الذكصولوجيات",
    "tune": "—",
    "pdf_page": 123,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "title_raw": "مقدمة الذكصو لو جيات",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "03 كيهك والميلاد",
@@ -909,7 +1122,9 @@
    "tune": "—",
    "pdf_page": 125,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "03 كيهك والميلاد",
@@ -918,7 +1133,9 @@
    "tune": "—",
    "pdf_page": 127,
    "status": "مرشح",
-   "ocr_variants": 3
+   "ocr_variants": 3,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "03 كيهك والميلاد",
@@ -927,7 +1144,9 @@
    "tune": "—",
    "pdf_page": 129,
    "status": "مرشح",
-   "ocr_variants": 3
+   "ocr_variants": 3,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "03 كيهك والميلاد",
@@ -936,7 +1155,9 @@
    "tune": "—",
    "pdf_page": 132,
    "status": "مرشح",
-   "ocr_variants": 6
+   "ocr_variants": 6,
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "03 كيهك والميلاد",
@@ -945,7 +1166,9 @@
    "tune": "—",
    "pdf_page": 134,
    "status": "مرشح",
-   "ocr_variants": 3
+   "ocr_variants": 3,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "03 كيهك والميلاد",
@@ -954,7 +1177,9 @@
    "tune": "—",
    "pdf_page": 134,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "03 كيهك والميلاد",
@@ -963,7 +1188,9 @@
    "tune": "—",
    "pdf_page": 135,
    "status": "مرشح",
-   "ocr_variants": 3
+   "ocr_variants": 3,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "03 كيهك والميلاد",
@@ -972,7 +1199,9 @@
    "tune": "—",
    "pdf_page": 136,
    "status": "مرشح",
-   "ocr_variants": 5
+   "ocr_variants": 5,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "03 كيهك والميلاد",
@@ -981,7 +1210,9 @@
    "tune": "—",
    "pdf_page": 139,
    "status": "مرشح",
-   "ocr_variants": 3
+   "ocr_variants": 3,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "03 كيهك والميلاد",
@@ -990,7 +1221,9 @@
    "tune": "—",
    "pdf_page": 147,
    "status": "مرشح",
-   "ocr_variants": 3
+   "ocr_variants": 3,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "03 كيهك والميلاد",
@@ -999,7 +1232,9 @@
    "tune": "—",
    "pdf_page": 147,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "03 كيهك والميلاد",
@@ -1008,7 +1243,9 @@
    "tune": "فرايحي",
    "pdf_page": 153,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "03 كيهك والميلاد",
@@ -1017,7 +1254,9 @@
    "tune": "—",
    "pdf_page": 154,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "03 كيهك والميلاد",
@@ -1026,7 +1265,9 @@
    "tune": "—",
    "pdf_page": 156,
    "status": "مرشح",
-   "ocr_variants": 3
+   "ocr_variants": 3,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "03 كيهك والميلاد",
@@ -1035,7 +1276,10 @@
    "tune": "—",
    "pdf_page": 156,
    "status": "مرشح",
-   "ocr_variants": 3
+   "ocr_variants": 3,
+   "title_raw": "مرد إنجيل القداس لعيد مرد إنجيل القداس لعيد الميلاد",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "03 كيهك والميلاد",
@@ -1044,25 +1288,33 @@
    "tune": "—",
    "pdf_page": 157,
    "status": "مرشح",
-   "ocr_variants": 4
+   "ocr_variants": 4,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "03 كيهك والميلاد",
    "printed_page": 157,
-   "title": "الاسبازموس الادام الثاني لعيد الميلاد",
+   "title": "الآسبازموس الآدام الثاني لعيد الميلاد",
    "tune": "—",
    "pdf_page": 158,
    "status": "مرشح",
-   "ocr_variants": 3
+   "ocr_variants": 3,
+   "title_raw": "الاسبازموس الادام الثاني لعيد الميلاد",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "03 كيهك والميلاد",
    "printed_page": 158,
-   "title": "الآأسبازموس الادام الثالث لعيد الميلاد",
+   "title": "الآأسبازموس الآدام الثالث لعيد الميلاد",
    "tune": "—",
    "pdf_page": 159,
    "status": "مرشح",
-   "ocr_variants": 3
+   "ocr_variants": 3,
+   "title_raw": "الآأسبازموس الادام الثالث لعيد الميلاد",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "03 كيهك والميلاد",
@@ -1071,7 +1323,9 @@
    "tune": "—",
    "pdf_page": 160,
    "status": "مرشح",
-   "ocr_variants": 4
+   "ocr_variants": 4,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "03 كيهك والميلاد",
@@ -1080,7 +1334,9 @@
    "tune": "—",
    "pdf_page": 161,
    "status": "مرشح",
-   "ocr_variants": 4
+   "ocr_variants": 4,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "03 كيهك والميلاد",
@@ -1089,7 +1345,9 @@
    "tune": "—",
    "pdf_page": 167,
    "status": "مرشح",
-   "ocr_variants": 4
+   "ocr_variants": 4,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "03 كيهك والميلاد",
@@ -1098,7 +1356,9 @@
    "tune": "—",
    "pdf_page": 170,
    "status": "مرشح",
-   "ocr_variants": 3
+   "ocr_variants": 3,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "04 الغطاس",
@@ -1107,7 +1367,9 @@
    "tune": "—",
    "pdf_page": 121,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "04 الغطاس",
@@ -1116,7 +1378,9 @@
    "tune": "—",
    "pdf_page": 122,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "04 الغطاس",
@@ -1125,7 +1389,9 @@
    "tune": "—",
    "pdf_page": 126,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "04 الغطاس",
@@ -1134,7 +1400,9 @@
    "tune": "—",
    "pdf_page": 139,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "04 الغطاس",
@@ -1143,7 +1411,9 @@
    "tune": "—",
    "pdf_page": 142,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "04 الغطاس",
@@ -1152,7 +1422,9 @@
    "tune": "—",
    "pdf_page": 144,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "04 الغطاس",
@@ -1161,7 +1433,9 @@
    "tune": "—",
    "pdf_page": 148,
    "status": "مرشح",
-   "ocr_variants": 3
+   "ocr_variants": 3,
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "04 الغطاس",
@@ -1170,7 +1444,9 @@
    "tune": "—",
    "pdf_page": 148,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "قراءة",
+   "verified": "نهائي"
   },
   {
    "book": "04 الغطاس",
@@ -1179,7 +1455,10 @@
    "tune": "—",
    "pdf_page": 150,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "إنجيل باكر عيد الغطاس إنجيل باكر عيد الغطاس المجيد_ ظ",
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "04 الغطاس",
@@ -1188,7 +1467,9 @@
    "tune": "—",
    "pdf_page": 151,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "04 الغطاس",
@@ -1197,7 +1478,10 @@
    "tune": "—",
    "pdf_page": 151,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "title_raw": "مرد إنجيل 2 عيد _مرد إنجيل باكر عيد الغظاس_ ظ",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "04 الغطاس",
@@ -1206,7 +1490,9 @@
    "tune": "—",
    "pdf_page": 165,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "04 الغطاس",
@@ -1215,7 +1501,9 @@
    "tune": "فرايحي",
    "pdf_page": 180,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "04 الغطاس",
@@ -1224,7 +1512,10 @@
    "tune": "—",
    "pdf_page": 184,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "إنجيل قداس عيد الغطاس إنجيل قداس عيد الغطاس المجيد ظ",
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "04 الغطاس",
@@ -1233,7 +1524,9 @@
    "tune": "—",
    "pdf_page": 186,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "04 الغطاس",
@@ -1242,7 +1535,9 @@
    "tune": "—",
    "pdf_page": 187,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "04 الغطاس",
@@ -1251,25 +1546,31 @@
    "tune": "—",
    "pdf_page": 188,
    "status": "مرشح",
-   "ocr_variants": 4
+   "ocr_variants": 4,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "04 الغطاس",
    "printed_page": 191,
-   "title": ": مديح لعيد الغطاس مديح لعيد الغطاس المجيد ظ",
+   "title": "مديح لعيد الغطاس مديح لعيد الغطاس المجيد ظ",
    "tune": "—",
    "pdf_page": 199,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "05 الصوم الكبير",
    "printed_page": 13,
-   "title": "3 مقدمة الذكصولوجيات",
+   "title": "مقدمة الذكصولوجيات",
    "tune": "—",
    "pdf_page": 13,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "05 الصوم الكبير",
@@ -1278,7 +1579,9 @@
    "tune": "—",
    "pdf_page": 20,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "05 الصوم الكبير",
@@ -1287,7 +1590,9 @@
    "tune": "—",
    "pdf_page": 23,
    "status": "مرشح",
-   "ocr_variants": 3
+   "ocr_variants": 3,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "05 الصوم الكبير",
@@ -1296,7 +1601,9 @@
    "tune": "—",
    "pdf_page": 27,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "05 الصوم الكبير",
@@ -1305,16 +1612,20 @@
    "tune": "—",
    "pdf_page": 27,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "05 الصوم الكبير",
    "printed_page": 28,
-   "title": "مده لحيل بكر يوم اا من صوم مرداقجيل باكر ايوم الثااء؛ من صو نيتو",
+   "title": "مده لحيل بكر يوم ا من صوم مرداقجيل باكر ايوم الثاء؛ من صو نيتو",
    "tune": "—",
    "pdf_page": 28,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "05 الصوم الكبير",
@@ -1323,7 +1634,9 @@
    "tune": "—",
    "pdf_page": 28,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "05 الصوم الكبير",
@@ -1332,7 +1645,9 @@
    "tune": "—",
    "pdf_page": 31,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "05 الصوم الكبير",
@@ -1341,7 +1656,9 @@
    "tune": "—",
    "pdf_page": 33,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "05 الصوم الكبير",
@@ -1350,7 +1667,9 @@
    "tune": "—",
    "pdf_page": 36,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "05 الصوم الكبير",
@@ -1359,7 +1678,9 @@
    "tune": "—",
    "pdf_page": 37,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "05 الصوم الكبير",
@@ -1368,7 +1689,9 @@
    "tune": "—",
    "pdf_page": 38,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "05 الصوم الكبير",
@@ -1377,7 +1700,9 @@
    "tune": "—",
    "pdf_page": 38,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "05 الصوم الكبير",
@@ -1386,7 +1711,10 @@
    "tune": "سنوي",
    "pdf_page": 39,
    "status": "مرشح",
-   "ocr_variants": 3
+   "ocr_variants": 3,
+   "title_raw": "مرد إنجيل قداس 'يوم حت باللحن السنوي",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "05 الصوم الكبير",
@@ -1395,7 +1723,9 @@
    "tune": "—",
    "pdf_page": 40,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "05 الصوم الكبير",
@@ -1404,7 +1734,9 @@
    "tune": "—",
    "pdf_page": 41,
    "status": "مرشح",
-   "ocr_variants": 3
+   "ocr_variants": 3,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "05 الصوم الكبير",
@@ -1413,7 +1745,9 @@
    "tune": "—",
    "pdf_page": 47,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "05 الصوم الكبير",
@@ -1422,7 +1756,9 @@
    "tune": "—",
    "pdf_page": 53,
    "status": "مرشح",
-   "ocr_variants": 3
+   "ocr_variants": 3,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "05 الصوم الكبير",
@@ -1431,7 +1767,9 @@
    "tune": "—",
    "pdf_page": 61,
    "status": "مرشح",
-   "ocr_variants": 6
+   "ocr_variants": 6,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "05 الصوم الكبير",
@@ -1440,7 +1778,9 @@
    "tune": "—",
    "pdf_page": 83,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "05 الصوم الكبير",
@@ -1449,7 +1789,9 @@
    "tune": "—",
    "pdf_page": 97,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "05 الصوم الكبير",
@@ -1458,7 +1800,9 @@
    "tune": "—",
    "pdf_page": 107,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "05 الصوم الكبير",
@@ -1467,7 +1811,9 @@
    "tune": "—",
    "pdf_page": 110,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "05 الصوم الكبير",
@@ -1476,7 +1822,9 @@
    "tune": "—",
    "pdf_page": 112,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "05 الصوم الكبير",
@@ -1485,7 +1833,9 @@
    "tune": "—",
    "pdf_page": 116,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "05 الصوم الكبير",
@@ -1494,7 +1844,9 @@
    "tune": "—",
    "pdf_page": 119,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "05 الصوم الكبير",
@@ -1503,7 +1855,9 @@
    "tune": "—",
    "pdf_page": 122,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "06 أحد الشعانين",
@@ -1512,7 +1866,9 @@
    "tune": "—",
    "pdf_page": 6,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "06 أحد الشعانين",
@@ -1521,7 +1877,9 @@
    "tune": "—",
    "pdf_page": 9,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "06 أحد الشعانين",
@@ -1530,7 +1888,9 @@
    "tune": "—",
    "pdf_page": 10,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "06 أحد الشعانين",
@@ -1539,7 +1899,9 @@
    "tune": "—",
    "pdf_page": 12,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "06 أحد الشعانين",
@@ -1548,16 +1910,20 @@
    "tune": "—",
    "pdf_page": 13,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "06 أحد الشعانين",
    "printed_page": 4,
-   "title": "_مره الإبركسيس نسبت لعازر_",
+   "title": "مره الإبركسيس نسبت لعازر_",
    "tune": "—",
    "pdf_page": 18,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "06 أحد الشعانين",
@@ -1566,7 +1932,9 @@
    "tune": "—",
    "pdf_page": 19,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "06 أحد الشعانين",
@@ -1575,7 +1943,9 @@
    "tune": "—",
    "pdf_page": 20,
    "status": "مرشح",
-   "ocr_variants": 3
+   "ocr_variants": 3,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "06 أحد الشعانين",
@@ -1584,7 +1954,9 @@
    "tune": "سنوي",
    "pdf_page": 23,
    "status": "مرشح",
-   "ocr_variants": 3
+   "ocr_variants": 3,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "06 أحد الشعانين",
@@ -1593,7 +1965,9 @@
    "tune": "—",
    "pdf_page": 27,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "06 أحد الشعانين",
@@ -1602,7 +1976,9 @@
    "tune": "—",
    "pdf_page": 30,
    "status": "مرشح",
-   "ocr_variants": 3
+   "ocr_variants": 3,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "06 أحد الشعانين",
@@ -1611,7 +1987,9 @@
    "tune": "—",
    "pdf_page": 35,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "06 أحد الشعانين",
@@ -1620,7 +1998,9 @@
    "tune": "—",
    "pdf_page": 41,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "06 أحد الشعانين",
@@ -1629,7 +2009,9 @@
    "tune": "—",
    "pdf_page": 43,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "06 أحد الشعانين",
@@ -1638,7 +2020,9 @@
    "tune": "—",
    "pdf_page": 45,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "06 أحد الشعانين",
@@ -1647,7 +2031,9 @@
    "tune": "—",
    "pdf_page": 48,
    "status": "مرشح",
-   "ocr_variants": 3
+   "ocr_variants": 3,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "06 أحد الشعانين",
@@ -1656,7 +2042,9 @@
    "tune": "—",
    "pdf_page": 49,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "06 أحد الشعانين",
@@ -1665,7 +2053,9 @@
    "tune": "—",
    "pdf_page": 56,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "06 أحد الشعانين",
@@ -1674,7 +2064,9 @@
    "tune": "—",
    "pdf_page": 57,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "06 أحد الشعانين",
@@ -1683,7 +2075,9 @@
    "tune": "—",
    "pdf_page": 58,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "06 أحد الشعانين",
@@ -1692,7 +2086,9 @@
    "tune": "—",
    "pdf_page": 60,
    "status": "مرشح",
-   "ocr_variants": 4
+   "ocr_variants": 4,
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "06 أحد الشعانين",
@@ -1701,7 +2097,9 @@
    "tune": "—",
    "pdf_page": 61,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "06 أحد الشعانين",
@@ -1710,7 +2108,10 @@
    "tune": "—",
    "pdf_page": 62,
    "status": "مرشح",
-   "ocr_variants": 5
+   "ocr_variants": 5,
+   "title_raw": "ظ من إنجيل معلّمنا يوحنا البشير 17 ‎١١-1١:‏",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "06 أحد الشعانين",
@@ -1719,7 +2120,9 @@
    "tune": "—",
    "pdf_page": 63,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "06 أحد الشعانين",
@@ -1728,7 +2131,9 @@
    "tune": "—",
    "pdf_page": 68,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "06 أحد الشعانين",
@@ -1737,7 +2142,9 @@
    "tune": "—",
    "pdf_page": 74,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "06 أحد الشعانين",
@@ -1746,7 +2153,9 @@
    "tune": "—",
    "pdf_page": 76,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "06 أحد الشعانين",
@@ -1755,7 +2164,9 @@
    "tune": "—",
    "pdf_page": 78,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "06 أحد الشعانين",
@@ -1764,7 +2175,9 @@
    "tune": "—",
    "pdf_page": 81,
    "status": "مرشح",
-   "ocr_variants": 3
+   "ocr_variants": 3,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "06 أحد الشعانين",
@@ -1773,7 +2186,9 @@
    "tune": "—",
    "pdf_page": 82,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "06 أحد الشعانين",
@@ -1782,7 +2197,9 @@
    "tune": "—",
    "pdf_page": 85,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "06 أحد الشعانين",
@@ -1791,7 +2208,9 @@
    "tune": "—",
    "pdf_page": 86,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "06 أحد الشعانين",
@@ -1800,16 +2219,22 @@
    "tune": "—",
    "pdf_page": 86,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "ميد تمرح ويُقال - كل ص إنجيل في دورة باكر",
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "06 أحد الشعانين",
    "printed_page": 78,
-   "title": "0 أمام إيقونة مارمرقس الإنجيلي كاروز الديار الصرية",
+   "title": "أمام إيقونة مارمرقس الإنجيلي كاروز الديار الصرية",
    "tune": "—",
    "pdf_page": 92,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "0 أمام إيقونة مارمرقس الإنجيلي كاروز الديار الصرية",
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "06 أحد الشعانين",
@@ -1818,7 +2243,9 @@
    "tune": "—",
    "pdf_page": 98,
    "status": "مرشح",
-   "ocr_variants": 4
+   "ocr_variants": 4,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "06 أحد الشعانين",
@@ -1827,7 +2254,9 @@
    "tune": "—",
    "pdf_page": 102,
    "status": "مرشح",
-   "ocr_variants": 5
+   "ocr_variants": 5,
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "06 أحد الشعانين",
@@ -1836,7 +2265,9 @@
    "tune": "—",
    "pdf_page": 103,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "06 أحد الشعانين",
@@ -1845,7 +2276,10 @@
    "tune": "—",
    "pdf_page": 103,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "إنجيل باكر أحد _إنجيل باكر أحد الشعانين_",
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "06 أحد الشعانين",
@@ -1854,16 +2288,21 @@
    "tune": "—",
    "pdf_page": 104,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "06 أحد الشعانين",
    "printed_page": 103,
-   "title": "ظ كشا ي٠أمناة‏ ن 02 الابركسيس 4 00",
+   "title": "ظ كشا ي٠أمناة‏ ن 02 الإبركسيس 4 00",
    "tune": "—",
    "pdf_page": 117,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "title_raw": "ظ كشا ي٠أمناة‏ ن 02 الابركسيس 4 00",
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "06 أحد الشعانين",
@@ -1872,7 +2311,9 @@
    "tune": "فرايحي",
    "pdf_page": 123,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "06 أحد الشعانين",
@@ -1881,16 +2322,21 @@
    "tune": "—",
    "pdf_page": 127,
    "status": "مرشح",
-   "ocr_variants": 3
+   "ocr_variants": 3,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "06 أحد الشعانين",
    "printed_page": 115,
-   "title": "‎1١‏ من إنجيل معلمنا مرقس البشير, ا",
+   "title": "١‏ من إنجيل معلمنا مرقس البشير, ا",
    "tune": "—",
    "pdf_page": 129,
    "status": "مرشح",
-   "ocr_variants": 6
+   "ocr_variants": 6,
+   "title_raw": "‎1١‏ من إنجيل معلمنا مرقس البشير, ا",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "06 أحد الشعانين",
@@ -1899,25 +2345,34 @@
    "tune": "—",
    "pdf_page": 129,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "title_raw": "مرد الإنجيل زمره الإنجين اذود",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "06 أحد الشعانين",
    "printed_page": 117,
-   "title": "0 ‎\"١‏ من إنجيل معلّمنا لوقا البشيد 2",
+   "title": "١‏ من إنجيل معلّمنا لوقا البشيد 2",
    "tune": "—",
    "pdf_page": 131,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "title_raw": "0 ‎\"١‏ من إنجيل معلّمنا لوقا البشيد 2",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "06 أحد الشعانين",
    "printed_page": 117,
-   "title": "‎5١ ١‏ امن إنجيل من لوقا البشير, 1 0",
+   "title": "١ ١‏ امن إنجيل من لوقا البشير, 1 0",
    "tune": "—",
    "pdf_page": 131,
    "status": "مرشح",
-   "ocr_variants": 4
+   "ocr_variants": 4,
+   "title_raw": "‎5١ ١‏ امن إنجيل من لوقا البشير, 1 0",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "06 أحد الشعانين",
@@ -1926,7 +2381,10 @@
    "tune": "—",
    "pdf_page": 131,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "title_raw": "؟ من إنجيل مُعلّمنا لوقا البشير 19 :11-19",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "06 أحد الشعانين",
@@ -1935,7 +2393,9 @@
    "tune": "—",
    "pdf_page": 132,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "06 أحد الشعانين",
@@ -1944,7 +2404,9 @@
    "tune": "—",
    "pdf_page": 134,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "06 أحد الشعانين",
@@ -1953,16 +2415,22 @@
    "tune": "—",
    "pdf_page": 135,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "title_raw": "مزمور الإنجيل الرابع بلحن 'المُلخص",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "06 أحد الشعانين",
    "printed_page": 122,
-   "title": "4 من إنجيل مُعلُمنا يوحنا البشير١‏ 1",
+   "title": "من إنجيل مُعلُمنا يوحنا البشير١‏ 1",
    "tune": "—",
    "pdf_page": 136,
    "status": "مرشح",
-   "ocr_variants": 8
+   "ocr_variants": 8,
+   "title_raw": "4 من إنجيل مُعلُمنا يوحنا البشير١‏ 1",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "06 أحد الشعانين",
@@ -1971,16 +2439,21 @@
    "tune": "—",
    "pdf_page": 137,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "06 أحد الشعانين",
    "printed_page": 124,
-   "title": "الاسبازموس الادام - اشعتين",
+   "title": "الآسبازموس الآدام - اشعتين",
    "tune": "—",
    "pdf_page": 138,
    "status": "مرشح",
-   "ocr_variants": 3
+   "ocr_variants": 3,
+   "title_raw": "الاسبازموس الادام - اشعتين",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "06 أحد الشعانين",
@@ -1989,7 +2462,9 @@
    "tune": "—",
    "pdf_page": 143,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "قراءة",
+   "verified": "نهائي"
   },
   {
    "book": "06 أحد الشعانين",
@@ -1998,7 +2473,9 @@
    "tune": "—",
    "pdf_page": 147,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "06 أحد الشعانين",
@@ -2007,25 +2484,32 @@
    "tune": "—",
    "pdf_page": 149,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "06 أحد الشعانين",
    "printed_page": 145,
-   "title": "من نجيل معأمنا يوحنا البشير :+1 ظ",
+   "title": "من إنجيل معأمنا يوحنا البشير :+1 ظ",
    "tune": "—",
    "pdf_page": 159,
    "status": "مرشح",
-   "ocr_variants": 5
+   "ocr_variants": 5,
+   "title_raw": "من نجيل معأمنا يوحنا البشير :+1 ظ",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "06 أحد الشعانين",
    "printed_page": 146,
-   "title": "00 الكلاءح السسلامة , 0 هد لله نائمأً",
+   "title": "الكلاءح السسلامة , 0 هد لله نائمأً",
    "tune": "—",
    "pdf_page": 160,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "07 ألحان البصخة",
@@ -2034,7 +2518,9 @@
    "tune": "—",
    "pdf_page": 13,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "نهائي"
   },
   {
    "book": "07 ألحان البصخة",
@@ -2043,7 +2529,9 @@
    "tune": "—",
    "pdf_page": 14,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "07 ألحان البصخة",
@@ -2052,7 +2540,9 @@
    "tune": "—",
    "pdf_page": 21,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "07 ألحان البصخة",
@@ -2061,7 +2551,9 @@
    "tune": "—",
    "pdf_page": 27,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "نهائي"
   },
   {
    "book": "07 ألحان البصخة",
@@ -2070,7 +2562,9 @@
    "tune": "—",
    "pdf_page": 31,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "نهائي"
   },
   {
    "book": "07 ألحان البصخة",
@@ -2079,16 +2573,20 @@
    "tune": "—",
    "pdf_page": 32,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "07 ألحان البصخة",
    "printed_page": 32,
-   "title": "‏لحن فاى إيه طاف لحن فاى إيه طاف إنف‎ ٠",
+   "title": "لحن فاى إيه طاف لحن فاى إيه طاف إنف‎ ٠",
    "tune": "—",
    "pdf_page": 33,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "07 ألحان البصخة",
@@ -2097,7 +2595,9 @@
    "tune": "حزايني",
    "pdf_page": 35,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "07 ألحان البصخة",
@@ -2106,7 +2606,9 @@
    "tune": "—",
    "pdf_page": 45,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "07 ألحان البصخة",
@@ -2115,7 +2617,9 @@
    "tune": "حزايني",
    "pdf_page": 46,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "07 ألحان البصخة",
@@ -2124,16 +2628,21 @@
    "tune": "—",
    "pdf_page": 52,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "07 ألحان البصخة",
    "printed_page": 52,
-   "title": "أسبؤموس ادام خص باقن",
+   "title": "أسبؤموس آدام خص باقن",
    "tune": "—",
    "pdf_page": 53,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "أسبؤموس ادام خص باقن",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "07 ألحان البصخة",
@@ -2142,7 +2651,9 @@
    "tune": "—",
    "pdf_page": 55,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "07 ألحان البصخة",
@@ -2151,7 +2662,9 @@
    "tune": "—",
    "pdf_page": 56,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "07 ألحان البصخة",
@@ -2160,7 +2673,9 @@
    "tune": "—",
    "pdf_page": 57,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "07 ألحان البصخة",
@@ -2169,7 +2684,9 @@
    "tune": "—",
    "pdf_page": 58,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "07 ألحان البصخة",
@@ -2178,7 +2695,9 @@
    "tune": "حزايني",
    "pdf_page": 61,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "07 ألحان البصخة",
@@ -2187,7 +2706,9 @@
    "tune": "—",
    "pdf_page": 64,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "07 ألحان البصخة",
@@ -2196,7 +2717,9 @@
    "tune": "—",
    "pdf_page": 66,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "07 ألحان البصخة",
@@ -2205,7 +2728,9 @@
    "tune": "—",
    "pdf_page": 67,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "07 ألحان البصخة",
@@ -2214,7 +2739,9 @@
    "tune": "—",
    "pdf_page": 70,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "07 ألحان البصخة",
@@ -2223,16 +2750,20 @@
    "tune": "حزايني",
    "pdf_page": 72,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "07 ألحان البصخة",
    "printed_page": 75,
-   "title": "30 2 لبسون ‎ 1١‏ لحن آمين كيريه ليسون ‎٠١‏ مرة_",
+   "title": "لبسون ‎ 1١‏ لحن آمين كيريه ليسون ‎٠١‏ مرة_",
    "tune": "—",
    "pdf_page": 76,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "07 ألحان البصخة",
@@ -2241,7 +2772,9 @@
    "tune": "—",
    "pdf_page": 76,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "07 ألحان البصخة",
@@ -2250,7 +2783,9 @@
    "tune": "—",
    "pdf_page": 84,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "07 ألحان البصخة",
@@ -2259,25 +2794,31 @@
    "tune": "—",
    "pdf_page": 89,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "08 مزامير البصخة",
    "printed_page": 164,
-   "title": "11 مزمور الساعة الثانية عشرة لحن بيك إثروتوس -------- ل",
+   "title": "مزمور الساعة الثانية عشرة لحن بيك إثروتوس -------- ل",
    "tune": "—",
    "pdf_page": 168,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "08 مزامير البصخة",
    "printed_page": 165,
-   "title": "/. كتاب ألحان التسبحة الجزه الأول . 0",
+   "title": "كتاب ألحان التسبحة الجزه الأول . 0",
    "tune": "—",
    "pdf_page": 169,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "نهائي"
   },
   {
    "book": "08 مزامير البصخة",
@@ -2286,16 +2827,20 @@
    "tune": "—",
    "pdf_page": 169,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "نهائي"
   },
   {
    "book": "08 مزامير البصخة",
    "printed_page": 165,
-   "title": "‎.١ ‏ ألحان طقس صلاة السجدة وصوم الرسل",
+   "title": "١ ‏ ألحان طقس صلاة السجدة وصوم الرسل",
    "tune": "—",
    "pdf_page": 169,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "09 سبت الفرح",
@@ -2304,7 +2849,9 @@
    "tune": "—",
    "pdf_page": 10,
    "status": "مرشح",
-   "ocr_variants": 5
+   "ocr_variants": 5,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "09 سبت الفرح",
@@ -2313,7 +2860,9 @@
    "tune": "—",
    "pdf_page": 12,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "09 سبت الفرح",
@@ -2322,7 +2871,9 @@
    "tune": "—",
    "pdf_page": 24,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "09 سبت الفرح",
@@ -2331,16 +2882,20 @@
    "tune": "—",
    "pdf_page": 39,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "09 سبت الفرح",
    "printed_page": 41,
-   "title": "‎٠‏ تسبحة إرميا النبي مراثي إرميا ا ظ",
+   "title": "٠‏ تسبحة إرميا النبي مراثي إرميا ا ظ",
    "tune": "—",
    "pdf_page": 41,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "نهائي"
   },
   {
    "book": "09 سبت الفرح",
@@ -2349,7 +2904,9 @@
    "tune": "—",
    "pdf_page": 43,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "09 سبت الفرح",
@@ -2358,7 +2915,9 @@
    "tune": "—",
    "pdf_page": 64,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "09 سبت الفرح",
@@ -2367,7 +2926,9 @@
    "tune": "—",
    "pdf_page": 68,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "09 سبت الفرح",
@@ -2376,7 +2937,9 @@
    "tune": "—",
    "pdf_page": 86,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "09 سبت الفرح",
@@ -2385,7 +2948,9 @@
    "tune": "—",
    "pdf_page": 103,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "09 سبت الفرح",
@@ -2394,7 +2959,9 @@
    "tune": "—",
    "pdf_page": 109,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "09 سبت الفرح",
@@ -2403,7 +2970,9 @@
    "tune": "—",
    "pdf_page": 134,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "09 سبت الفرح",
@@ -2412,7 +2981,9 @@
    "tune": "—",
    "pdf_page": 137,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "09 سبت الفرح",
@@ -2421,16 +2992,20 @@
    "tune": "—",
    "pdf_page": 140,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "09 سبت الفرح",
    "printed_page": 143,
-   "title": "0 ختام د طوكيات الواطس ظ",
+   "title": "ختام د طوكيات الواطس ظ",
    "tune": "—",
    "pdf_page": 143,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "نهائي"
   },
   {
    "book": "09 سبت الفرح",
@@ -2439,7 +3014,10 @@
    "tune": "—",
    "pdf_page": 156,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "لإنجيل من منى' الا",
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "09 سبت الفرح",
@@ -2448,7 +3026,9 @@
    "tune": "—",
    "pdf_page": 160,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "09 سبت الفرح",
@@ -2457,7 +3037,9 @@
    "tune": "—",
    "pdf_page": 160,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "نهائي"
   },
   {
    "book": "09 سبت الفرح",
@@ -2466,7 +3048,9 @@
    "tune": "—",
    "pdf_page": 163,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "09 سبت الفرح",
@@ -2475,7 +3059,9 @@
    "tune": "—",
    "pdf_page": 169,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "09 سبت الفرح",
@@ -2484,7 +3070,10 @@
    "tune": "—",
    "pdf_page": 173,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "لإنجيل من متى' وا",
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "09 سبت الفرح",
@@ -2493,16 +3082,20 @@
    "tune": "—",
    "pdf_page": 178,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "09 سبت الفرح",
    "printed_page": 198,
-   "title": "26 اس هوسااه لامضاة القابز ع 7 02",
+   "title": "اس هوساه لامضاة القابز ع 7 02",
    "tune": "—",
    "pdf_page": 198,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "09 سبت الفرح",
@@ -2511,7 +3104,9 @@
    "tune": "—",
    "pdf_page": 231,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "09 سبت الفرح",
@@ -2520,16 +3115,21 @@
    "tune": "—",
    "pdf_page": 234,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "09 سبت الفرح",
    "printed_page": 238,
-   "title": "لانجيل من يوعنا ادا",
+   "title": "لإنجيل من يوعنا ادا",
    "tune": "—",
    "pdf_page": 238,
    "status": "مرشح",
-   "ocr_variants": 3
+   "ocr_variants": 3,
+   "title_raw": "لانجيل من يوعنا ادا",
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "09 سبت الفرح",
@@ -2538,7 +3138,9 @@
    "tune": "—",
    "pdf_page": 249,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "10 ألحان الخمسين المقدسة",
@@ -2547,7 +3149,9 @@
    "tune": "—",
    "pdf_page": 7,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "10 ألحان الخمسين المقدسة",
@@ -2556,7 +3160,9 @@
    "tune": "—",
    "pdf_page": 7,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "10 ألحان الخمسين المقدسة",
@@ -2565,25 +3171,31 @@
    "tune": "—",
    "pdf_page": 7,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "10 ألحان الخمسين المقدسة",
    "printed_page": 3,
-   "title": "‎١ ‏ عيدالقيامةالجيد أ",
+   "title": "١ ‏ عيدالقيامةالجيد أ",
    "tune": "—",
    "pdf_page": 7,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "10 ألحان الخمسين المقدسة",
    "printed_page": 4,
-   "title": "‎٠.‏ بعد صلاة الشكريُرثَّل الشعب أرباع الناقوس الفرايحي",
+   "title": "٠.‏ بعد صلاة الشكريُرثَّل الشعب أرباع الناقوس الفرايحي",
    "tune": "فرايحي",
    "pdf_page": 8,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "10 ألحان الخمسين المقدسة",
@@ -2592,7 +3204,9 @@
    "tune": "—",
    "pdf_page": 26,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "10 ألحان الخمسين المقدسة",
@@ -2601,7 +3215,9 @@
    "tune": "—",
    "pdf_page": 39,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "10 ألحان الخمسين المقدسة",
@@ -2610,7 +3226,9 @@
    "tune": "—",
    "pdf_page": 67,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "قراءة",
+   "verified": "نهائي"
   },
   {
    "book": "10 ألحان الخمسين المقدسة",
@@ -2619,7 +3237,10 @@
    "tune": "—",
    "pdf_page": 69,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "إنجيل باكر عيد القيامة المجيد_",
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "10 ألحان الخمسين المقدسة",
@@ -2628,25 +3249,31 @@
    "tune": "—",
    "pdf_page": 75,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "10 ألحان الخمسين المقدسة",
    "printed_page": 73,
-   "title": "‎٠‏ يُقال لحن ‎٠:‏ الليدويا فاى بيه بى",
+   "title": "٠‏ يُقال لحن ‎٠:‏ الليدويا فاى بيه بى",
    "tune": "—",
    "pdf_page": 77,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "10 ألحان الخمسين المقدسة",
    "printed_page": 77,
-   "title": "‎٠‏ بعد تحليل الخدام يُقال لحن ‎١‏ طاى شورى",
+   "title": "٠‏ بعد تحليل الخدام يُقال لحن ‎١‏ طاى شورى",
    "tune": "—",
    "pdf_page": 81,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "10 ألحان الخمسين المقدسة",
@@ -2655,7 +3282,9 @@
    "tune": "—",
    "pdf_page": 90,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "10 ألحان الخمسين المقدسة",
@@ -2664,7 +3293,9 @@
    "tune": "—",
    "pdf_page": 93,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "10 ألحان الخمسين المقدسة",
@@ -2673,16 +3304,20 @@
    "tune": "—",
    "pdf_page": 97,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "10 ألحان الخمسين المقدسة",
    "printed_page": 93,
-   "title": "0 الإبركسيس: فسزمز ضار ابا الرطالاطار",
+   "title": "الإبركسيس: فسزمز ضار ابا الرطالاطار",
    "tune": "—",
    "pdf_page": 97,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "10 ألحان الخمسين المقدسة",
@@ -2691,7 +3326,9 @@
    "tune": "—",
    "pdf_page": 117,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "قراءة",
+   "verified": "نهائي"
   },
   {
    "book": "10 ألحان الخمسين المقدسة",
@@ -2700,7 +3337,10 @@
    "tune": "—",
    "pdf_page": 120,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "إنجيل فداس عيد الفيامه المجيد _",
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "10 ألحان الخمسين المقدسة",
@@ -2709,7 +3349,9 @@
    "tune": "—",
    "pdf_page": 120,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "10 ألحان الخمسين المقدسة",
@@ -2718,16 +3360,20 @@
    "tune": "فرايحي",
    "pdf_page": 134,
    "status": "مرشح",
-   "ocr_variants": 3
+   "ocr_variants": 3,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "10 ألحان الخمسين المقدسة",
    "printed_page": 170,
-   "title": "‎١ ١‏ عيدالصعودالجيد أ",
+   "title": "١ ١‏ عيدالصعودالجيد أ",
    "tune": "—",
    "pdf_page": 174,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "10 ألحان الخمسين المقدسة",
@@ -2736,7 +3382,9 @@
    "tune": "—",
    "pdf_page": 187,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "قراءة",
+   "verified": "نهائي"
   },
   {
    "book": "10 ألحان الخمسين المقدسة",
@@ -2745,7 +3393,10 @@
    "tune": "—",
    "pdf_page": 188,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "إنجيل عشية عيد الصعود المجيد",
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "10 ألحان الخمسين المقدسة",
@@ -2754,16 +3405,20 @@
    "tune": "—",
    "pdf_page": 191,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "قراءة",
+   "verified": "نهائي"
   },
   {
    "book": "10 ألحان الخمسين المقدسة",
    "printed_page": 193,
-   "title": "‎١‏ عيدالصمودالجيدا",
+   "title": "١‏ عيدالصمودالجيدا",
    "tune": "—",
    "pdf_page": 197,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "10 ألحان الخمسين المقدسة",
@@ -2772,7 +3427,9 @@
    "tune": "—",
    "pdf_page": 199,
    "status": "مرشح",
-   "ocr_variants": 4
+   "ocr_variants": 4,
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "10 ألحان الخمسين المقدسة",
@@ -2781,25 +3438,31 @@
    "tune": "—",
    "pdf_page": 202,
    "status": "مرشح",
-   "ocr_variants": 3
+   "ocr_variants": 3,
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "10 ألحان الخمسين المقدسة",
    "printed_page": 198,
-   "title": "اابركسيس زم اسار بيلس اطق",
+   "title": "ابركسيس زم اسار بيلس اطق",
    "tune": "—",
    "pdf_page": 202,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "10 ألحان الخمسين المقدسة",
    "printed_page": 198,
-   "title": "‎0٠‏ الإبركسيس قسنم اسار بات لاط",
+   "title": "٠‏ الإبركسيس قسنم اسار بات لاط",
    "tune": "—",
    "pdf_page": 202,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "10 ألحان الخمسين المقدسة",
@@ -2808,16 +3471,22 @@
    "tune": "—",
    "pdf_page": 216,
    "status": "مرشح",
-   "ocr_variants": 4
+   "ocr_variants": 4,
+   "title_raw": "إنجيل قداس عيد الصعود المجيد_ ظ",
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "10 ألحان الخمسين المقدسة",
    "printed_page": 212,
-   "title": "‎٠‏ ثميقراالإنجيل قبطياً وعريباً وبعد ذلك يُقال مرد إنجيل القداس",
+   "title": "٠‏ ثميقرالإنجيل قبطياً وعريباً وبعد ذلك يُقال مرد إنجيل القداس",
    "tune": "—",
    "pdf_page": 216,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "title_raw": "‎٠‏ ثميقراالإنجيل قبطياً وعريباً وبعد ذلك يُقال مرد إنجيل القداس",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "10 ألحان الخمسين المقدسة",
@@ -2826,16 +3495,20 @@
    "tune": "فرايحي",
    "pdf_page": 226,
    "status": "مرشح",
-   "ocr_variants": 3
+   "ocr_variants": 3,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "10 ألحان الخمسين المقدسة",
    "printed_page": 235,
-   "title": "‏عيدالعتصرة‎ 1١",
+   "title": "عيدالعتصرة‎ 1١",
    "tune": "—",
    "pdf_page": 239,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "10 ألحان الخمسين المقدسة",
@@ -2844,7 +3517,9 @@
    "tune": "—",
    "pdf_page": 249,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "قراءة",
+   "verified": "نهائي"
   },
   {
    "book": "10 ألحان الخمسين المقدسة",
@@ -2853,16 +3528,21 @@
    "tune": "—",
    "pdf_page": 250,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "إنجيل عشية عيد إنجيل عشية عيد العفصرة_ ظ",
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "10 ألحان الخمسين المقدسة",
    "printed_page": 246,
-   "title": "‎٠‏ ثميقرأالإنجيل قبطياً وعربباً وبعد ذلك يقال مرد إنجيل عشية",
+   "title": "٠‏ ثميقرأالإنجيل قبطياً وعربباً وبعد ذلك يقال مرد إنجيل عشية",
    "tune": "—",
    "pdf_page": 250,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "10 ألحان الخمسين المقدسة",
@@ -2871,7 +3551,9 @@
    "tune": "—",
    "pdf_page": 252,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "10 ألحان الخمسين المقدسة",
@@ -2880,16 +3562,21 @@
    "tune": "—",
    "pdf_page": 253,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "إنجيل بغر عيد العتصره_",
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "10 ألحان الخمسين المقدسة",
    "printed_page": 249,
-   "title": "‎٠‏ ثم يقرأ الإنجيل قبطياً وعربياً وبعد ذلك يقال مرد إنجيل باكر",
+   "title": "٠‏ ثم يقرأ الإنجيل قبطياً وعربياً وبعد ذلك يقال مرد إنجيل باكر",
    "tune": "—",
    "pdf_page": 253,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "10 ألحان الخمسين المقدسة",
@@ -2898,7 +3585,9 @@
    "tune": "—",
    "pdf_page": 257,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "10 ألحان الخمسين المقدسة",
@@ -2907,7 +3596,9 @@
    "tune": "—",
    "pdf_page": 259,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "10 ألحان الخمسين المقدسة",
@@ -2916,34 +3607,42 @@
    "tune": "—",
    "pdf_page": 261,
    "status": "مرشح",
-   "ocr_variants": 3
+   "ocr_variants": 3,
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "10 ألحان الخمسين المقدسة",
    "printed_page": 259,
-   "title": "‎٠ ‏ ثم يقرأ الإبركسيس قبطياً وعربياً ولايُقرأ السنكسار",
+   "title": "٠ ‏ ثم يقرأ الإبركسيس قبطياً وعربياً ولايُقرأ السنكسار",
    "tune": "—",
    "pdf_page": 263,
    "status": "مرشح",
-   "ocr_variants": 4
+   "ocr_variants": 4,
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "10 ألحان الخمسين المقدسة",
    "printed_page": 259,
-   "title": "‏الإبركسيس: ضرم اصا ياف بش اطي‎ ٠",
+   "title": "الإبركسيس: ضرم اصا ياف بش اطي‎ ٠",
    "tune": "—",
    "pdf_page": 263,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "10 ألحان الخمسين المقدسة",
    "printed_page": 259,
-   "title": "0 الإبركسيسفسلمزاصار بان الرسالاطار",
+   "title": "الإبركسيسفسلمزاصار بان الرسالاطار",
    "tune": "—",
    "pdf_page": 263,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "10 ألحان الخمسين المقدسة",
@@ -2952,7 +3651,10 @@
    "tune": "—",
    "pdf_page": 280,
    "status": "مرشح",
-   "ocr_variants": 3
+   "ocr_variants": 3,
+   "title_raw": "إنجيل قداس عيد العتصرة ظ",
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "10 ألحان الخمسين المقدسة",
@@ -2961,7 +3663,9 @@
    "tune": "فرايحي",
    "pdf_page": 291,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "11 ألحان التسبحة ج١",
@@ -2970,7 +3674,9 @@
    "tune": "—",
    "pdf_page": 15,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "11 ألحان التسبحة ج١",
@@ -2979,7 +3685,9 @@
    "tune": "—",
    "pdf_page": 30,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "11 ألحان التسبحة ج١",
@@ -2988,7 +3696,9 @@
    "tune": "—",
    "pdf_page": 47,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "11 ألحان التسبحة ج١",
@@ -2997,7 +3707,9 @@
    "tune": "—",
    "pdf_page": 53,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "11 ألحان التسبحة ج١",
@@ -3006,7 +3718,9 @@
    "tune": "—",
    "pdf_page": 56,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "11 ألحان التسبحة ج١",
@@ -3015,7 +3729,9 @@
    "tune": "—",
    "pdf_page": 60,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "11 ألحان التسبحة ج١",
@@ -3024,7 +3740,9 @@
    "tune": "—",
    "pdf_page": 64,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "11 ألحان التسبحة ج١",
@@ -3033,7 +3751,9 @@
    "tune": "—",
    "pdf_page": 66,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "11 ألحان التسبحة ج١",
@@ -3042,7 +3762,9 @@
    "tune": "—",
    "pdf_page": 70,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "11 ألحان التسبحة ج١",
@@ -3051,7 +3773,9 @@
    "tune": "—",
    "pdf_page": 71,
    "status": "مرشح",
-   "ocr_variants": 4
+   "ocr_variants": 4,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "11 ألحان التسبحة ج١",
@@ -3060,7 +3784,9 @@
    "tune": "سنوي",
    "pdf_page": 73,
    "status": "مرشح",
-   "ocr_variants": 4
+   "ocr_variants": 4,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "11 ألحان التسبحة ج١",
@@ -3069,7 +3795,9 @@
    "tune": "—",
    "pdf_page": 74,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "11 ألحان التسبحة ج١",
@@ -3078,7 +3806,9 @@
    "tune": "—",
    "pdf_page": 77,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "11 ألحان التسبحة ج١",
@@ -3087,7 +3817,9 @@
    "tune": "سنوي",
    "pdf_page": 79,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "11 ألحان التسبحة ج١",
@@ -3096,7 +3828,9 @@
    "tune": "سنوي",
    "pdf_page": 83,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "11 ألحان التسبحة ج١",
@@ -3105,7 +3839,9 @@
    "tune": "سنوي",
    "pdf_page": 86,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "11 ألحان التسبحة ج١",
@@ -3114,7 +3850,9 @@
    "tune": "—",
    "pdf_page": 92,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "11 ألحان التسبحة ج١",
@@ -3123,7 +3861,9 @@
    "tune": "—",
    "pdf_page": 98,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "11 ألحان التسبحة ج١",
@@ -3132,7 +3872,9 @@
    "tune": "—",
    "pdf_page": 101,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "12 صوم الرسل",
@@ -3141,7 +3883,9 @@
    "tune": "—",
    "pdf_page": 20,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "12 صوم الرسل",
@@ -3150,7 +3894,9 @@
    "tune": "—",
    "pdf_page": 22,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "12 صوم الرسل",
@@ -3159,7 +3905,9 @@
    "tune": "—",
    "pdf_page": 23,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "12 صوم الرسل",
@@ -3168,7 +3916,9 @@
    "tune": "—",
    "pdf_page": 25,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "12 صوم الرسل",
@@ -3177,7 +3927,9 @@
    "tune": "—",
    "pdf_page": 29,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "12 صوم الرسل",
@@ -3186,7 +3938,9 @@
    "tune": "—",
    "pdf_page": 30,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "12 صوم الرسل",
@@ -3195,7 +3949,9 @@
    "tune": "—",
    "pdf_page": 31,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "12 صوم الرسل",
@@ -3204,7 +3960,9 @@
    "tune": "—",
    "pdf_page": 32,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "12 صوم الرسل",
@@ -3213,7 +3971,9 @@
    "tune": "—",
    "pdf_page": 34,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "12 صوم الرسل",
@@ -3222,16 +3982,22 @@
    "tune": "—",
    "pdf_page": 35,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "title_raw": "ذكصولوجيا القديس يوحنا الإنجيلي",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "12 صوم الرسل",
    "printed_page": "—",
-   "title": "ذكصولوجية تقال لأي تلميذ من تكصولوجية قال لأي تلميذ من الرسئل .أ",
+   "title": "ذكصولوجية تقال لأي تلميذ من ذكصولوجية قال لأي تلميذ من الرسل .أ",
    "tune": "—",
    "pdf_page": 37,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "title_raw": "ذكصولوجية تقال لأي تلميذ من تكصولوجية قال لأي تلميذ من الرسئل .أ",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "12 صوم الرسل",
@@ -3240,7 +4006,9 @@
    "tune": "—",
    "pdf_page": 39,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "12 صوم الرسل",
@@ -3249,7 +4017,9 @@
    "tune": "—",
    "pdf_page": 41,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "12 صوم الرسل",
@@ -3258,7 +4028,9 @@
    "tune": "—",
    "pdf_page": 42,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "12 صوم الرسل",
@@ -3267,7 +4039,9 @@
    "tune": "—",
    "pdf_page": 44,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "12 صوم الرسل",
@@ -3276,7 +4050,9 @@
    "tune": "—",
    "pdf_page": 46,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "12 صوم الرسل",
@@ -3285,7 +4061,9 @@
    "tune": "—",
    "pdf_page": 47,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "12 صوم الرسل",
@@ -3294,7 +4072,9 @@
    "tune": "—",
    "pdf_page": 49,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "12 صوم الرسل",
@@ -3303,7 +4083,9 @@
    "tune": "—",
    "pdf_page": 51,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "12 صوم الرسل",
@@ -3312,7 +4094,9 @@
    "tune": "—",
    "pdf_page": 56,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "12 صوم الرسل",
@@ -3321,7 +4105,9 @@
    "tune": "—",
    "pdf_page": 77,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "12 صوم الرسل",
@@ -3330,7 +4116,9 @@
    "tune": "—",
    "pdf_page": 95,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "12 صوم الرسل",
@@ -3339,7 +4127,9 @@
    "tune": "—",
    "pdf_page": 97,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "12 صوم الرسل",
@@ -3348,7 +4138,9 @@
    "tune": "—",
    "pdf_page": 106,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "12 صوم الرسل",
@@ -3357,25 +4149,33 @@
    "tune": "—",
    "pdf_page": 114,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "12 صوم الرسل",
    "printed_page": "—",
-   "title": "الاسبازموس الادام لصو م الاباء الرسل 'قبطي",
+   "title": "الآسبازموس الآدام لصو م الاباء الرسل 'قبطي",
    "tune": "—",
    "pdf_page": 116,
    "status": "مرشح",
-   "ocr_variants": 4
+   "ocr_variants": 4,
+   "title_raw": "الاسبازموس الادام لصو م الاباء الرسل 'قبطي",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "12 صوم الرسل",
    "printed_page": "—",
-   "title": "ظ الأسبازموس الادام لصوم الاباء الرسل \"عربي",
+   "title": "ظ الأسبازموس الآدام لصوم الاباء الرسل \"عربي",
    "tune": "—",
    "pdf_page": 118,
    "status": "مرشح",
-   "ocr_variants": 4
+   "ocr_variants": 4,
+   "title_raw": "ظ الأسبازموس الادام لصوم الاباء الرسل \"عربي",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "12 صوم الرسل",
@@ -3384,7 +4184,9 @@
    "tune": "—",
    "pdf_page": 121,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "12 صوم الرسل",
@@ -3393,7 +4195,9 @@
    "tune": "—",
    "pdf_page": 123,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "12 صوم الرسل",
@@ -3402,7 +4206,9 @@
    "tune": "—",
    "pdf_page": 129,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "قراءة",
+   "verified": "نهائي"
   },
   {
    "book": "12 صوم الرسل",
@@ -3411,7 +4217,9 @@
    "tune": "—",
    "pdf_page": 133,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "12 صوم الرسل",
@@ -3420,7 +4228,9 @@
    "tune": "—",
    "pdf_page": 145,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "12 صوم الرسل",
@@ -3429,7 +4239,9 @@
    "tune": "—",
    "pdf_page": 148,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "12 صوم الرسل",
@@ -3438,16 +4250,20 @@
    "tune": "—",
    "pdf_page": 151,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "12 صوم الرسل",
    "printed_page": "—",
-   "title": "< سربخورباكر",
+   "title": "سربخورباكر",
    "tune": "—",
    "pdf_page": 156,
    "status": "مرشح",
-   "ocr_variants": 3
+   "ocr_variants": 3,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "12 صوم الرسل",
@@ -3456,7 +4272,9 @@
    "tune": "—",
    "pdf_page": 156,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "12 صوم الرسل",
@@ -3465,16 +4283,21 @@
    "tune": "—",
    "pdf_page": 171,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "12 صوم الرسل",
    "printed_page": "—",
-   "title": "‎١‏ أوشية الإنجيل",
+   "title": "١‏ أوشية الإنجيل",
    "tune": "—",
    "pdf_page": 175,
    "status": "مرشح",
-   "ocr_variants": 3
+   "ocr_variants": 3,
+   "title_raw": "‎١‏ أوشية الإنجيل",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "12 صوم الرسل",
@@ -3483,7 +4306,10 @@
    "tune": "—",
    "pdf_page": 177,
    "status": "مرشح",
-   "ocr_variants": 5
+   "ocr_variants": 5,
+   "title_raw": "من إنجيل معلمنا يوحنا البشبر ‎ ١18- ١:0‏",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "12 صوم الرسل",
@@ -3492,7 +4318,9 @@
    "tune": "—",
    "pdf_page": 177,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "12 صوم الرسل",
@@ -3501,7 +4329,9 @@
    "tune": "—",
    "pdf_page": 179,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "12 صوم الرسل",
@@ -3510,7 +4340,9 @@
    "tune": "—",
    "pdf_page": 180,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "12 صوم الرسل",
@@ -3519,7 +4351,9 @@
    "tune": "—",
    "pdf_page": 188,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "12 صوم الرسل",
@@ -3528,7 +4362,9 @@
    "tune": "—",
    "pdf_page": 195,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "12 صوم الرسل",
@@ -3537,16 +4373,20 @@
    "tune": "—",
    "pdf_page": 206,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "12 صوم الرسل",
    "printed_page": "—",
-   "title": "0000 لأوشيةاجتاصات",
+   "title": "لأوشيةاجتاصات",
    "tune": "—",
    "pdf_page": 206,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "12 صوم الرسل",
@@ -3555,7 +4395,9 @@
    "tune": "سنوي",
    "pdf_page": 216,
    "status": "مرشح",
-   "ocr_variants": 6
+   "ocr_variants": 6,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "12 صوم الرسل",
@@ -3564,7 +4406,9 @@
    "tune": "—",
    "pdf_page": 219,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "12 صوم الرسل",
@@ -3573,7 +4417,9 @@
    "tune": "—",
    "pdf_page": 219,
    "status": "مرشح",
-   "ocr_variants": 3
+   "ocr_variants": 3,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "12 صوم الرسل",
@@ -3582,7 +4428,9 @@
    "tune": "—",
    "pdf_page": 219,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "12 صوم الرسل",
@@ -3591,7 +4439,9 @@
    "tune": "—",
    "pdf_page": 220,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "12 صوم الرسل",
@@ -3600,7 +4450,9 @@
    "tune": "—",
    "pdf_page": 222,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "12 صوم الرسل",
@@ -3609,7 +4461,9 @@
    "tune": "—",
    "pdf_page": 223,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "12 صوم الرسل",
@@ -3618,7 +4472,9 @@
    "tune": "—",
    "pdf_page": 224,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "12 صوم الرسل",
@@ -3627,7 +4483,9 @@
    "tune": "—",
    "pdf_page": 227,
    "status": "مرشح",
-   "ocr_variants": 6
+   "ocr_variants": 6,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "12 صوم الرسل",
@@ -3636,7 +4494,9 @@
    "tune": "—",
    "pdf_page": 228,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "12 صوم الرسل",
@@ -3645,7 +4505,9 @@
    "tune": "—",
    "pdf_page": 230,
    "status": "مرشح",
-   "ocr_variants": 2
+   "ocr_variants": 2,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "12 صوم الرسل",
@@ -3654,7 +4516,9 @@
    "tune": "—",
    "pdf_page": 231,
    "status": "مرشح",
-   "ocr_variants": 3
+   "ocr_variants": 3,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "12 صوم الرسل",
@@ -3663,7 +4527,9 @@
    "tune": "—",
    "pdf_page": 234,
    "status": "نظيف",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "نهائي"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
@@ -3672,52 +4538,67 @@
    "tune": "—",
    "pdf_page": 1,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
    "printed_page": "—",
-   "title": "ملاحظات طفسية لعيد البشارة |",
+   "title": "ملاحظات طفسية لعيد البشارة",
    "tune": "—",
    "pdf_page": 2,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "ملاحظات طفسية لعيد البشارة |",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
    "printed_page": "—",
-   "title": "** تُصلى مزامير الساعة الثالشة والسادسة فقط ويُقال لحن",
+   "title": "تُصلى مزامير الساعة الثالشة والسادسة فقط ويُقال لحن",
    "tune": "—",
    "pdf_page": 2,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
    "printed_page": "—",
-   "title": "| * يُصلى بطقس'البشاة والمسبلاد والقرامة فني: الصذعار عع اد",
+   "title": "يُصلى بطقس'البشاة والمسبلاد والقرامة فني: الصذعار عع اد",
    "tune": "—",
    "pdf_page": 2,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "| * يُصلى بطقس'البشاة والمسبلاد والقرامة فني: الصذعار عع اد",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
    "printed_page": "—",
-   "title": "| رفع بخورعشية وباكر لعيد البشارة ) ضََ",
+   "title": "رفع بخورعشية وباكر لعيد البشارة ) ضََ",
    "tune": "—",
    "pdf_page": 3,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "| رفع بخورعشية وباكر لعيد البشارة ) ضََ",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
    "printed_page": "—",
-   "title": "‎٠‏ بعد صسلاةالش كريرن لالش هبر باعالناقوس. 2",
+   "title": "٠‏ بعد صسلاةالش كريرن لالش هبر باعالناقوس. 2",
    "tune": "—",
    "pdf_page": 3,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
@@ -3726,7 +4607,9 @@
    "tune": "—",
    "pdf_page": 3,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
@@ -3735,7 +4618,9 @@
    "tune": "—",
    "pdf_page": 5,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
@@ -3744,7 +4629,9 @@
    "tune": "—",
    "pdf_page": 5,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
@@ -3753,16 +4640,20 @@
    "tune": "—",
    "pdf_page": 5,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
    "printed_page": "—",
-   "title": "* السلام لغبريال:#1 شيريه غابريل:",
+   "title": "السلام لغبريال:#1 شيريه غابريل:",
    "tune": "—",
    "pdf_page": 5,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
@@ -3771,7 +4662,9 @@
    "tune": "—",
    "pdf_page": 5,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
@@ -3780,25 +4673,31 @@
    "tune": "—",
    "pdf_page": 6,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
    "printed_page": "—",
-   "title": "* ياملك السلام.|** إبؤرو إنتيه تى هيرينى:",
+   "title": "ياملك السلام.|** إبؤرو إنتيه تى هيرينى:",
    "tune": "—",
    "pdf_page": 6,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
    "printed_page": "—",
-   "title": "‎٠‏ شم تقال أوشية الراقدينفي رفع بخورعشية وأوشيتي المرضى والقرابين",
+   "title": "٠‏ شم تقال أوشية الراقدينفي رفع بخورعشية وأوشيتي المرضى والقرابين",
    "tune": "—",
    "pdf_page": 7,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
@@ -3807,7 +4706,9 @@
    "tune": "—",
    "pdf_page": 7,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
@@ -3816,7 +4717,9 @@
    "tune": "—",
    "pdf_page": 7,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
@@ -3825,34 +4728,43 @@
    "tune": "—",
    "pdf_page": 7,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
    "printed_page": "—",
-   "title": "» السلام لك نسألك ؛ » شيريه ‎١ ١‏ 0",
+   "title": "السلام لك نسألك ؛ » شيريه ‎١ ١‏ 0",
    "tune": "—",
    "pdf_page": 8,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
    "printed_page": "—",
-   "title": "** السلام للتي ولَدّت لنا ‎٠‏ | *» شيريه ثي إيه طاس ميسي نان :",
+   "title": "السلام للتي ولَدّت لنا ‎٠‏ | *» شيريه ثي إيه طاس ميسي نان :",
    "tune": "—",
    "pdf_page": 8,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
    "printed_page": "—",
-   "title": "لجس البشر .| إنتيه إبجيه نوس إنتيه تي ميت رومي '",
+   "title": "لجس البشر .| إنتيه إبجيه نوس إنتيه تي ميت رومي",
    "tune": "—",
    "pdf_page": 9,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "لجس البشر .| إنتيه إبجيه نوس إنتيه تي ميت رومي '",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
@@ -3861,7 +4773,9 @@
    "tune": "—",
    "pdf_page": 10,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
@@ -3870,25 +4784,33 @@
    "tune": "—",
    "pdf_page": 10,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
    "printed_page": "—",
-   "title": "| الذكصولوجية الأولى لعيد البشارة |",
+   "title": "الذكصولوجية الأولى لعيد البشارة",
    "tune": "—",
    "pdf_page": 10,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "| الذكصولوجية الأولى لعيد البشارة |",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
    "printed_page": "—",
-   "title": "في الإنجيل المقدس . افهمى شنوفي إمماريا.",
+   "title": "في الإنجيل المقدس . افهمى شنوفي إمماريا",
    "tune": "—",
    "pdf_page": 10,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "في الإنجيل المقدس . افهمى شنوفي إمماريا.",
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
@@ -3897,25 +4819,31 @@
    "tune": "—",
    "pdf_page": 11,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
    "printed_page": "—",
-   "title": "** السلام للممتلئة نعمة » * شيريه ثى إثميه إن إهموت : بك أهم",
+   "title": "السلام للممتلئة نعمة » * شيريه ثى إثميه إن إهموت : بك أهم",
    "tune": "—",
    "pdf_page": 12,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
    "printed_page": "—",
-   "title": "*» نسبّحك ونمجّدك .| ** تين هوس إيروك تين تى أوأوناك :",
+   "title": "نسبّحك ونمجّدك .| ** تين هوس إيروك تين تى أوأوناك :",
    "tune": "—",
    "pdf_page": 13,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
@@ -3924,34 +4852,45 @@
    "tune": "—",
    "pdf_page": 13,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
    "printed_page": "—",
-   "title": "‎٠‏ شم تقال اوشسية الإنجيل ويُرتّل المزمور بساللحن السنجاري المختصر",
+   "title": "٠‏ شم تقال اوشسية الإنجيل ويُرتّل المزمور بساللحن السنجاري المختصر",
    "tune": "—",
    "pdf_page": 15,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "‎٠‏ شم تقال اوشسية الإنجيل ويُرتّل المزمور بساللحن السنجاري المختصر",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
    "printed_page": "—",
-   "title": "| مردالمزمورلعيدالبشارة | 1",
+   "title": "مردالمزمورلعيدالبشارة | 1",
    "tune": "—",
    "pdf_page": 16,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "| مردالمزمورلعيدالبشارة | 1",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
    "printed_page": "—",
-   "title": "‎٠‏ ثم يقرا الإنجيل قبطياً وعربياً وبعد ذلك يقال مرد (نجيل مشية. 7",
+   "title": "٠‏ ثم يقرا الإنجيل قبطياً وعربياً وبعد ذلك يقال مرد (إنجيل مشية. 7",
    "tune": "—",
    "pdf_page": 16,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "‎٠‏ ثم يقرا الإنجيل قبطياً وعربياً وبعد ذلك يقال مرد (نجيل مشية. 7",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
@@ -3960,25 +4899,34 @@
    "tune": "—",
    "pdf_page": 16,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "إنجيل عشي 4",
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
    "printed_page": "—",
-   "title": "كا من انجيل معلمنا لوقا البشير ‎0١-5١ 7١‏ )",
+   "title": "كا من إنجيل معلمنا لوقا البشير ‎0١-5١ 7١‏ )",
    "tune": "—",
    "pdf_page": 17,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "كا من انجيل معلمنا لوقا البشير ‎0١-5١ 7١‏ )",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
    "printed_page": "—",
-   "title": "| مرد انجيل عشية عيد البشارة ا |",
+   "title": "مرد إنجيل عشية عيد البشارة ا",
    "tune": "—",
    "pdf_page": 18,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "| مرد انجيل عشية عيد البشارة ا |",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
@@ -3987,34 +4935,45 @@
    "tune": "—",
    "pdf_page": 19,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
    "printed_page": "—",
-   "title": "1 | ‏مردالمزمورلعيد البشارة‎ |",
+   "title": "مردالمزمورلعيد البشارة‎",
    "tune": "—",
    "pdf_page": 20,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "1 | ‏مردالمزمورلعيد البشارة‎ |",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
    "printed_page": "—",
-   "title": "‎: 0 ‏ثم يقرا الإنجيل قبطي ومريي‎ .",
+   "title": "ثم يقرا الإنجيل قبطي ومريي‎",
    "tune": "—",
    "pdf_page": 20,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "‎: 0 ‏ثم يقرا الإنجيل قبطي ومريي‎ .",
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
    "printed_page": "—",
-   "title": "‏أ 0 لك يقال مرد إنجيل باكر.‎",
+   "title": "أ 0 لك يقال مرد إنجيل باكر.‎",
    "tune": "—",
    "pdf_page": 20,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "‏أ 0 لك يقال مرد إنجيل باكر.‎",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
@@ -4023,7 +4982,10 @@
    "tune": "—",
    "pdf_page": 21,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "ا من إنجيل معلمنا لوقا البشير (١١:١8-7؟)‏",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
@@ -4032,43 +4994,54 @@
    "tune": "—",
    "pdf_page": 22,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
    "printed_page": "—",
-   "title": "1 فانون ختام عيد البشارة 2 |",
+   "title": "فانون ختام عيد البشارة 2",
    "tune": "—",
    "pdf_page": 23,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "1 فانون ختام عيد البشارة 2 |",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
    "printed_page": "—",
-   "title": "! | لحن ني صافيقٌ تيرو",
+   "title": "لحن ني صافيقٌ تيرو",
    "tune": "—",
    "pdf_page": 36,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
    "printed_page": "—",
-   "title": "© يقال ما ينامب من مردات الاير كبيس",
+   "title": "يقال ما ينامب من مردات الاير كبيس",
    "tune": "—",
    "pdf_page": 40,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
    "printed_page": "—",
-   "title": "0 [ الإبركسيس قبي _)",
+   "title": "الإبركسيس قبي _)",
    "tune": "—",
    "pdf_page": 41,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
@@ -4077,16 +5050,20 @@
    "tune": "—",
    "pdf_page": 42,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
    "printed_page": "—",
-   "title": "‎.١‏ تحتفل الكنيسة اليوم بعيد البشارة المجيد؛ فإنه لما جاء الوقت",
+   "title": "١‏ تحتفل الكنيسة اليوم بعيد البشارة المجيد؛ فإنه لما جاء الوقت",
    "tune": "—",
    "pdf_page": 43,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
@@ -4095,7 +5072,9 @@
    "tune": "—",
    "pdf_page": 43,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
@@ -4104,7 +5083,9 @@
    "tune": "—",
    "pdf_page": 44,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
@@ -4113,7 +5094,9 @@
    "tune": "—",
    "pdf_page": 44,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
@@ -4122,7 +5105,9 @@
    "tune": "—",
    "pdf_page": 45,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
@@ -4131,7 +5116,9 @@
    "tune": "—",
    "pdf_page": 48,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
@@ -4140,52 +5127,68 @@
    "tune": "—",
    "pdf_page": 49,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
    "printed_page": "—",
-   "title": ". شم تقال أوشية الإنجيل ويطر المزمور باللعن السنجاري",
+   "title": "شم تقال أوشية الإنجيل ويطر المزمور باللعن السنجاري",
    "tune": "—",
    "pdf_page": 49,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": ". شم تقال أوشية الإنجيل ويطر المزمور باللعن السنجاري",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
    "printed_page": "—",
-   "title": "‎٠‏ ثو يقر مزهو والإنجيل ليا وعربياً وبعد ذلك يقال مرد إنجيل القددر",
+   "title": "٠‏ ثو يقر مزهو والإنجيل ليا وعربياً وبعد ذلك يقال مرد إنجيل القددر",
    "tune": "—",
    "pdf_page": 52,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "‎٠‏ ثو يقر مزهو والإنجيل ليا وعربياً وبعد ذلك يقال مرد إنجيل القددر",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
    "printed_page": "—",
-   "title": "إنجيل فداس عيدالبشارةالمجيد |",
+   "title": "إنجيل فداس عيدالبشارةالمجيد",
    "tune": "—",
    "pdf_page": 52,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "إنجيل فداس عيدالبشارةالمجيد |",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
    "printed_page": "—",
-   "title": "| المزمور (44:؟1)",
+   "title": "المزمور (44:؟1)",
    "tune": "—",
    "pdf_page": 52,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "| المزمور (44:؟1)",
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
    "printed_page": "—",
-   "title": "5 جيل معلمنا لوقا البشير ‎١‏ 05 م0)",
+   "title": "جيل معلمنا لوقا البشير ‎١‏ 05 م0)",
    "tune": "—",
    "pdf_page": 52,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
@@ -4194,43 +5197,54 @@
    "tune": "—",
    "pdf_page": 52,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
    "printed_page": "—",
-   "title": "5 السمسلام ‎١‏ غا آذ َ | ‎١‏",
+   "title": "السمسلام ‎١‏ غا آذ َ | ‎١‏",
    "tune": "—",
    "pdf_page": 54,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
    "printed_page": "—",
-   "title": "آسبازموس آدام تعيد البشارة 'فبي'",
+   "title": "آسبازموس آدام تعيد البشارة 'فبي",
    "tune": "—",
    "pdf_page": 55,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "آسبازموس آدام تعيد البشارة 'فبي'",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
    "printed_page": "—",
-   "title": "«» السلام لوا ا 7 لدة الإ “/ 7 ا",
+   "title": "السلام لوا ا 7 لدة الإ “/ 7 ا",
    "tune": "—",
    "pdf_page": 57,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
    "printed_page": "—",
-   "title": "17/ ئكة السلام 7",
+   "title": "ئكة السلام 7",
    "tune": "—",
    "pdf_page": 57,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
@@ -4239,43 +5253,54 @@
    "tune": "—",
    "pdf_page": 57,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
    "printed_page": "—",
-   "title": "*» السلام للتى | اللا | وجدت نعمة / ///",
+   "title": "السلام للتى | اللا | وجدت نعمة / ///",
    "tune": "—",
    "pdf_page": 57,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
    "printed_page": "—",
-   "title": "/ السلام للتى قبل ات مِنَ ‏ / الملا/اك",
+   "title": "السلام للتى قبل ات مِنَ ‏ / الملا/اك",
    "tune": "—",
    "pdf_page": 57,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
    "printed_page": "—",
-   "title": "! داتيال أخبرنا بكلام يظهر في العالم رئيس السلام",
+   "title": "داتيال أخبرنا بكلام يظهر في العالم رئيس السلام",
    "tune": "—",
    "pdf_page": 68,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
    "printed_page": "—",
-   "title": "فأوفد لبشراها بي آنجيلوس فل لإطافا كني ...ل",
+   "title": "فأوفد لبشراها بي آإنجيلوس فل لإطافا كني ...ل",
    "tune": "—",
    "pdf_page": 69,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "فأوفد لبشراها بي آنجيلوس فل لإطافا كني ...ل",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
@@ -4284,16 +5309,21 @@
    "tune": "—",
    "pdf_page": 69,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
    "printed_page": "—",
-   "title": "لأجل خلاص البشرية في إيطاف تشي ....------",
+   "title": "لأجل خلاص البشرية في إيطاف تشي",
    "tune": "—",
    "pdf_page": 69,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "لأجل خلاص البشرية في إيطاف تشي ....------",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
@@ -4302,16 +5332,20 @@
    "tune": "—",
    "pdf_page": 72,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
    "printed_page": "—",
-   "title": "0 لسر البشرى واقتبلت ‎١‏",
+   "title": "لسر البشرى واقتبلت ‎١‏",
    "tune": "—",
    "pdf_page": 72,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
@@ -4320,7 +5354,9 @@
    "tune": "—",
    "pdf_page": 73,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد البشارة المجيد (مصوّر)",
@@ -4329,7 +5365,9 @@
    "tune": "—",
    "pdf_page": 73,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
@@ -4338,43 +5376,54 @@
    "tune": "—",
    "pdf_page": 3,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
    "printed_page": 4,
-   "title": "‏ا مقدمة أرباع الناقوس الآدام الفرا ييحي ا",
+   "title": "ا مقدمة أرباع الناقوس الآدام الفرا ييحي ا",
    "tune": "—",
    "pdf_page": 5,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
    "printed_page": 5,
-   "title": "| مقدمة أرباع الناة لم",
+   "title": "مقدمة أرباع الناة لم",
    "tune": "—",
    "pdf_page": 6,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "| مقدمة أرباع الناة لم",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
    "printed_page": 6,
-   "title": "** السلام لك يا مريم » *» شيريه نيهمريا:",
+   "title": "السلام لك يا مريم » *» شيريه نيهمريا:",
    "tune": "—",
    "pdf_page": 7,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
    "printed_page": 6,
-   "title": "**» السلام لك يا مريم إ»“شيريه ني دهمريا:",
+   "title": "السلام لك يا مريم إ»“شيريه ني دهمريا:",
    "tune": "—",
    "pdf_page": 7,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
@@ -4383,7 +5432,9 @@
    "tune": "—",
    "pdf_page": 7,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
@@ -4392,7 +5443,9 @@
    "tune": "—",
    "pdf_page": 7,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
@@ -4401,16 +5454,20 @@
    "tune": "—",
    "pdf_page": 8,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
    "printed_page": 7,
-   "title": "»يا ملك السلام .| ** إيؤرو إنتبيه تي هيرينى :",
+   "title": "يا ملك السلام .| ** إيؤرو إنتبيه تي هيرينى :",
    "tune": "—",
    "pdf_page": 8,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
@@ -4419,16 +5476,20 @@
    "tune": "—",
    "pdf_page": 8,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
    "printed_page": 8,
-   "title": "‎٠‏ ثم قال أوشية الراقدين في رفع بخورعشية وأوشيتي المرضى والقراين",
+   "title": "٠‏ ثم قال أوشية الراقدين في رفع بخورعشية وأوشيتي المرضى والقراين",
    "tune": "—",
    "pdf_page": 9,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
@@ -4437,7 +5498,9 @@
    "tune": "—",
    "pdf_page": 9,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
@@ -4446,25 +5509,32 @@
    "tune": "—",
    "pdf_page": 9,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
    "printed_page": 8,
-   "title": "ا مقدمةالذكصولوجيات |",
+   "title": "ا مقدمةالذكصولوجيات",
    "tune": "—",
    "pdf_page": 9,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "ا مقدمةالذكصولوجيات |",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
    "printed_page": 8,
-   "title": "*** السلام لك نسألك . | شيريه نيه تين تيهو إيهرر:",
+   "title": "السلام لك نسألك . | شيريه نيه تين تيهو إيهرر:",
    "tune": "—",
    "pdf_page": 9,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
@@ -4473,16 +5543,20 @@
    "tune": "—",
    "pdf_page": 10,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
    "printed_page": 10,
-   "title": "** السلام لك أيتها العذراء » | *» شيريه نيه أوتي بارثيه نوص :",
+   "title": "السلام لك أيتها العذراء » | *» شيريه نيه أوتي بارثيه نوص :",
    "tune": "—",
    "pdf_page": 11,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
@@ -4491,34 +5565,43 @@
    "tune": "—",
    "pdf_page": 11,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
    "printed_page": 11,
-   "title": "‏ْ ذكصولوجية عيد عرس فانا الجليل ‎١‏",
+   "title": "ْ ذكصولوجية عيد عرس فانا الجليل ‎١‏",
    "tune": "—",
    "pdf_page": 12,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
    "printed_page": 11,
-   "title": "وجلس مع البشر كإله ‎1٠٠‏ أووه آف هيمسيضش نيم ني رومي هوس نوتي. .|",
+   "title": "وجلس مع البشر كإله ‎1٠٠‏ أووه آف هيمسيضش نيم ني رومي هوس نوتي",
    "tune": "—",
    "pdf_page": 12,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "وجلس مع البشر كإله ‎1٠٠‏ أووه آف هيمسيضش نيم ني رومي هوس نوتي. .|",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
    "printed_page": 12,
-   "title": "*» نسبّحه ومجّدةُ» | * تين هوس إيروف تينتي أوأوناف ,",
+   "title": "نسبّحه ومجّدةُ» | * تين هوس إيروف تينتي أوأوناف ,",
    "tune": "—",
    "pdf_page": 13,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
@@ -4527,16 +5610,21 @@
    "tune": "—",
    "pdf_page": 13,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
    "printed_page": 13,
-   "title": "| ذكصولوجية الشهيدة دميانه 0",
+   "title": "ذكصولوجية الشهيدة دميانه 0",
    "tune": "—",
    "pdf_page": 14,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "| ذكصولوجية الشهيدة دميانه 0",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
@@ -4545,16 +5633,21 @@
    "tune": "—",
    "pdf_page": 16,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
    "printed_page": 16,
-   "title": "‎٠‏ ثمثقال أوثشي ةالإنجيل ,يرت لالمزمور ب اللحن السسنجاري المختصصر",
+   "title": "٠‏ ثمثقال أوثشي ةالإنجيل ,يرت لالمزمور ب اللحن السسنجاري المختصصر",
    "tune": "—",
    "pdf_page": 17,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "‎٠‏ ثمثقال أوثشي ةالإنجيل ,يرت لالمزمور ب اللحن السسنجاري المختصصر",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
@@ -4563,34 +5656,45 @@
    "tune": "—",
    "pdf_page": 17,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
    "printed_page": 17,
-   "title": "تلد وواهمن ثمسرةالحنطلة. وخم سرهم وز ستهمء",
+   "title": "تلد وواهمن ثمسرةالحنطلة. وخم سرهم وز ستهم",
    "tune": "—",
    "pdf_page": 18,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "تلد وواهمن ثمسرةالحنطلة. وخم سرهم وز ستهمء",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
    "printed_page": 17,
-   "title": "| مردالمزمورلعيد عرس قاناالجليل |",
+   "title": "مردالمزمورلعيد عرس قانالجليل",
    "tune": "—",
    "pdf_page": 18,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "| مردالمزمورلعيد عرس قاناالجليل |",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
    "printed_page": 17,
-   "title": "| إنجيل عشية عيد رس قانا الجليل |",
+   "title": "إنجيل عشية عيد رس قانا الجليل",
    "tune": "—",
    "pdf_page": 18,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "| إنجيل عشية عيد رس قانا الجليل |",
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
@@ -4599,7 +5703,10 @@
    "tune": "—",
    "pdf_page": 18,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "من إنجيل معلّمنا متى البشير رمت 14 ١١-؟1)‏",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
@@ -4608,25 +5715,34 @@
    "tune": "—",
    "pdf_page": 20,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "ْ مرد إنجيل عشية عيد مرس قانا الجبيل أ",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
    "printed_page": 21,
-   "title": "| مردالمزمورلعيد عرس قاناالجليل |",
+   "title": "مردالمزمورلعيد عرس قانالجليل",
    "tune": "—",
    "pdf_page": 22,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "| مردالمزمورلعيد عرس قاناالجليل |",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
    "printed_page": 21,
-   "title": "| إنجيل باكر عيد مُرس قانا الجليل |",
+   "title": "إنجيل باكر عيد مُرس قانا الجليل",
    "tune": "—",
    "pdf_page": 22,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "| إنجيل باكر عيد مُرس قانا الجليل |",
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
@@ -4635,7 +5751,10 @@
    "tune": "—",
    "pdf_page": 22,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "من إنجيل معلمنا يوحنا البشير(يو؛ :04-47)",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
@@ -4644,16 +5763,21 @@
    "tune": "—",
    "pdf_page": 24,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
    "printed_page": 24,
-   "title": "| قانون ختام الصلوات لعيد عرس فانا الجليل |",
+   "title": "قانون ختام الصلوات لعيد عرس فانا الجليل",
    "tune": "—",
    "pdf_page": 25,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "| قانون ختام الصلوات لعيد عرس فانا الجليل |",
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
@@ -4662,25 +5786,31 @@
    "tune": "—",
    "pdf_page": 26,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
    "printed_page": 25,
-   "title": "‎٠ ْ‏ بعد تخليل الخداميُقال لحن:طاي شوري) ص ‎١١‏ والهيتينيات ص م؟",
+   "title": "٠ ْ‏ بعد تخليل الخداميُقال لحن:طاي شوري) ص ‎١١‏ والهيتينيات ص م؟",
    "tune": "—",
    "pdf_page": 26,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
    "printed_page": 25,
-   "title": "‎٠‏ شم يقال البولس الفرايحي أو السنوي وبعده لحن ربي إهموت غار)",
+   "title": "٠‏ شم يقال البولس الفرايحي أو السنوي وبعده لحن ربي إهموت غار)",
    "tune": "—",
    "pdf_page": 26,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
@@ -4689,52 +5819,66 @@
    "tune": "—",
    "pdf_page": 26,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
    "printed_page": 26,
-   "title": "0 ( البولس 4",
+   "title": "البولس 4",
    "tune": "—",
    "pdf_page": 27,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
    "printed_page": 27,
-   "title": "« الكاثوليكون »",
+   "title": "الكاثوليكون »",
    "tune": "—",
    "pdf_page": 28,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
    "printed_page": 28,
-   "title": "\"أ تيه | 0 / ن هوس نامر ‎١١‏ كشوأ",
+   "title": "أ تيه | 0 / ن هوس نامر ‎١١‏ كشوأ",
    "tune": "—",
    "pdf_page": 29,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "\"أ تيه | 0 / ن هوس نامر ‎١١‏ كشوأ",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
    "printed_page": 28,
-   "title": "ْ مرد الإبركسيس للشهيدة دميانه |",
+   "title": "ْ مرد الإبركسيس للشهيدة دميانه",
    "tune": "—",
    "pdf_page": 29,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "ْ مرد الإبركسيس للشهيدة دميانه |",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
    "printed_page": 29,
-   "title": "«( الإبركسيس »",
+   "title": "الإبركسيس »",
    "tune": "—",
    "pdf_page": 30,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
@@ -4743,7 +5887,9 @@
    "tune": "—",
    "pdf_page": 31,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
@@ -4752,7 +5898,9 @@
    "tune": "—",
    "pdf_page": 31,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
@@ -4761,16 +5909,20 @@
    "tune": "—",
    "pdf_page": 33,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
    "printed_page": 32,
-   "title": "‎٠.‏ بعد قراءة السنكساريقال لحن: (ني خورا :",
+   "title": "٠.‏ بعد قراءة السنكساريقال لحن: (ني خورا :",
    "tune": "—",
    "pdf_page": 33,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
@@ -4779,7 +5931,9 @@
    "tune": "—",
    "pdf_page": 41,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
@@ -4788,25 +5942,32 @@
    "tune": "—",
    "pdf_page": 41,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
    "printed_page": 42,
-   "title": ") ‏المزمور السنجاري لقداس عيد مرس 03 تحط‎ [",
+   "title": "المزمور السنجاري لقداس عيد مرس 03 تحط‎ [",
    "tune": "—",
    "pdf_page": 43,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
    "printed_page": 44,
-   "title": "| مره المزمورلعيد عرس قانا الجليل سيد |",
+   "title": "مره المزمورلعيد عرس قانا الجليل سيد",
    "tune": "—",
    "pdf_page": 45,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "| مره المزمورلعيد عرس قانا الجليل سيد |",
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
@@ -4815,16 +5976,21 @@
    "tune": "—",
    "pdf_page": 45,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
    "printed_page": 44,
-   "title": "إنجيل قداس عيد عرس قانا الجليل |",
+   "title": "إنجيل قداس عيد عرس قانا الجليل",
    "tune": "—",
    "pdf_page": 45,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "إنجيل قداس عيد عرس قانا الجليل |",
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
@@ -4833,7 +5999,9 @@
    "tune": "—",
    "pdf_page": 45,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
@@ -4842,25 +6010,34 @@
    "tune": "—",
    "pdf_page": 45,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "من إنجيل معلّمنا يوحنا البشير (يو؟ ‎)1١١:‏",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
    "printed_page": 46,
-   "title": "مرد إنجيل قداس عيد عرس قانا الجليل |",
+   "title": "مرد إنجيل قداس عيد عرس قانا الجليل",
    "tune": "—",
    "pdf_page": 47,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "مرد إنجيل قداس عيد عرس قانا الجليل |",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
    "printed_page": 47,
-   "title": "ا آسبازموس آدام لعيد عرس قانا الجليل حبس\" |",
+   "title": "ا آسبازموس آدام لعيد عرس قانا الجليل حبس",
    "tune": "—",
    "pdf_page": 48,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "ا آسبازموس آدام لعيد عرس قانا الجليل حبس\" |",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
@@ -4869,25 +6046,32 @@
    "tune": "—",
    "pdf_page": 48,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
    "printed_page": 47,
-   "title": "00 هينا إنتين هوس .... ص ‎.5٠١‏",
+   "title": "هينا إنتين هوس .... ص ‎.5٠١‏",
    "tune": "—",
    "pdf_page": 48,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
    "printed_page": 47,
-   "title": "| آسبازموس آدام لعيد عرس قانا الجليل مر ]",
+   "title": "آسبازموس آدام لعيد عرس قانا الجليل مر ]",
    "tune": "—",
    "pdf_page": 48,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "| آسبازموس آدام لعيد عرس قانا الجليل مر ]",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
@@ -4896,61 +6080,79 @@
    "tune": "—",
    "pdf_page": 49,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
    "printed_page": 51,
-   "title": "رذي تجمئد وتأنس من جل خلاص جنس البشر.",
+   "title": "رذي تجمئد وتأنس من جل خلاص جنس البشر",
    "tune": "—",
    "pdf_page": 52,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "رذي تجمئد وتأنس من جل خلاص جنس البشر.",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
    "printed_page": 51,
-   "title": "+ الذي نما قليلا قليلا بشبه البشر بغير خطية وحدهُ الذي أتى إلى",
+   "title": "الذي نما قليلا قليلا بشبه البشر بغير خطية وحدهُ الذي أتى إلى",
    "tune": "—",
    "pdf_page": 52,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
    "printed_page": 57,
-   "title": "ا مزمورالتوزيع بالطريقة السريعة |",
+   "title": "ا مزمورالتوزيع بالطريقة السريعة",
    "tune": "—",
    "pdf_page": 58,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "ا مزمورالتوزيع بالطريقة السريعة |",
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
    "printed_page": 58,
-   "title": "75 شه الإنجيل جهار عن هذه الآية باستبشار",
+   "title": "شه الإنجيل جهار عن هذه الآية باستبشار",
    "tune": "—",
    "pdf_page": 59,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "75 شه الإنجيل جهار عن هذه الآية باستبشار",
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
    "printed_page": 59,
-   "title": ".يزيت من عنندهم بسلام 0 ودخلت حيث أعد لها المكان",
+   "title": "يزيت من عنندهم بسلام 0 ودخلت حيث أعد لها المكان",
    "tune": "—",
    "pdf_page": 60,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": ".يزيت من عنندهم بسلام 0 ودخلت حيث أعد لها المكان",
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
    "printed_page": 59,
-   "title": "‎١‏ السلام لك يا أم الرحمان يامريم في كل زمان",
+   "title": "١‏ السلام لك يا أم الرحمان يامريم في كل زمان",
    "tune": "—",
    "pdf_page": 60,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
@@ -4959,34 +6161,44 @@
    "tune": "—",
    "pdf_page": 60,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
    "printed_page": 60,
-   "title": "0 مديح لتمجيد الشهيدة دميانه |",
+   "title": "مديح لتمجيد الشهيدة دميانه",
    "tune": "—",
    "pdf_page": 61,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "0 مديح لتمجيد الشهيدة دميانه |",
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
    "printed_page": 60,
-   "title": "5 أحبسش الإتعهزال عن الوبلة البشرية",
+   "title": "أحبسش الإتعهزال عن الوبلة البشرية",
    "tune": "—",
    "pdf_page": 61,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "لحن",
+   "verified": "مش متحقق"
   },
   {
    "book": "— ألحان عيد عرس قانا الجليل بالهزّات",
    "printed_page": 62,
-   "title": "| اقانون ختام الصلوات لعيد عرس قانا الجليل ا",
+   "title": "اقانون ختام الصلوات لعيد عرس قانا الجليل ا",
    "tune": "—",
    "pdf_page": 63,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "| اقانون ختام الصلوات لعيد عرس قانا الجليل ا",
+   "kind": "ترتيب",
+   "verified": "مش متحقق"
   },
   {
    "book": "— قراءات يوم ٢٣ كيهك (قرار المجمع المقدس)",
@@ -4995,7 +6207,9 @@
    "tune": "—",
    "pdf_page": 1,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "— قراءات يوم ٢٣ كيهك (قرار المجمع المقدس)",
@@ -5004,7 +6218,10 @@
    "tune": "—",
    "pdf_page": 1,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "الإنجيل من يوحنا صلا : ‎6٠‏ - 017",
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "— قراءات يوم ٢٣ كيهك (قرار المجمع المقدس)",
@@ -5013,7 +6230,9 @@
    "tune": "—",
    "pdf_page": 2,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "— قراءات يوم ٢٣ كيهك (قرار المجمع المقدس)",
@@ -5022,7 +6241,10 @@
    "tune": "—",
    "pdf_page": 2,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "الإنجيل من متى ص\"١ ‎1١:‏ -/",
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "— قراءات يوم ٢٣ كيهك (قرار المجمع المقدس)",
@@ -5031,7 +6253,9 @@
    "tune": "—",
    "pdf_page": 2,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "— قراءات يوم ٢٣ كيهك (قرار المجمع المقدس)",
@@ -5040,7 +6264,9 @@
    "tune": "—",
    "pdf_page": 3,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "— قراءات يوم ٢٣ كيهك (قرار المجمع المقدس)",
@@ -5049,7 +6275,9 @@
    "tune": "—",
    "pdf_page": 3,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "— قراءات يوم ٢٣ كيهك (قرار المجمع المقدس)",
@@ -5058,7 +6286,9 @@
    "tune": "—",
    "pdf_page": 4,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   },
   {
    "book": "— قراءات يوم ٢٣ كيهك (قرار المجمع المقدس)",
@@ -5067,7 +6297,10 @@
    "tune": "—",
    "pdf_page": 4,
    "status": "مرشح",
-   "ocr_variants": 1
+   "ocr_variants": 1,
+   "title_raw": "الإنجيل من متى ص”\"\" : ه\" - 65",
+   "kind": "قراءة",
+   "verified": "مش متحقق"
   }
  ]
 }
