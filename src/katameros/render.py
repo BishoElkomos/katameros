@@ -286,7 +286,10 @@ def _render_section(section: dict, lang: str, show_text: bool) -> str:
 #: 1 to 11 through the afternoon and evening.
 REMINDER_HOURS = (
     [(12, "١٢ الضهر")]
-    + [(h, str(h - 12).translate(ARABIC_DIGITS)) for h in range(13, 23)]
+    + [
+        (h, "%s العصر" % "٥" if h == 17 else str(h - 12).translate(ARABIC_DIGITS))
+        for h in range(13, 23)
+    ]
     + [(23, "١١ بالليل")]
 )
 

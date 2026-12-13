@@ -249,4 +249,13 @@ footer nav { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 8px; }
 }
 .done-button.is-done { background: var(--accent, #a3123a); color: #fff; }
 .reminder { font-size: 14px; color: var(--ink-soft); display: inline-flex; gap: 6px; align-items: center; }
+.reminder select {
+  font: inherit;
+  min-width: 7.5em;
+  padding: 6px 10px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--ink, #1d1b18);
+}
 .reminder input { font: inherit; padding: 4px 8px; border: 1px solid var(--line); border-radius: 8px; }
