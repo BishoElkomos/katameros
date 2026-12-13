@@ -26,6 +26,8 @@ def main():
     ap.add_argument("--map", required=True)
     ap.add_argument("--drop", default=None)
     ap.add_argument("--dry", action="store_true")
+    ap.add_argument("--revisit", action="store_true",
+                    help="also match rows already marked final but with no recorded basis")
     a = ap.parse_args()
 
     data = load()
@@ -56,7 +58,8 @@ def main():
         hit = [r for r in rows
                if r["book"].startswith(a.book)
                and r["pdf_page"] == t["pdf_page"]
-               and r["verified"] != "نهائي"
+               and (r["verified"] != "نهائي"
+                    or (a.revisit and r.get("basis") not in OK_BASIS))
                and r not in removed
                and r["title"].startswith(t.get("match", ""))]
         if len(hit) != 1:
