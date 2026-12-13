@@ -380,7 +380,22 @@ footer nav { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 8px; }
   .hymns td:nth-child(5) {
     display: none;
   }
+  .hymns table {
+    table-layout: fixed;
+  }
+  .hymns th,
+  .hymns td {
+    white-space: normal;
+  }
+  .hymns th:nth-child(1),
+  .hymns td:nth-child(1) {
+    width: 52%;
+  }
+  .hymns th:nth-child(2),
+  .hymns td:nth-child(2) {
+    width: 28%;
+  }
   .hymns td.title {
-    min-width: 9rem;
+    min-width: 0;
   }
 }
