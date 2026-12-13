@@ -17,6 +17,8 @@ _ROOT = os.path.dirname(os.path.dirname(_HERE))
 INDEX = os.path.join(_ROOT, "data", "hymns", "index.json")
 
 UNKNOWN = "غير محدد"
+DASH = "—"
+ARABIC_DIGITS = str.maketrans("0123456789", "٠١٢٣٤٥٦٧٨٩")
 COPYRIGHT = (
     "الأسماء والصفحات بيانات فهرس. نصوص الكتب حقوق محفوظة © مينا صبحي، "
     "والنشر الحرفي موقوف على إذن المؤلف."
@@ -30,9 +32,15 @@ def _clean(value) -> str:
     return text
 
 
+def _dash(value) -> str:
+    """An attribute the index does not record yet reads as a dash, not a word."""
+    text = _clean(value)
+    return DASH if text == UNKNOWN else text
+
+
 def season_of(book: str) -> str:
-    """A short season label: the numbered books carry their number and name."""
-    return book.replace("— ", "").strip()
+    """A short season label, with the book number in the digits the page uses."""
+    return book.replace("— ", "").strip().translate(ARABIC_DIGITS)
 
 
 def rows() -> list[dict]:
@@ -46,8 +54,8 @@ def rows() -> list[dict]:
                 "title": row["title"].strip(),
                 "book": season_of(row["book"]),
                 "kind": _clean(row.get("kind")),
-                "tune": _clean(row.get("tune")),
-                "notation": _clean(row.get("notation")),
+                "tune": _dash(row.get("tune")),
+                "notation": _dash(row.get("notation")),
                 "page": "" if row.get("printed_page") in (None, "", "—") else str(row["printed_page"]),
                 "pdf": row.get("pdf_page"),
                 "state": row.get("verified") or "",

@@ -315,8 +315,12 @@ footer nav { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 8px; }
 .filters {
   display: grid;
   gap: 0.6rem;
-  grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(7.5rem, 1fr));
+  align-items: end;
   margin: 1rem 0;
+}
+.filters label:first-child {
+  grid-column: span 2;
 }
 .filters label {
   display: flex;
@@ -354,6 +358,7 @@ footer nav { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 8px; }
   padding: 0.45rem 0.5rem;
   border-bottom: 1px solid var(--line, #e2e7f0);
   vertical-align: top;
+  white-space: nowrap;
 }
 .hymns th {
   background: var(--wash, #f3f6fb);
@@ -363,6 +368,7 @@ footer nav { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 8px; }
 }
 .hymns td.title {
   min-width: 14rem;
+  white-space: normal;
 }
 @media (max-width: 40rem) {
   .hymns table {
