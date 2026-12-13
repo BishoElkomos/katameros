@@ -39,15 +39,15 @@ BOOKS = {
     "يش": "Joshua", "يشوع": "Joshua",
     "قض": "Judges", "قضاة": "Judges",
     "را": "Ruth", "راعوث": "Ruth",
-    "1صم": "1 Samuel", "صم": "1 Samuel", "صموئيل أول": "1 Samuel",
+    "1صم": "1 Samuel", "صم": "1 Samuel", "صموئيل أول": "1 Samuel", "صموئيل": "1 Samuel",
     "2صم": "2 Samuel", "صموئيل ثان": "2 Samuel",
-    "1مل": "1 Kings", "مل": "1 Kings", "ملوك أول": "1 Kings",
+    "1مل": "1 Kings", "مل": "1 Kings", "ملوك أول": "1 Kings", "ملوك": "1 Kings",
     "2مل": "2 Kings", "ملوك ثان": "2 Kings",
-    "1أخ": "1 Chronicles", "أخ": "1 Chronicles", "أخبار أول": "1 Chronicles",
+    "1أخ": "1 Chronicles", "أخ": "1 Chronicles", "أخبار أول": "1 Chronicles", "أخبار": "1 Chronicles",
     "2أخ": "2 Chronicles", "أخبار ثان": "2 Chronicles",
     "عز": "Ezra", "عزرا": "Ezra",
-    "نح": "Nehemiah", "نحميا": "Nehemiah",
-    "أس": "Esther", "أستير": "Esther", "تتمة أستير": "Esther",
+    "نح": "Nehemiah", "نحميا": "Nehemiah", "حنميا": "Nehemiah",
+    "أس": "Esther", "أستير": "Esther", "أستري": "Esther", "تتمة أستير": "Esther", "تتمة أستري": "Esther",
     "أي": "Job", "أيوب": "Job",
     "مز": "Psalms", "مزمور": "Psalms", "مزامير": "Psalms",
     "أم": "Proverbs", "أمثال": "Proverbs",
@@ -70,24 +70,25 @@ BOOKS = {
     "حج": "Haggai", "حجي": "Haggai",
     "زك": "Zechariah", "زكريا": "Zechariah",
     "ملا": "Malachi", "ملاخي": "Malachi", "مالخي": "Malachi",
-    "طو": "Tobit", "طوبيا": "Tobit",
+    "طو": "Tobit", "طوبيا": "Tobit", "طوبيا": "Tobit",
     "يه": "Judith", "يهوديت": "Judith",
     "1مك": "1 Maccabees", "2مك": "2 Maccabees", "مك": "1 Maccabees",
     "مكابيني أول": "1 Maccabees", "مكابيني ثان": "2 Maccabees",
     "حك": "Wisdom of Solomon", "حكمة": "Wisdom of Solomon",
     "سي": "Sirach", "بن سيراخ": "Sirach", "يشوع بن سيراخ": "Sirach",
+    "بن سرياخ": "Sirach", "يشوع بن سرياخ": "Sirach",
     "با": "Baruch", "باروخ": "Baruch",
     "مت": "Matthew", "متى": "Matthew",
     "مر": "Mark", "مرقس": "Mark",
     "لو": "Luke", "لوقا": "Luke",
     "يو": "John", "يوحنا": "John",
-    "أع": "Acts", "أعمال": "Acts",
+    "أع": "Acts", "أعمال": "Acts", "أعمال الرسل": "Acts",
     "رو": "Romans", "رومية": "Romans",
     "1كو": "1 Corinthians", "2كو": "2 Corinthians",
     "غل": "Galatians", "غالطية": "Galatians",
     "أف": "Ephesians", "أفسس": "Ephesians",
     "في": "Philippians", "فيليب": "Philippians", "فيلبي": "Philippians",
-    "كو": "Colossians", "كولوسي": "Colossians",
+    "كو": "Colossians", "كولوسي": "Colossians", "1كو": "1 Corinthians", "2كو": "2 Corinthians",
     "1تس": "1 Thessalonians", "2تس": "2 Thessalonians", "تس": "1 Thessalonians",
     "1تي": "1 Timothy", "2تي": "2 Timothy", "تي": "1 Timothy",
     "تيطس": "Titus",
@@ -105,6 +106,18 @@ BIDI = dict.fromkeys(
 )
 DIGITS = str.maketrans("٠١٢٣٤٥٦٧٨٩", "0123456789")
 
+WORD_FIXES = {
+    "اإلثنني": "الإثنين",
+    "الإثنني": "الإثنين",
+    "اخلميس": "الخميس",
+    "اجلمعة": "الجمعة",
+    "مالحظات": "ملاحظات",
+    "الثالثاء": "الثلاثاء",
+}
+
+WEEKDAYS = ("الأحد", "الإثنين", "الثلاثاء", "الأربعاء", "الخميس", "الجمعة", "السبت")
+WEEKDAY_RE = "|".join(WEEKDAYS)
+
 
 def normalise(line: str) -> str:
     """Strip direction marks, fold ligatures, and undo the lam-alef reversal."""
@@ -113,6 +126,8 @@ def normalise(line: str) -> str:
     # In the extracted text the lam-alef ligature keeps its visual order, so
     # "الأ" arrives as "األ". Put it back before anything else looks at it.
     text = text.replace("األ", "الأ").replace("اإل", "الإ").replace("اآل", "الآ")
+    for broken, fixed in WORD_FIXES.items():
+        text = text.replace(broken, fixed)
     return re.sub(r"\s+", " ", text).strip()
 
 
@@ -128,10 +143,18 @@ def page_text(pdf: str, first: int, last: int) -> list[str]:
 
 def book_of(token: str) -> tuple[str, str] | None:
     """Longest match first, so "1كو" wins over "كو"."""
-    token = token.strip(" .،")
+    token = token.strip(" .،()")
     for candidate in sorted(BOOKS, key=len, reverse=True):
         if token == candidate:
             return candidate, BOOKS[candidate]
+    # a cell often carries a note next to the book ("صوم يونان) يونان"), so try
+    # the trailing words, which is where the book name sits
+    words = [w for w in re.split(r"\s+", token) if w]
+    for start in range(len(words) - 1, 0, -1):
+        tail = " ".join(words[start:]).strip(" .،()")
+        for candidate in sorted(BOOKS, key=len, reverse=True):
+            if tail == candidate:
+                return candidate, BOOKS[candidate]
     return None
 
 
@@ -149,50 +172,200 @@ def split_book(text: str) -> tuple[str | None, list[int]] | None:
     return book[1], chapters
 
 
-def parse_month(lines: list[str], month: int, year: int, days_in_month: int) -> tuple[list, list]:
-    """Read one month's rows, anchored on the expected day of the month."""
+ROW_RE = re.compile(r"(\d{1,2})\s*(%s)\s*(\d{1,2})" % WEEKDAY_RE)
+# the day and weekday alone, so the Coptic day stays in the row for the parser
+DAY_RE = re.compile(r"(\d{1,2})\s*(%s)" % WEEKDAY_RE)
+
+
+def join_rows(lines):
+    """Group the page's lines into one string per day, joining wrapped rows."""
     rows = []
-    problems = []
-    for day_number in range(1, days_in_month + 1):
-        # a row starts with the day number glued to the weekday, or contains it
-        # as its own token when the reading column comes first
-        pattern = re.compile(r"(?:^|\s)%d(?=\D)" % day_number)
-        candidates = [line for line in lines if pattern.search(line) and " m " in line]
-        if not candidates:
-            rows.append({"date": date(year, month, day_number).isoformat(), "readings": []})
+    for line in lines:
+        match = ROW_RE.search(line)
+        if match:
+            rows.append((int(match.group(1)), line))
+        elif rows and not re.match(r"^(ملاحظات|ش|م|\d+$)", line):
+            rows[-1] = (rows[-1][0], rows[-1][1] + " " + line)
+    return rows
+
+
+# Chapter counts, used only as a sanity bound: a number that cannot be a
+# chapter of the book it sits next to means the split is wrong. Deuterocanonical
+# additions push a few books past their Hebrew count, so the bound is generous.
+MAX_CHAPTERS = {
+    "Genesis": 50, "Exodus": 40, "Leviticus": 27, "Numbers": 36, "Deuteronomy": 34,
+    "Joshua": 24, "Judges": 21, "Ruth": 4, "1 Samuel": 31, "2 Samuel": 24,
+    "1 Kings": 22, "2 Kings": 25, "1 Chronicles": 29, "2 Chronicles": 36,
+    "Ezra": 10, "Nehemiah": 13, "Esther": 16, "Job": 42, "Psalms": 151,
+    "Proverbs": 31, "Ecclesiastes": 12, "Song of Solomon": 8, "Isaiah": 66,
+    "Jeremiah": 52, "Lamentations": 5, "Ezekiel": 48, "Daniel": 14, "Hosea": 14,
+    "Joel": 4, "Amos": 9, "Obadiah": 1, "Jonah": 4, "Micah": 7, "Nahum": 3,
+    "Habakkuk": 3, "Zephaniah": 3, "Haggai": 2, "Zechariah": 14, "Malachi": 4,
+    "Tobit": 14, "Judith": 16, "1 Maccabees": 16, "2 Maccabees": 15,
+    "Wisdom of Solomon": 19, "Sirach": 51, "Baruch": 6, "Matthew": 28, "Mark": 16,
+    "Luke": 24, "John": 21, "Acts": 28, "Romans": 16, "1 Corinthians": 16,
+    "2 Corinthians": 13, "Galatians": 6, "Ephesians": 6, "Philippians": 4,
+    "Colossians": 4, "1 Thessalonians": 5, "2 Thessalonians": 3, "1 Timothy": 6,
+    "2 Timothy": 4, "Titus": 3, "Philemon": 1, "Hebrews": 13, "James": 5,
+    "1 Peter": 5, "2 Peter": 3, "1 John": 5, "2 John": 1, "3 John": 1, "Jude": 1,
+    "Revelation": 22,
+}
+
+# The books the booklet numbers with a leading digit (٢صم, ١مل, ٢أخ ...). The
+# digit is the volume, not a chapter: "٢صم ٢٤" is 2 Samuel 24.
+NUMBERED = {
+    "صم": {1: "1 Samuel", 2: "2 Samuel"},
+    "صموئيل": {1: "1 Samuel", 2: "2 Samuel"},
+    "مل": {1: "1 Kings", 2: "2 Kings"},
+    "ملوك": {1: "1 Kings", 2: "2 Kings"},
+    "أخ": {1: "1 Chronicles", 2: "2 Chronicles"},
+    "أخبار": {1: "1 Chronicles", 2: "2 Chronicles"},
+    "مك": {1: "1 Maccabees", 2: "2 Maccabees"},
+}
+
+BOOK_ALT = "|".join(sorted((re.escape(name) for name in BOOKS), key=len, reverse=True))
+TOKEN_RE = re.compile(r"(?P<book>%s)|(?P<digits>\d+(?:\s*[،,]\s*\d+)*)" % BOOK_ALT)
+
+
+def max_chapters(book):
+    return MAX_CHAPTERS.get(book, 150)
+
+
+def tokens(line):
+    """Book names and digit runs, in the order the extractor laid them out."""
+    for match in TOKEN_RE.finditer(line):
+        if match.group("book"):
+            yield "book", match.group("book")
+        else:
+            yield "digits", [int(n) for n in re.findall(r"\d+", match.group("digits"))]
+
+
+def resolve(book_token, ordinal):
+    """Canonical book name, honouring the volume digit printed before it."""
+    if book_token in NUMBERED:
+        return NUMBERED[book_token].get(ordinal or 1, BOOKS[book_token])
+    if ordinal and book_token in BOOKS:
+        # "1صم"-style entries already carry their volume; a stray digit is a chapter
+        return BOOKS[book_token]
+    return BOOKS.get(book_token)
+
+
+def parse_row(day, line, expected_coptic=None):
+    """Read one row: the Coptic day, the portions, and any note."""
+    match = DAY_RE.search(line)
+    if not match:
+        return {"day": day, "readings": [], "notes": "", "problems": ["no weekday in the row"]}
+    # Some rows print the New Testament portion before the date; rotate those so
+    # every row starts at its date, which is what the rest of the reader assumes.
+    rest = (line[match.start():] + " " + line[: match.start()])
+    rest = rest.replace(match.group(0), " ", 1).replace("m", " ")
+    items = list(tokens(rest))
+
+    header = []
+    index = 0
+    while index < len(items) and items[index][0] == "digits":
+        header.extend(items[index][1])
+        index += 1
+    segments = []
+    while index < len(items):
+        token = items[index][1]
+        index += 1
+        chapters = []
+        while index < len(items) and items[index][0] == "digits":
+            chapters.extend(items[index][1])
+            index += 1
+        segments.append({"token": token, "ordinal": None, "chapters": chapters})
+
+    # The Coptic day and the first book's volume digit sit together before the
+    # first book name, in an order the extractor does not keep.
+    coptic = None
+    if header:
+        if len(header) == 1:
+            coptic = header[0]
+        else:
+            pool = list(header)
+            coptic = expected_coptic if expected_coptic in pool else max(pool)
+            pool.remove(coptic)
+            if segments and segments[0]["token"] in NUMBERED:
+                for value in reversed(pool):
+                    if value in (1, 2, 3):
+                        segments[0]["ordinal"] = value
+                        break
+
+    # A volume digit printed before a book name often lands at the tail of the
+    # previous book's chapters. Take it back, and say so, because the only way
+    # to be sure is the page itself.
+    assumed = []
+    for position in range(1, len(segments)):
+        segment = segments[position]
+        previous = segments[position - 1]
+        if segment["token"] not in NUMBERED or segment["ordinal"] is not None:
             continue
-        line = candidates[0]
-        readings = []
-        ok = True
-        for chunk in line.split(" m "):
-            chunk = chunk.strip()
-            if not chunk:
-                continue
-            if chunk is line.split(" m ")[0]:
-                continue
-            # each chunk after "m" holds chapters, then the next book name
-            match = re.match(r"^([\d،,\s]+)\s*([^\d]*)$", chunk)
-            if not match:
-                ok = False
-                continue
-            chapters = [int(n) for n in re.findall(r"\d+", match.group(1))]
-            chapters.reverse()
-            readings.append({"chapters": chapters, "book_token": match.group(2).strip()})
-        if not ok:
-            problems.append((month, day_number, line))
-        rows.append({"date": date(year, month, day_number).isoformat(), "raw": line, "readings": readings})
-    return rows, problems
+        if len(previous["chapters"]) > 1 and previous["chapters"][-1] in (1, 2, 3):
+            segment["ordinal"] = previous["chapters"].pop()
+            assumed.append(segment["token"])
+
+    portions = []
+    problems = []
+    if assumed:
+        problems.append("volume digit read from the previous cell: " + ", ".join(assumed))
+    for segment in segments:
+        book = resolve(segment["token"], segment["ordinal"])
+        chapters = list(reversed(segment["chapters"]))
+        if not book:
+            problems.append("unknown book: " + segment["token"])
+            continue
+        if not chapters:
+            # a book named without chapters is a note, not a portion
+            continue
+        over = [c for c in chapters if c > max_chapters(book)]
+        if over:
+            problems.append("%s: chapters past the end of the book %s" % (book, over))
+        portions.append({"book": book, "book_token": segment["token"], "chapters": chapters})
+    return {
+        "day": day,
+        "coptic_day": coptic,
+        "readings": portions,
+        "problems": problems,
+    }
+
+
+def parse_programme(pdf, first_page=6, months=12):
+    """Every day of the programme, in order."""
+    out = []
+    expected = None
+    for index in range(months):
+        for page in (first_page + index * 2, first_page + index * 2 + 1):
+            for day, line in join_rows(page_text(pdf, page, page)):
+                row = parse_row(day, line, expected)
+                if row.get("coptic_day"):
+                    expected = row["coptic_day"] + 1
+                out.append(row)
+    return out
 
 
 def main(argv=None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--pdf", required=True)
-    parser.add_argument("--out", default="data/reading-plan-2026.json")
+    parser.add_argument("--json", default="")
     parser.add_argument("--first-page", type=int, default=6, help="first table page")
     args = parser.parse_args(argv)
 
+    rows = parse_programme(args.pdf, args.first_page)
+    resolved = sum(1 for row in rows for portion in row["readings"] if portion["book"])
+    unresolved = [(row["day"], p["book_token"]) for row in rows for p in row["readings"] if not p["book"]]
+    print("rows: %d, portions resolved: %d, unresolved: %d" % (len(rows), resolved, len(unresolved)))
+    for day, token in unresolved[:20]:
+        print("   unresolved book token on day %s: %r" % (day, token))
+    if args.json:
+        import json as _json
+        _json.dump(rows, open(args.json, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        print("wrote %s" % args.json)
+    return 0
+
+
+def _unused(argv=None):
     lines = page_text(args.pdf, args.first_page, args.first_page + 23)
-    print("read %d lines from the tables" % len(lines))
     # a quick health report before any mapping happens
     with_m = [line for line in lines if " m " in line]
     print("lines with a reading: %d" % len(with_m))
