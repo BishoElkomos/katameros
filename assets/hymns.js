@@ -37,8 +37,8 @@
       .trim();
   }
 
-  function matches(row) {
-    if (state.value === "verified" && !row.verified) return false;
+  function matches(row, ignoreState) {
+    if (!ignoreState && state.value === "verified" && !row.verified) return false;
     if (book.value && row.book !== book.value) return false;
     if (kind.value && row.kind !== kind.value) return false;
     if (tune.value && row.tune !== tune.value) return false;
@@ -82,7 +82,9 @@
     });
     tbody.textContent = "";
     tbody.appendChild(frag);
-    var pending = rows.filter(function (row) { return !row.verified; }).length;
+    var pending = rows.filter(function (row) {
+      return !row.verified && matches(row, true);
+    }).length;
     var text = "بيظهر " + ar(shown.length) + " من " + ar(rows.length);
     if (state.value === "verified") {
       if (pending) text += " — والباقي غير متحقق";
