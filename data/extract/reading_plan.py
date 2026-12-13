@@ -88,7 +88,7 @@ BOOKS = {
     "غل": "Galatians", "غالطية": "Galatians",
     "أف": "Ephesians", "أفسس": "Ephesians",
     "في": "Philippians", "فيليب": "Philippians", "فيلبي": "Philippians",
-    "كو": "Colossians", "كولوسي": "Colossians", "1كو": "1 Corinthians", "2كو": "2 Corinthians",
+    "كو": "1 Corinthians", "كولوسي": "Colossians", "1كو": "1 Corinthians", "2كو": "2 Corinthians",
     "1تس": "1 Thessalonians", "2تس": "2 Thessalonians", "تس": "1 Thessalonians",
     "1تي": "1 Timothy", "2تي": "2 Timothy", "تي": "1 Timothy",
     "تيطس": "Titus",
@@ -227,6 +227,8 @@ NUMBERED = {
     "أخ": {1: "1 Chronicles", 2: "2 Chronicles"},
     "أخبار": {1: "1 Chronicles", 2: "2 Chronicles"},
     "مك": {1: "1 Maccabees", 2: "2 Maccabees"},
+    # the booklet prints Corinthians as كو, with the volume digit in front
+    "كو": {1: "1 Corinthians", 2: "2 Corinthians"},
 }
 
 BOOK_ALT = "|".join(sorted((re.escape(name) for name in BOOKS), key=len, reverse=True))
