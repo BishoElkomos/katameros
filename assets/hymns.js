@@ -6,6 +6,8 @@
     return String(n).replace(/[0-9]/g, function (d) { return AR[+d]; });
   }
   var q = document.getElementById("h-q");
+  var state = document.getElementById("h-state");
+  var note = document.getElementById("h-note");
   var book = document.getElementById("h-book");
   var kind = document.getElementById("h-kind");
   var tune = document.getElementById("h-tune");
@@ -36,6 +38,7 @@
   }
 
   function matches(row) {
+    if (state.value === "verified" && !row.verified) return false;
     if (book.value && row.book !== book.value) return false;
     if (kind.value && row.kind !== kind.value) return false;
     if (tune.value && row.tune !== tune.value) return false;
@@ -58,7 +61,19 @@
     var frag = document.createDocumentFragment();
     shown.forEach(function (row) {
       var tr = document.createElement("tr");
-      tr.appendChild(cell(row.title, "title"));
+      if (!row.verified) {
+        tr.className = "unverified";
+        var dot = document.createElement("span");
+        dot.className = "dot";
+        dot.title = "غير متحقق";
+        dot.setAttribute("aria-label", "غير متحقق");
+        dot.textContent = "•";
+        var titleCell = cell(row.title, "title");
+        titleCell.insertBefore(dot, titleCell.firstChild);
+        tr.appendChild(titleCell);
+      } else {
+        tr.appendChild(cell(row.title, "title"));
+      }
       tr.appendChild(cell(row.book));
       tr.appendChild(cell(row.page ? ar(row.page) : "غير محدد"));
       tr.appendChild(cell(row.kind));
@@ -67,10 +82,18 @@
     });
     tbody.textContent = "";
     tbody.appendChild(frag);
-    count.textContent = "بيظهر " + ar(shown.length) + " من " + ar(rows.length) + " بندًا";
+    var pending = rows.filter(function (row) { return !row.verified; }).length;
+    var text = "بيظهر " + ar(shown.length) + " من " + ar(rows.length);
+    if (state.value === "verified") {
+      if (pending) text += " — والباقي غير متحقق";
+    } else if (pending) {
+      text += " — منها " + ar(pending) + " غير متحقق";
+    }
+    count.textContent = text;
+    note.hidden = state.value !== "all";
   }
 
-  [q, book, kind, tune, notation].forEach(function (el) {
+  [q, state, book, kind, tune, notation].forEach(function (el) {
     el.addEventListener("input", paint);
     el.addEventListener("change", paint);
   });

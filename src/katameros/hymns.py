@@ -65,6 +65,7 @@ def rows() -> list[dict]:
                 "page": "" if row.get("printed_page") in (None, "", "—") else str(row["printed_page"]),
                 "pdf": row.get("pdf_page"),
                 "state": row.get("verified") or "",
+                "verified": row.get("verified") == "نهائي",
             }
         )
     return out

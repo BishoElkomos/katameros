@@ -1187,6 +1187,10 @@ def hymns_page(lang: str, base: str) -> tuple[str, str]:
     body.append(
         '<section class="filters">'
         '<label>%s<input id="h-q" type="search" autocomplete="off" placeholder="%s"/></label>'
+        '<label>%s<select id="h-state">'
+        '<option value="all">%s</option>'
+        '<option value="verified" selected>%s</option>'
+        "</select></label>"
         '<label>%s<select id="h-book"><option value="">%s</option>%s</select></label>'
         '<label>%s<select id="h-kind"><option value="">%s</option>%s</select></label>'
         '<label>%s<select id="h-tune"><option value="">%s</option>%s</select></label>'
@@ -1196,6 +1200,9 @@ def hymns_page(lang: str, base: str) -> tuple[str, str]:
         % (
             "ابحث باسم اللحن",
             "مزمور، ذكصولوجية، أوشية…",
+            "الحالة",
+            "الكل",
+            "متحقق فقط",
             "الموسم",
             "كل المواسم",
             options(seasons),
@@ -1209,6 +1216,10 @@ def hymns_page(lang: str, base: str) -> tuple[str, str]:
             "الكل",
             options(notations),
         )
+    )
+    body.append(
+        '<p class="h-note" id="h-note" hidden>%s</p>'
+        % "الأسماء غير المتحققة مستخرجة آليًا ومحتاجة مراجعة بشرية."
     )
     body.append(
         '<section class="hymns"><table id="h-table"><thead><tr>'
