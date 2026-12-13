@@ -135,6 +135,11 @@ def build(args) -> int:
             target = os.path.join(out, "assets", asset)
             os.makedirs(os.path.dirname(target), exist_ok=True)
             shutil.copyfile(source, target)
+    # A service worker only controls the pages under its own folder, so this one
+    # has to sit at the site root, where the pages register it.
+    service_worker = os.path.join(HERE, "assets", "sw.js")
+    if os.path.exists(service_worker):
+        shutil.copyfile(service_worker, os.path.join(out, "sw.js"))
 
     elapsed = time.time() - started
     print(
