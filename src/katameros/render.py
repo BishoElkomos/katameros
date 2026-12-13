@@ -1211,7 +1211,6 @@ def hymns_page(lang: str, base: str) -> tuple[str, str]:
         '<label>%s<select id="h-book"><option value="">%s</option>%s</select></label>'
         '<label>%s<select id="h-kind"><option value="">%s</option>%s</select></label>'
         '<label>%s<select id="h-tune"><option value="">%s</option>%s</select></label>'
-        '<label>%s<select id="h-notation"><option value="">%s</option>%s</select></label>'
         '<p class="count" id="h-count"></p>'
         "</section>"
         % (
@@ -1220,18 +1219,15 @@ def hymns_page(lang: str, base: str) -> tuple[str, str]:
             "الحالة",
             "الكل",
             "متحقق فقط",
-            "الموسم",
-            "كل المواسم",
+            "الكتاب",
+            "كل الكتب",
             options(seasons),
             "النوع",
             "كل الأنواع",
             options(kinds),
             "الطقس",
-            "كل الأطقس",
+            "كل الطقوس",
             options(tunes),
-            "التدوين",
-            "الكل",
-            options(notations),
         )
     )
     body.append(
@@ -1242,7 +1238,7 @@ def hymns_page(lang: str, base: str) -> tuple[str, str]:
         '<section class="hymns"><table id="h-table"><thead><tr>'
         "<th>%s</th><th>%s</th><th>%s</th><th>%s</th><th>%s</th>"
         "</tr></thead><tbody></tbody></table></section>"
-        % ("اسم اللحن", "الموسم", "الصفحة", "النوع", "الطقس")
+        % ("اسم اللحن", "الكتاب", "الصفحة", "النوع", "الطقس")
     )
     body.append('<p class="note">%s</p>' % esc(hym.COPYRIGHT))
     body.append('<noscript><p>%s</p></noscript>'
@@ -1250,7 +1246,7 @@ def hymns_page(lang: str, base: str) -> tuple[str, str]:
     body.append('<script src="/assets/hymns.js" defer></script>')
     path = "/hymns"
     title = "فهرس الألحان | القطمارس"
-    description = "فهرس ألحان الكنيسة القبطية: الاسم والكتاب والصفحة، مع فلترة بالموسم والنوع والطقس."
+    description = "فهرس ألحان الكنيسة القبطية: الاسم والكتاب والصفحة والنوع والطقس، مع فلترة بالكتاب والنوع والطقس."
     return path, shell(lang, path, title, description, "".join(body), base)
 
 

@@ -11,7 +11,6 @@
   var book = document.getElementById("h-book");
   var kind = document.getElementById("h-kind");
   var tune = document.getElementById("h-tune");
-  var notation = document.getElementById("h-notation");
   var count = document.getElementById("h-count");
   var tbody = document.querySelector("#h-table tbody");
   if (!q || !tbody) return;
@@ -42,7 +41,6 @@
     if (book.value && row.book !== book.value) return false;
     if (kind.value && row.kind !== kind.value) return false;
     if (tune.value && row.tune !== tune.value) return false;
-    if (notation.value && row.notation !== notation.value) return false;
     var term = normalise(q.value);
     if (!term) return true;
     return normalise(row.title).indexOf(term) !== -1 ||
@@ -95,7 +93,7 @@
     note.hidden = state.value !== "all";
   }
 
-  [q, state, book, kind, tune, notation].forEach(function (el) {
+  [q, state, book, kind, tune].forEach(function (el) {
     el.addEventListener("input", paint);
     el.addEventListener("change", paint);
   });
