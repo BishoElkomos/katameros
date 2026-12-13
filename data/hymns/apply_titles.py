@@ -57,9 +57,10 @@ def main():
                if r["book"].startswith(a.book)
                and r["pdf_page"] == t["pdf_page"]
                and r["verified"] != "نهائي"
-               and r not in removed]
+               and r not in removed
+               and r["title"].startswith(t.get("match", ""))]
         if len(hit) != 1:
-            errors.append(f"page {t['pdf_page']}: matched {len(hit)} unchecked rows, expected 1")
+            errors.append(f"page {t['pdf_page']} match={t.get('match','')!r}: matched {len(hit)} unchecked rows, expected 1")
             continue
         applied.append((hit[0], t["title"]))
 
