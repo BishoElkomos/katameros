@@ -76,11 +76,20 @@ tests/            ٤٣ اختبار
 المالك (St-Takla.org)، وهو مصدر نص القراءات على الصفحات العربية. إشعارات المصادر
 كلها في [NOTICE](NOTICE)، ورخصة المصدر في `data/LICENSE-katameros-api`.
 
+**استثناء مهم — فهرس الألحان:** كل ما تحت `data/hymns/` (فهرس الألحان وأرقام
+صفحاته وبياناته: `index.json`، `rowcounts.json`، وأي ملف مشتق منه) هو
+© بيشوي القمص ويصا / مينا صبحي، كل الحقوق محفوظة، **ومش مشمول** برخصة MIT
+الخاصة بالكود. ممنوع إعادة نشره أو توزيعه أو استخدامه في عمل مشتق من غير إذن
+كتابي من صاحب الحقوق. الكود نفسه يفضل تحت MIT زي ما هو، ومفيش ترخيص تاني
+بيغطي البيانات دي.
+
 ---
 
 Katameros is an open-source static-site generator for the Coptic Orthodox daily
 readings, by Dr. Bishoy El Komos. One command builds 3,685 pages in about a
 second, with no server, no database at visit time and no external requests.
-MIT licensed; the generator reimplements the upstream reading rules in Python
+MIT licensed, except `data/hymns/` (the hymn index and its page data), which is
+© Bishoy El Komos / Mina Sobhy, all rights reserved, and is not covered by the
+MIT licence. The generator reimplements the upstream reading rules in Python
 and reads a pinned, self-contained data snapshot (see `data/SOURCE.md`) and the
 diacritised Arabic Bible the owner supplied (`data/bible.json.gz`).
