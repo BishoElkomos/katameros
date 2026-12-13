@@ -10,9 +10,9 @@ import tempfile
 import unittest
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-sys.path.insert(0, ROOT)
+sys.path.insert(0, os.path.join(ROOT, "src"))
 
-from generator import render
+from katameros import render
 
 
 class GeneratedSite(unittest.TestCase):
@@ -23,7 +23,7 @@ class GeneratedSite(unittest.TestCase):
             [
                 sys.executable,
                 "-m",
-                "generator.cli",
+                "katameros.cli",
                 "build",
                 "--first",
                 "2026-12-13",
@@ -35,6 +35,7 @@ class GeneratedSite(unittest.TestCase):
                 "2026-12-13",
             ],
             cwd=ROOT,
+            env={**os.environ, "PYTHONPATH": os.path.join(ROOT, "src")},
             check=True,
             capture_output=True,
         )

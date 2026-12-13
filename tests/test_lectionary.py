@@ -7,12 +7,12 @@ import sys
 import unittest
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-sys.path.insert(0, ROOT)
+sys.path.insert(0, os.path.join(ROOT, "src"))
 
-from generator import lectionary as lec
-from generator.readings import Snapshot
+from katameros import lectionary as lec
+from katameros.readings import Snapshot
 
-DATA = os.path.join(ROOT, "data", "katameros-snapshot.json.gz")
+DATA = os.path.join(ROOT, "data", "snapshots", "katameros-snapshot.json.gz")
 
 
 def refs(day, lang="ar"):

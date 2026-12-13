@@ -39,7 +39,7 @@ cd katameros-api
 git sparse-checkout init --no-cone
 printf '/*\n!Core/KatamerosDatabase.db\n' > .git/info/sparse-checkout
 git checkout
-python3 data/extract.py --db Core/KatamerosDatabase.db \
+python3 data/extract/extract.py --db Core/KatamerosDatabase.db \
     --source-commit "$(git rev-parse HEAD)"
 ```
 

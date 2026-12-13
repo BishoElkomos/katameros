@@ -2,10 +2,10 @@
 # Copyright (c) 2026 Bishoy El Komos (بيشوي القمص ويصا صبحي إبراهيم)
 """Command line entry point: build the site, check it, verify it.
 
-    python3 -m generator.cli build            # render every page into dist/
-    python3 -m generator.cli check            # sanity checks over the output
-    python3 -m generator.cli verify --days 20 # compare against the live site
-    python3 -m generator.cli renew --year 1745  # extend the range by a Coptic year
+    python3 -m katameros.cli build            # render every page into dist/
+    python3 -m katameros.cli check            # sanity checks over the output
+    python3 -m katameros.cli verify --days 20 # compare against the live site
+    python3 -m katameros.cli renew --year 1745  # extend the range by a Coptic year
 """
 
 from __future__ import annotations
@@ -24,8 +24,8 @@ from . import render
 from .lectionary import day_title, readings_for_day
 from .readings import Snapshot
 
-HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DEFAULT_DATA = os.path.join(HERE, "data", "katameros-snapshot.json.gz")
+HERE = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+DEFAULT_DATA = os.path.join(HERE, "data", "snapshots", "katameros-snapshot.json.gz")
 DEFAULT_OUT = os.path.join(HERE, "dist")
 DEFAULT_BASE = "https://katameros.pages.dev"
 

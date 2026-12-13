@@ -34,22 +34,24 @@
 تجديد سنة قبطية:
 
 ```bash
-python3 -m generator.cli renew --year 1745
-python3 -m generator.cli build --first 2028-09-11 --last 2030-09-10
+PYTHONPATH=src python3 -m katameros.cli renew --year 1745
+PYTHONPATH=src python3 -m katameros.cli build --first 2028-09-11 --last 2030-09-10
 ```
 
 ## البنية
 
 ```
-generator/
+src/katameros/
   calendar.py     التقويم القبطي، عيد القيامة، الصوامع، الأعياد
   lectionary.py   قراءات اليوم: الحالات الخاصة، الأعياد، الصوم، العنصرة، السنوي
   readings.py     تحويل مرجع القراءة إلى نص من البيانات المثبتة
   render.py       صفحات اليوم والتقويم والمناسبات والبحث
   cli.py          build / check / verify / renew
+templates/        القوالب منفصلة عن الكود
 data/
-  katameros-snapshot.json.gz   بيانات مثبتة (٤.١ ميجا) + SOURCE.md بالبصمة والكوميت
-  extract.py                   سكربت استخراج البيانات من القاعدة الأصلية
+  snapshots/katameros-snapshot.json.gz   بيانات مثبتة (٤.١ ميجا)
+  extract/extract.py                     سكربت استخراج البيانات
+docs/             DATA.md (المصادر والبصمات) و ARCHITECTURE.md
 assets/           CSS و JS وفافيكون — من غير أي طلب خارجي
 tests/            ٢٥ اختبار
 ```
