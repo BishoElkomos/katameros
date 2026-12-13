@@ -281,3 +281,8 @@ footer nav { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 8px; }
   color: var(--ink);
 }
 .source { font-size: 13px; color: var(--ink-soft); border-top: 1px solid var(--line); padding-top: 12px; margin-top: 28px; }
+
+/* The Agpeya: one piece after another, read aloud */
+.agpeya-piece { margin: 0 0 28px; }
+.agpeya-piece h2 { font-size: 17px; color: var(--accent, #a3123a); margin: 0 0 10px; }
+.agpeya-piece p { margin: 0 0 12px; line-height: 1.95; }

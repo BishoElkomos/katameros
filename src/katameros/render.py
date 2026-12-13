@@ -23,7 +23,9 @@ import datetime as _dt
 import html
 import json
 import os
+import re
 
+from . import agpeya as agp
 from . import calendar as cal
 from . import programme
 from . import readings as rd
@@ -72,6 +74,7 @@ NAV = {
         ("/calendar", "التقويم القبطي"),
         ("/occasions", "الأعياد والأصوام"),
         ("/synaxarion", "السنكسار"),
+        ("/agpeya", "الأجبية"),
         ("/search", "بحث"),
     ],
     "en": [
@@ -383,6 +386,9 @@ def day_page(
         ))
         body.append("</div>")
         body.append("</section>")
+
+    if lang == "ar":
+        body.append('<p class="synaxarion-link"><a href="/agpeya">الأجبية</a></p>')
 
     coptic_year, coptic_month, coptic_day = cal.to_coptic(day)
     body.append(
@@ -712,6 +718,66 @@ def calendar_month_page(year: int, month: int, lang: str, base: str, index: dict
         % (cal.month_name(month, lang), year)
     )
     return path, shell(lang, path, title, description, "".join(body), base)
+
+
+def _agpeya_paragraphs(text: str) -> str:
+    """The piece as paragraphs, exactly as the source wrote it."""
+    blocks = [block.strip() for block in re.split(r"\n\s*\n", text) if block.strip()]
+    if not blocks:
+        blocks = [text.strip()]
+    return "".join("<p>%s</p>" % esc(block).replace("\n", "<br/>") for block in blocks)
+
+
+def agpeya_index_page(lang: str, base: str) -> tuple[str, str]:
+    body = ['<section class="page-head">']
+    body.append('<p class="eyebrow">القطمارس</p>')
+    body.append("<h1>الأجبية</h1>")
+    body.append('<p class="lede">صلوات الأجبية السبع، كل صلاة في صفحتها.</p>')
+    body.append("</section>")
+    body.append('<ul class="months">')
+    for item in agp.hours():
+        body.append(
+            '<li><a href="/agpeya/%s"><b>صلاة %s</b><span>%d قطعة</span></a></li>'
+            % (item["slug"], esc(item["name_ar"]), len(item["sections"]))
+        )
+    body.append("</ul>")
+    body.append('<p class="source">%s</p>' % agp.ATTRIBUTION)
+    path = "/agpeya"
+    return path, shell(
+        lang,
+        path,
+        "الأجبية | القطمارس",
+        "صلوات الأجبية السبع بالنص الكامل: باكر، الثالثة، السادسة، التاسعة، الغروب، النوم، ونصف الليل.",
+        "".join(body),
+        base,
+    )
+
+
+def agpeya_page(slug: str, lang: str, base: str) -> tuple[str, str]:
+    item = agp.hour(slug)
+    if item is None:
+        return "/agpeya", ""
+    body = ['<article class="synaxarion">']
+    body.append('<section class="page-head">')
+    body.append('<p class="eyebrow"><a href="/agpeya">الأجبية</a></p>')
+    body.append("<h1>صلاة %s</h1>" % esc(item["name_ar"]))
+    body.append("</section>")
+    for section in item["sections"]:
+        body.append('<section class="agpeya-piece">')
+        body.append("<h2>%s</h2>" % esc(section["title"]))
+        body.append(_agpeya_paragraphs(section["text"]))
+        body.append("</section>")
+    body.append('<p class="source">%s</p>' % agp.ATTRIBUTION)
+    body.append("</article>")
+    path = "/agpeya/%s" % slug
+    return path, shell(
+        lang,
+        path,
+        "صلاة %s | القطمارس" % item["name_ar"],
+        "صلاة %s من الأجبية القبطية بالنص الكامل." % item["name_ar"],
+        "".join(body),
+        base,
+    )
 
 
 def synaxarion_index_page(snapshot, lang: str, base: str) -> tuple[str, str]:

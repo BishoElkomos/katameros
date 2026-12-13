@@ -48,6 +48,25 @@ def _write_file(root: str, relative: str, text: str) -> None:
         handle.write(text)
 
 
+def agpeya_search_rows() -> list:
+    """One search row per hour, carrying a slice of its text."""
+    from . import agpeya as agp
+
+    rows = []
+    for item in agp.hours():
+        body = " ".join(section["text"] for section in item["sections"])
+        rows.append(
+            {
+                "d": "",
+                "c": "الأجبية",
+                "t": "صلاة %s" % item["name_ar"],
+                "x": body[:280],
+                "u": "/agpeya/%s" % item["slug"],
+            }
+        )
+    return rows
+
+
 def synaxarion_search_rows(snapshot, lang: str) -> list:
     """One search row per Coptic day, carrying a slice of the day's text."""
     from . import synaxarion as syn
@@ -127,6 +146,15 @@ def build(args) -> int:
                 path, page = render.calendar_month_page(year, month, lang, args.base, index)
                 _write_file(out, path.lstrip("/") + ".html", page)
                 count += 1
+        if lang == "ar":
+            # the Agpeya text the site carries is the Arabic edition only
+            path, page = render.agpeya_index_page(lang, args.base)
+            _write_file(out, path.lstrip("/") + ".html", page)
+            count += 1
+            for item in render.agp.hours():
+                path, page = render.agpeya_page(item["slug"], lang, args.base)
+                _write_file(out, path.lstrip("/") + ".html", page)
+                count += 1
         path, page = render.synaxarion_index_page(snapshot, lang, args.base)
         _write_file(out, path.lstrip("/") + ".html", page)
         count += 1
@@ -143,7 +171,12 @@ def build(args) -> int:
         _write_file(
             out,
             "days-%s.json" % lang,
-            render.search_index_json(index, lang, synaxarion_search_rows(snapshot, lang)),
+            render.search_index_json(
+                index,
+                lang,
+                synaxarion_search_rows(snapshot, lang)
+                + (agpeya_search_rows() if lang == "ar" else []),
+            ),
         )
 
 
@@ -153,7 +186,10 @@ def build(args) -> int:
         ("/occasions", "/en/occasions"),
         ("/search", "/en/search"),
         ("/synaxarion", "/en/synaxarion"),
+        ("/agpeya", "/agpeya"),
     ]
+    for item in render.agp.hours():
+        sitemap_pairs.append(("/agpeya/%s" % item["slug"], "/agpeya/%s" % item["slug"]))
     for key in snapshot.synaxarium.get("3", {}):
         month_text, _, day_text = key.partition(".")
         try:
@@ -250,7 +286,10 @@ def check(args) -> int:
                 problems.append("%s: page over 200 KB (%d)" % (relative, len(text)))
             for match in re.finditer(r'href="(https?://[^"]+)"', text):
                 url = match.group(1)
+                # the sources the text is credited to are the only outside links
                 if url.startswith(args.base) or "katameros-api" in url or "katameros.app" in url:
+                    continue
+                if "github.com/abanoubha/agpeya" in url:
                     continue
                 if "github.com/BishoElkomos/katameros" in url:
                     continue
