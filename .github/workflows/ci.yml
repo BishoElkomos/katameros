@@ -1,0 +1,26 @@
+# SPDX-License-Identifier: MIT — Copyright (c) 2026 Bishoy El Komos
+name: build
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Tests
+        run: PYTHONPATH=src python3 -m unittest discover -s tests -v
+      - name: Build the site
+        run: PYTHONPATH=src python3 -m katameros.cli build
+      - name: Checks (attribution, size, links, RTL)
+        run: PYTHONPATH=src python3 -m katameros.cli check
+      - name: Upload the built site
+        uses: actions/upload-artifact@v4
+        with:
+          name: katameros-dist
+          path: dist
