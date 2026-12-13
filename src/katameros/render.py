@@ -170,6 +170,9 @@ def shell(
 <meta property="og:url" content="{canonical}"/>
 <meta name="robots" content="index, follow, max-image-preview:large"/>
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"/>
+<link rel="apple-touch-icon" href="/assets/icon-192.png"/>
+<link rel="manifest" href="/assets/manifest.webmanifest"/>
+<meta name="theme-color" content="#16223c"/>
 <link rel="stylesheet" href="/assets/style.css"/>
 {ld}
 </head>
@@ -183,6 +186,7 @@ def shell(
 <main id="main">
 {body}
 </main>
+<script>if('serviceWorker' in navigator){{addEventListener('load',function(){{navigator.serviceWorker.register('/sw.js')}})}}</script>
 <footer>
   <p>{byline}</p>
   <nav aria-label="{footlabel}">{foot}</nav>
@@ -252,8 +256,6 @@ def _render_section(section: dict, lang: str, show_text: bool) -> str:
         out.append('<div class="sub">')
         if subsection["title"]:
             out.append("<h3>%s</h3>" % esc(subsection["title"]))
-        if subsection["introduction"]:
-            out.append('<p class="intro">%s</p>' % esc(subsection["introduction"]))
         for reading in subsection["readings"]:
             if reading["type"] == rd.SYNAXARIUM:
                 out.append(
@@ -332,7 +334,13 @@ def day_page(
         '<a class="calendar-link" href="%s">%s</a>'
         % (
             "/calendar/%d" % cal.to_coptic(day)[0] if lang == "ar" else "/en/calendar/%d" % cal.to_coptic(day)[0],
-            esc(coptic_label(day, lang).rsplit(" ", 1)[-1] if False else "%s %d" % (cal.month_name(cal.to_coptic(day)[1], lang), cal.to_coptic(day)[0])),
+            esc(
+                digits(
+                    "%s %d"
+                    % (cal.month_name(cal.to_coptic(day)[1], lang), cal.to_coptic(day)[0]),
+                    lang,
+                )
+            ),
         )
     )
     if first_day <= day + _dt.timedelta(days=1) <= last_day:
@@ -467,8 +475,12 @@ def home_page(snapshot, day, lang: str, base: str, index: dict) -> tuple[str, st
         '<li><a href="%s"><b>%s</b><span>%s</span></a></li>'
         % (
             "/calendar/%d" % coptic_year if lang == "ar" else "/en/calendar/%d" % coptic_year,
-            esc("%s %d" % (cal.month_name(1, lang), coptic_year)),
-            "السنة القبطية الحالية" if lang == "ar" else "The current Coptic year",
+            esc(
+                ("السنة القبطية %d" % coptic_year)
+                if lang == "ar"
+                else ("Coptic year %d" % coptic_year)
+            ),
+            "شهورها وأيامها" if lang == "ar" else "Its months and days",
         )
     )
     body.append(

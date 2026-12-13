@@ -117,8 +117,19 @@ def build(args) -> int:
         "User-agent: *\nAllow: /\nSitemap: %s/sitemap.xml\n" % args.base,
     )
     _write_file(out, "404.html", _not_found_page(args.base))
+    _write_file(out, "offline.html", _offline_page())
 
-    for asset in ("style.css", "site.js", "favicon.svg", "fonts/amiri-ar.woff2", "fonts/OFL.txt"):
+    for asset in (
+        "style.css",
+        "site.js",
+        "sw.js",
+        "favicon.svg",
+        "manifest.webmanifest",
+        "icon-192.png",
+        "icon-512.png",
+        "fonts/amiri-ar.woff2",
+        "fonts/OFL.txt",
+    ):
         source = os.path.join(HERE, "assets", asset)
         if os.path.exists(source):
             target = os.path.join(out, "assets", asset)
@@ -145,6 +156,14 @@ def _not_found_page(base: str) -> str:
         "<p class=\"sources\">موقع القطمارس — من إعداد %s</p>"
         "</main></body></html>\n" % render.AUTHOR_AR
     )
+
+
+def _offline_page() -> str:
+    source = os.path.join(HERE, "assets", "offline.html")
+    if os.path.exists(source):
+        with open(source, encoding="utf-8") as handle:
+            return handle.read()
+    return _not_found_page("")
 
 
 def check(args) -> int:
