@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 
 _HERE = os.path.dirname(os.path.abspath(__file__))
 _ROOT = os.path.dirname(os.path.dirname(_HERE))
@@ -39,8 +40,14 @@ def _dash(value) -> str:
 
 
 def season_of(book: str) -> str:
-    """A short season label, with the book number in the digits the page uses."""
-    return book.replace("— ", "").strip().translate(ARABIC_DIGITS)
+    """A short season label, with the book number in the page's own digits.
+
+    No zero padding: the Arabic-Indic zero is a bare dot, so a padded «٠١»
+    reads as «١.» on the page.  Order comes from the index, not the label.
+    """
+    label = book.replace("— ", "").strip()
+    label = re.sub(r"^0(\d)\s", lambda m: m.group(1) + " ", label)
+    return label.translate(ARABIC_DIGITS)
 
 
 def rows() -> list[dict]:
