@@ -11,7 +11,18 @@
   --line: #e6e0d4;
   --shadow: 0 1px 2px rgba(27, 36, 54, .06), 0 8px 24px rgba(27, 36, 54, .05);
   --serif: "Amiri", "Scheherazade New", "Noto Naskh Arabic", Georgia, serif;
-  --sans: "Cairo", "Noto Kufi Arabic", -apple-system, "Segoe UI", Roboto, sans-serif;
+  --sans: system-ui, -apple-system, "Segoe UI", "Noto Kufi Arabic", "Geeza Pro", sans-serif;
+}
+
+/* The reading text is set in Amiri, shipped with the site: no external font
+   request, and only the day pages load it. */
+@font-face {
+  font-family: "Amiri";
+  src: url("/assets/fonts/amiri-ar.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFF;
 }
 
 * { box-sizing: border-box; }

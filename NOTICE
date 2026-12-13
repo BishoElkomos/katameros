@@ -25,5 +25,11 @@ licences of the data we ship travel with the data.
    Only the titles are shipped, as a list of the commemorations of the day.
    The full text is not reproduced here; the pages link to the source.
 
+5. Fonts — Amiri
+   https://github.com/alif-type/amiri
+   Licence: SIL Open Font License 1.1 (full text in assets/fonts/OFL.txt)
+   Shipped subset to Arabic only, in assets/fonts/amiri-ar.woff2. The UI uses
+   the reader's own system fonts, so no other font is downloaded.
+
 Nothing in this repository relicenses the material listed above. Where a
 source's licence is stricter than ours, that licence wins for that material.

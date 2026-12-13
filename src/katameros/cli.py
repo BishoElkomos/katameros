@@ -118,11 +118,12 @@ def build(args) -> int:
     )
     _write_file(out, "404.html", _not_found_page(args.base))
 
-    for asset in ("style.css", "site.js", "favicon.svg"):
+    for asset in ("style.css", "site.js", "favicon.svg", "fonts/amiri-ar.woff2", "fonts/OFL.txt"):
         source = os.path.join(HERE, "assets", asset)
         if os.path.exists(source):
-            os.makedirs(os.path.join(out, "assets"), exist_ok=True)
-            shutil.copyfile(source, os.path.join(out, "assets", asset))
+            target = os.path.join(out, "assets", asset)
+            os.makedirs(os.path.dirname(target), exist_ok=True)
+            shutil.copyfile(source, target)
 
     elapsed = time.time() - started
     print(
@@ -141,7 +142,8 @@ def _not_found_page(base: str) -> str:
         "<main id=\"main\"><h1>الصفحة غير موجودة</h1>"
         "<p>ابدأ من <a href=\"/\">قراءات اليوم</a> أو <a href=\"/search\">ابحث بتاريخ</a>.</p>"
         "<p dir=\"ltr\" lang=\"en\">Page not found. Start from <a href=\"/en/\">today's readings</a>.</p>"
-        "</main></body></html>\n"
+        "<p class=\"sources\">موقع القطمارس — من إعداد %s</p>"
+        "</main></body></html>\n" % render.AUTHOR_AR
     )
 
 
