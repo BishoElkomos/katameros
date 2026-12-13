@@ -1,0 +1,29 @@
+Katameros — قطمارس
+Copyright (c) 2026 Bishoy El Komos (بيشوي القمص ويصا صبحي إبراهيم)
+Licensed under the MIT licence. See LICENSE.
+
+This project builds on the work of others. Their notices stay here, and the
+licences of the data we ship travel with the data.
+
+--------------------------------------------------------------------------
+1. Lectionary data — pierresaid/katameros-api
+   https://github.com/pierresaid/katameros-api
+   Licence: MIT (full text in data/LICENSE-katameros-api)
+   Used for: the annual, Sunday, Great Lent and Pentecost reading tables, the
+   feast and fast names, the section and reading metadata, and the Synaxarium
+   titles. The pinned snapshot in data/ records the upstream commit, the date
+   and the SHA-256 of the database it was extracted from.
+
+2. Bible text — Arabic Van Dyck (الكتاب المقدس — فان دايك)
+   Public domain. Shipped in the data snapshot as the Arabic reading text.
+
+3. English Bible text — NKJV
+   Not shipped. The English pages list references only; the text stays with
+   its publisher and is never copied into this repository.
+
+4. Synaxarium text
+   Only the titles are shipped, as a list of the commemorations of the day.
+   The full text is not reproduced here; the pages link to the source.
+
+Nothing in this repository relicenses the material listed above. Where a
+source's licence is stricter than ours, that licence wins for that material.

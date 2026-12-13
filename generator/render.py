@@ -1,0 +1,735 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Bishoy El Komos (بيشوي القمص ويصا صبحي إبراهيم)
+"""Render the static site: day pages, calendar, occasions, search, sitemap.
+
+Pages are plain strings built here; there is no template engine to install and
+nothing to compile.  Every page is written twice, once per language, from the
+same data, so the two versions cannot drift apart.
+
+Design notes that matter for an Arabic-first site:
+
+* every page declares ``dir="rtl"`` and ``lang="ar"`` on the Arabic side;
+* numbers are written in the digits the reader expects (Arabic-Indic on the
+  Arabic pages, Latin on the English ones);
+* the reading text is set in a serif face with generous line height, because
+  people read it aloud in church;
+* no external requests: the fonts, the stylesheet and the script all ship with
+  the site, so a page works on a bad connection in a church hall.
+"""
+
+from __future__ import annotations
+
+import datetime as _dt
+import html
+import json
+import os
+
+from . import calendar as cal
+from . import readings as rd
+from .lectionary import DayReadings
+
+SITE_NAME = {"ar": "القطمارس", "en": "Katameros"}
+AUTHOR_AR = "د. بيشوي القمص ويصا"
+AUTHOR_EN = "Dr. Bishoy Elkomos"
+DEFAULT_BASE = "https://katameros.pages.dev"
+
+GREGORIAN_MONTHS_AR = (
+    "يناير",
+    "فبراير",
+    "مارس",
+    "أبريل",
+    "مايو",
+    "يونيو",
+    "يوليو",
+    "أغسطس",
+    "سبتمبر",
+    "أكتوبر",
+    "نوفمبر",
+    "ديسمبر",
+)
+GREGORIAN_MONTHS_EN = (
+    "January",
+    "February",
+    "March",
+    "April",
+    "May",
+    "June",
+    "July",
+    "August",
+    "September",
+    "October",
+    "November",
+    "December",
+)
+
+ARABIC_DIGITS = str.maketrans("0123456789", "٠١٢٣٤٥٦٧٨٩")
+
+NAV = {
+    "ar": [
+        ("/", "القطمارس"),
+        ("/calendar", "التقويم القبطي"),
+        ("/occasions", "الأعياد والأصوام"),
+        ("/search", "بحث"),
+    ],
+    "en": [
+        ("/en/", "Katameros"),
+        ("/en/calendar", "Coptic calendar"),
+        ("/en/occasions", "Feasts &amp; fasts"),
+        ("/en/search", "Search"),
+    ],
+}
+
+
+# --------------------------------------------------------------------------- #
+# small helpers
+# --------------------------------------------------------------------------- #
+def digits(text: str, lang: str) -> str:
+    """Write numbers in the digits the page's readers use."""
+    return str(text).translate(ARABIC_DIGITS) if lang == "ar" else str(text)
+
+
+def esc(text) -> str:
+    return html.escape("" if text is None else str(text), quote=True)
+
+
+def path_for(day: _dt.date, lang: str) -> str:
+    return ("/%s" % day.isoformat()) if lang == "ar" else ("/en/%s" % day.isoformat())
+
+
+def url_for(day: _dt.date, lang: str, base: str) -> str:
+    return base + path_for(day, lang)
+
+
+def gregorian_label(day: _dt.date, lang: str) -> str:
+    months = GREGORIAN_MONTHS_AR if lang == "ar" else GREGORIAN_MONTHS_EN
+    return digits("%d %s %d" % (day.day, months[day.month - 1], day.year), lang)
+
+
+def coptic_label(day: _dt.date, lang: str) -> str:
+    year, month, day_of_month = cal.to_coptic(day)
+    return digits(
+        "%d %s %d" % (day_of_month, cal.month_name(month, lang), year), lang
+    )
+
+
+def reading_ref_label(passage: dict, lang: str) -> str:
+    chapter, _, verses = passage["ref"].partition(":")
+    return digits("%s: %s" % (chapter, verses), lang)
+
+
+def normalise_number(text: str) -> str:
+    return str(text).translate({ord(c): str(i) for i, c in enumerate("٠١٢٣٤٥٦٧٨٩")})
+
+
+# --------------------------------------------------------------------------- #
+# page shell
+# --------------------------------------------------------------------------- #
+def shell(
+    lang: str,
+    path: str,
+    title: str,
+    description: str,
+    body: str,
+    base: str,
+    alternate_path: str | None = None,
+    json_ld: dict | None = None,
+) -> str:
+    """Wrap a page body in the shared document shell."""
+    other = "en" if lang == "ar" else "ar"
+    alt = alternate_path if alternate_path is not None else path
+    if lang == "ar":
+        alt = "/en/" + path.lstrip("/") if path != "/" else "/en/"
+    else:
+        alt = path[3:] or "/"
+    canonical = base + path
+    nav_items = "".join(
+        '<a href="%s"%s>%s</a>'
+        % (href, ' aria-current="page"' if href == path else "", label)
+        for href, label in NAV[lang]
+    )
+    ld = ""
+    if json_ld:
+        ld = '<script type="application/ld+json">%s</script>' % json.dumps(
+            json_ld, ensure_ascii=False
+        )
+    return """<!DOCTYPE html>
+<html dir="{dir}" lang="{lang}">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>{title}</title>
+<meta name="description" content="{description}"/>
+<link rel="canonical" href="{canonical}"/>
+<link rel="alternate" hreflang="ar" href="{base}{ar}"/>
+<link rel="alternate" hreflang="en" href="{base}{en}"/>
+<link rel="alternate" hreflang="x-default" href="{base}{ar}"/>
+<meta property="og:type" content="article"/>
+<meta property="og:site_name" content="{site}"/>
+<meta property="og:title" content="{title}"/>
+<meta property="og:description" content="{description}"/>
+<meta property="og:url" content="{canonical}"/>
+<meta name="robots" content="index, follow, max-image-preview:large"/>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"/>
+<link rel="stylesheet" href="/assets/style.css"/>
+{ld}
+</head>
+<body>
+<a class="skip" href="#main">{skip}</a>
+<header class="top">
+  <a class="brand" href="{home}">{brand}</a>
+  <nav aria-label="{navlabel}">{nav}</nav>
+  <a class="lang" href="{base}{alt}" hreflang="{other}" lang="{other}">{langlink}</a>
+</header>
+<main id="main">
+{body}
+</main>
+<footer>
+  <p>{byline}</p>
+  <nav aria-label="{footlabel}">{foot}</nav>
+</footer>
+</body>
+</html>
+""".format(
+        dir="rtl" if lang == "ar" else "ltr",
+        lang=lang,
+        title=esc(title),
+        description=esc(description),
+        canonical=esc(canonical),
+        base=esc(base),
+        ar="/",
+        en="/en/",
+        site=esc(SITE_NAME[lang]),
+        ld=ld,
+        skip="انتقل إلى المحتوى" if lang == "ar" else "Skip to content",
+        home="/" if lang == "ar" else "/en/",
+        brand=(
+            'القطمارس <b>كل يوم</b>' if lang == "ar" else "Katameros <b>Daily</b>"
+        ),
+        navlabel="التنقل الرئيسي" if lang == "ar" else "Main navigation",
+        nav=nav_items,
+        alt=esc(alt),
+        other=other,
+        langlink="EN" if lang == "ar" else "عربي",
+        body=body,
+        byline=(
+            "موقع القطمارس — من إعداد %s" % AUTHOR_AR
+            if lang == "ar"
+            else "Katameros — prepared by %s" % AUTHOR_EN
+        ),
+        footlabel="روابط إضافية" if lang == "ar" else "More links",
+        foot="".join(
+            '<a href="%s">%s</a>' % (href, label) for href, label in NAV[lang]
+        ),
+    )
+
+
+# --------------------------------------------------------------------------- #
+# day pages
+# --------------------------------------------------------------------------- #
+def _render_reading(reading: dict, lang: str, show_text: bool) -> str:
+    parts = []
+    for passage in reading["passages"]:
+        parts.append(
+            '<div class="passage"><p class="ref">%s <span dir="ltr">%s</span></p>'
+            % (esc(passage["book_name"]), esc(reading_ref_label(passage, lang)))
+        )
+        if show_text and passage["verses"]:
+            verses = " ".join(
+                '<span class="v"><i>%s</i> %s</span>'
+                % (esc(digits(number, lang)), esc(text))
+                for number, text in passage["verses"]
+            )
+            parts.append("<p class=\"text\">%s</p>" % verses)
+        parts.append("</div>")
+    return "".join(parts)
+
+
+def _render_section(section: dict, lang: str, show_text: bool) -> str:
+    out = ['<section class="service">', "<h2>%s</h2>" % esc(section["title"])]
+    for subsection in section["subsections"]:
+        if not subsection:
+            continue
+        out.append('<div class="sub">')
+        if subsection["title"]:
+            out.append("<h3>%s</h3>" % esc(subsection["title"]))
+        if subsection["introduction"]:
+            out.append('<p class="intro">%s</p>' % esc(subsection["introduction"]))
+        for reading in subsection["readings"]:
+            if reading["type"] == rd.SYNAXARIUM:
+                out.append(
+                    '<div class="syn"><h4>%s</h4><a class="src" href="https://katameros.app/" '
+                    'rel="noopener">%s</a></div>'
+                    % (
+                        esc(reading["title"]),
+                        "النص الكامل في تطبيق القطمارس ←"
+                        if lang == "ar"
+                        else "Full text in the Katameros app →",
+                    )
+                )
+                continue
+            if reading["introduction"]:
+                out.append('<p class="intro">%s</p>' % esc(reading["introduction"]))
+            out.append(_render_reading(reading, lang, show_text))
+            if reading["conclusion"]:
+                out.append('<p class="concl">%s</p>' % esc(reading["conclusion"]))
+        out.append("</div>")
+    out.append("</section>")
+    return "".join(out)
+
+
+def day_page(
+    snapshot,
+    day: _dt.date,
+    lang: str,
+    base: str,
+    first_day: _dt.date,
+    last_day: _dt.date,
+) -> tuple[str, str]:
+    """Return (path, html) for one day page."""
+    from .lectionary import readings_for_day
+
+    data = readings_for_day(snapshot, day, lang)
+    if data is None:
+        data = DayReadings()
+    show_text = lang == "ar"
+
+    if data.title:
+        heading = data.title
+    else:
+        heading = (
+            "قراءات يوم %s %s" % (cal.weekday_name(day, "ar"), gregorian_label(day, "ar"))
+            if lang == "ar"
+            else "Readings for %s, %s"
+            % (cal.weekday_name(day, "en"), gregorian_label(day, "en"))
+        )
+
+    body = ['<article class="day">']
+    body.append('<header class="day-head">')
+    body.append("<h1>%s</h1>" % esc(heading))
+    body.append(
+        '<p class="coptic">%s <span class="sep">—</span> %s</p>'
+        % (
+            esc(coptic_label(day, lang)),
+            esc(
+                ("الموافق " if lang == "ar" else "")
+                + cal.weekday_name(day, lang)
+                + " "
+                + gregorian_label(day, lang)
+            ),
+        )
+    )
+    body.append("</header>")
+
+    nav = []
+    if first_day <= day - _dt.timedelta(days=1) <= last_day:
+        nav.append(
+            '<a rel="prev" href="%s">%s</a>'
+            % (path_for(day - _dt.timedelta(days=1), lang), "→ اليوم السابق" if lang == "ar" else "← Previous day")
+        )
+    else:
+        nav.append("<span></span>")
+    nav.append(
+        '<a class="calendar-link" href="%s">%s</a>'
+        % (
+            "/calendar/%d" % cal.to_coptic(day)[0] if lang == "ar" else "/en/calendar/%d" % cal.to_coptic(day)[0],
+            esc(coptic_label(day, lang).rsplit(" ", 1)[-1] if False else "%s %d" % (cal.month_name(cal.to_coptic(day)[1], lang), cal.to_coptic(day)[0])),
+        )
+    )
+    if first_day <= day + _dt.timedelta(days=1) <= last_day:
+        nav.append(
+            '<a rel="next" href="%s">%s</a>'
+            % (path_for(day + _dt.timedelta(days=1), lang), "اليوم التالي ←" if lang == "ar" else "Next day →")
+        )
+    else:
+        nav.append("<span></span>")
+    body.append('<nav class="day-nav" aria-label="التنقل بين الأيام">%s</nav>' % "".join(nav))
+
+    if not show_text:
+        body.append(
+            '<p class="note">%s <a href="%s">%s</a>.</p>'
+            % (
+                "The full Arabic text (Van Dyck) is on the" if lang == "en" else "",
+                path_for(day, "ar"),
+                "Arabic page for this day" if lang == "en" else "",
+            )
+        )
+
+    for section in data.sections:
+        body.append(_render_section(section, lang, show_text))
+
+    body.append(
+        '<p class="sources">%s</p>'
+        % (
+            "القراءات من بيانات مشروع <a href=\"https://github.com/pierresaid/katameros-api\" "
+            'rel="noopener">katameros-api</a> (رخصة MIT). نص الكتاب المقدس: الترجمة العربية (فان دايك).'
+            if lang == "ar"
+            else 'Readings from the open <a href="https://github.com/pierresaid/katameros-api" '
+            'rel="noopener">katameros-api</a> dataset (MIT). English pages list the references only.'
+        )
+    )
+    body.append("</article>")
+
+    page_title = (
+        "%s | %s" % (heading, SITE_NAME[lang]) if lang == "en" else "%s | %s" % (heading, SITE_NAME[lang])
+    )
+    description = (
+        "%s — %s" % (heading, coptic_label(day, lang))
+        if lang == "ar"
+        else "%s — %s" % (heading, coptic_label(day, lang))
+    )
+    json_ld = {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": heading,
+        "inLanguage": lang,
+        "datePublished": day.isoformat(),
+        "author": {"@type": "Person", "name": AUTHOR_AR if lang == "ar" else AUTHOR_EN},
+        "publisher": {"@type": "Organization", "name": SITE_NAME[lang], "url": base},
+        "url": url_for(day, lang, base),
+    }
+    page = shell(
+        lang,
+        path_for(day, lang),
+        page_title,
+        description,
+        "".join(body),
+        base,
+        json_ld=json_ld,
+    )
+    return path_for(day, lang), page
+
+
+# --------------------------------------------------------------------------- #
+# index pages
+# --------------------------------------------------------------------------- #
+def _day_summary(data, lang: str) -> str:
+    """One line naming what is read, used on the home and calendar pages."""
+    bits = []
+    for section in data.sections:
+        for subsection in section["subsections"]:
+            if not subsection:
+                continue
+            for reading in subsection["readings"]:
+                if reading["type"] == rd.SYNAXARIUM:
+                    continue
+                for passage in reading["passages"]:
+                    bits.append(
+                        "%s %s" % (passage["book_name"], reading_ref_label(passage, lang))
+                    )
+    return " · ".join(bits)
+
+
+def home_page(snapshot, day, lang: str, base: str, index: dict) -> tuple[str, str]:
+    from .lectionary import readings_for_day
+
+    data = readings_for_day(snapshot, day, lang) or DayReadings()
+    title = (
+        "القطمارس: قراءات الكنيسة القبطية كل يوم"
+        if lang == "ar"
+        else "Katameros: the Coptic Orthodox daily readings"
+    )
+    description = (
+        "قراءات القطمارس اليومية بالعربية: العشية وباكر والقداس، مع التقويم القبطي والأعياد والأصوام والبحث في أي تاريخ."
+        if lang == "ar"
+        else "Daily Coptic Orthodox readings (vespers, matins, liturgy) with the Coptic calendar, feasts and fasts, and search by date."
+    )
+    body = ['<section class="hero">']
+    body.append("<h1>%s</h1>" % ("القطمارس" if lang == "ar" else "Katameros"))
+    body.append(
+        '<p class="lead">%s</p>'
+        % (
+            "قراءات اليوم في الكنيسة القبطية الأرثوذكسية، عربي وإنجليزي، بلا إعلانات ولا اشتراك."
+            if lang == "ar"
+            else "Today's readings in the Coptic Orthodox Church, in Arabic and English, with no ads and no subscription."
+        )
+    )
+    body.append("</section>")
+    body.append('<section class="today">')
+    body.append(
+        '<p class="eyebrow">%s</p>' % ("قراءات اليوم" if lang == "ar" else "Today's readings")
+    )
+    body.append(
+        '<h2><a href="%s">%s</a></h2>'
+        % (
+            path_for(day, lang),
+            esc(data.title or "%s %s" % (cal.weekday_name(day, lang), gregorian_label(day, lang))),
+        )
+    )
+    body.append(
+        '<p class="coptic">%s <span class="sep">—</span> %s</p>'
+        % (esc(coptic_label(day, lang)), esc(gregorian_label(day, lang)))
+    )
+    body.append('<p class="summary">%s</p>' % esc(_day_summary(data, lang)))
+    body.append("</section>")
+    body.append('<section class="browse"><h2>%s</h2><ul class="cards">' % ("تصفّح" if lang == "ar" else "Browse"))
+    coptic_year = cal.to_coptic(day)[0]
+    body.append(
+        '<li><a href="%s"><b>%s</b><span>%s</span></a></li>'
+        % (
+            "/calendar/%d" % coptic_year if lang == "ar" else "/en/calendar/%d" % coptic_year,
+            esc("%s %d" % (cal.month_name(1, lang), coptic_year)),
+            "السنة القبطية الحالية" if lang == "ar" else "The current Coptic year",
+        )
+    )
+    body.append(
+        '<li><a href="%s"><b>%s</b><span>%s</span></a></li>'
+        % (
+            "/occasions" if lang == "ar" else "/en/occasions",
+            "الأعياد والأصوام" if lang == "ar" else "Feasts &amp; fasts",
+            "كل يوم له اسم مناسبة" if lang == "ar" else "Every titled day of the year",
+        )
+    )
+    body.append(
+        '<li><a href="%s"><b>%s</b><span>%s</span></a></li>'
+        % (
+            "/search" if lang == "ar" else "/en/search",
+            "بحث" if lang == "ar" else "Search",
+            "ابحث بتاريخ أو مناسبة" if lang == "ar" else "Search by date or occasion",
+        )
+    )
+    body.append("</ul></section>")
+    body.append('<section class="about"><h2>%s</h2>' % ("عن الموقع" if lang == "ar" else "About"))
+    body.append(
+        "<p>%s</p>"
+        % (
+            'موقع ثابت سريع، من غير سيرفر ولا قاعدة بيانات، مبني بمولّد مفتوح المصدر في '
+            '<a href="https://github.com/BishoElkomos/katameros" rel="noopener">ريبو القطمارس</a>. '
+            'القراءات من بيانات <a href="https://github.com/pierresaid/katameros-api" rel="noopener">katameros-api</a> (رخصة MIT).'
+            if lang == "ar"
+            else 'A fast static site, no server and no database, built by the open-source generator in the '
+            '<a href="https://github.com/BishoElkomos/katameros" rel="noopener">Katameros repository</a>. '
+            'Readings from the <a href="https://github.com/pierresaid/katameros-api" rel="noopener">katameros-api</a> dataset (MIT).'
+        )
+    )
+    body.append("</section>")
+    page_title = "%s | %s" % (title, AUTHOR_AR if lang == "ar" else AUTHOR_EN)
+    path = "/" if lang == "ar" else "/en/"
+    return path, shell(lang, path, page_title, description, "".join(body), base)
+
+
+def calendar_index_page(years, lang: str, base: str) -> tuple[str, str]:
+    body = ['<section class="page-head">']
+    body.append("<h1>%s</h1>" % ("التقويم القبطي" if lang == "ar" else "Coptic calendar"))
+    body.append(
+        "<p>%s</p>"
+        % (
+            "ثلاثة عشر شهرًا، ثلاثون يومًا لكل شهر، والنسئ خمسة أو ستة."
+            if lang == "ar"
+            else "Thirteen months: thirty days each, and Nasie of five or six."
+        )
+    )
+    body.append("</section>")
+    for year in years:
+        start = cal.coptic_year_start(year)
+        end = cal.coptic_year_start(year + 1) - _dt.timedelta(days=1)
+        body.append('<section class="year">')
+        body.append(
+            '<h2><a href="%s">%s</a></h2>'
+            % (
+                "/calendar/%d" % year if lang == "ar" else "/en/calendar/%d" % year,
+                esc("%s %d" % (cal.month_name(1, lang), year)),
+            )
+        )
+        body.append(
+            '<p class="range">%s — %s</p>'
+            % (esc(gregorian_label(start, lang)), esc(gregorian_label(end, lang)))
+        )
+        body.append("</section>")
+    path = "/calendar" if lang == "ar" else "/en/calendar"
+    title = "التقويم القبطي | القطمارس" if lang == "ar" else "Coptic calendar | Katameros"
+    description = (
+        "السنتان القبطيتان ١٧٤٣ و١٧٤٤ بشهورهما وأيام كل شهر."
+        if lang == "ar"
+        else "The Coptic years 1743 and 1744, month by month."
+    )
+    return path, shell(lang, path, title, description, "".join(body), base)
+
+
+def calendar_year_page(year: int, lang: str, base: str) -> tuple[str, str]:
+    body = ['<section class="page-head">']
+    body.append(
+        '<p class="eyebrow"><a href="%s">%s</a></p>'
+        % ("/calendar" if lang == "ar" else "/en/calendar", "التقويم" if lang == "ar" else "Calendar")
+    )
+    body.append(
+        "<h1>%s</h1>"
+        % esc(("السنة القبطية %d" % year) if lang == "ar" else ("Coptic year %d" % year))
+    )
+    body.append("</section>")
+    body.append('<ul class="months">')
+    for month in range(1, 14):
+        start = cal.to_gregorian(year, month, 1)
+        length = cal.coptic_month_length(year, month)
+        end = cal.to_gregorian(year, month, length)
+        body.append(
+            '<li><a href="%s"><b>%s</b><span>%s — %s</span><em>%s</em></a></li>'
+            % (
+                "/calendar/%d-%d" % (year, month) if lang == "ar" else "/en/calendar/%d-%d" % (year, month),
+                esc(cal.month_name(month, lang)),
+                esc(gregorian_label(start, lang)),
+                esc(gregorian_label(end, lang)),
+                esc(("%d يومًا" % length) if lang == "ar" else ("%d days" % length)),
+            )
+        )
+    body.append("</ul>")
+    path = "/calendar/%d" % year if lang == "ar" else "/en/calendar/%d" % year
+    title = ("السنة القبطية %d | القطمارس" % year) if lang == "ar" else ("Coptic year %d | Katameros" % year)
+    description = (
+        "شهور السنة القبطية %d وتواريخها الميلادية." % year
+        if lang == "ar"
+        else "The months of Coptic year %d and their Gregorian dates." % year
+    )
+    return path, shell(lang, path, title, description, "".join(body), base)
+
+
+def calendar_month_page(year: int, month: int, lang: str, base: str, index: dict) -> tuple[str, str]:
+    length = cal.coptic_month_length(year, month)
+    body = ['<section class="page-head">']
+    body.append(
+        '<p class="eyebrow"><a href="%s">%s</a></p>'
+        % (
+            "/calendar/%d" % year if lang == "ar" else "/en/calendar/%d" % year,
+            esc(("%s %d" % (cal.month_name(1, lang), year))),
+        )
+    )
+    body.append("<h1>%s %d</h1>" % (esc(cal.month_name(month, lang)), year))
+    body.append("</section>")
+    body.append('<table class="month"><thead><tr>')
+    heads = ["اليوم", "الميلادي", "المناسبة"] if lang == "ar" else ["Day", "Gregorian", "Occasion"]
+    body.append("".join("<th>%s</th>" % head for head in heads))
+    body.append("</tr></thead><tbody>")
+    for day_of_month in range(1, length + 1):
+        day = cal.to_gregorian(year, month, day_of_month)
+        info = index.get(day)
+        body.append(
+            '<tr><td><a href="%s">%s</a></td><td><a href="%s">%s</a></td><td>%s</td></tr>'
+            % (
+                path_for(day, lang),
+                esc(digits(day_of_month, lang)),
+                path_for(day, lang),
+                esc(gregorian_label(day, lang)),
+                esc(info["title"] if info and info["title"] else "—"),
+            )
+        )
+    body.append("</tbody></table>")
+    path = "/calendar/%d-%d" % (year, month) if lang == "ar" else "/en/calendar/%d-%d" % (year, month)
+    title = "%s %d | %s" % (cal.month_name(month, lang), year, SITE_NAME[lang])
+    description = (
+        "أيام شهر %s من السنة القبطية %d بتواريخها الميلادية ومناسباتها."
+        % (cal.month_name(month, lang), year)
+        if lang == "ar"
+        else "Every day of %s %d with its Gregorian date and occasion."
+        % (cal.month_name(month, lang), year)
+    )
+    return path, shell(lang, path, title, description, "".join(body), base)
+
+
+def occasions_page(index: dict, lang: str, base: str) -> tuple[str, str]:
+    body = ['<section class="page-head">']
+    body.append("<h1>%s</h1>" % ("الأعياد والأصوام" if lang == "ar" else "Feasts &amp; fasts"))
+    body.append(
+        "<p>%s</p>"
+        % (
+            "كل يوم له اسم مناسبة في القطمارس: عيد أو صوم أو تذكار. هذه قائمة الأيام التي تحمل عنوانًا."
+            if lang == "ar"
+            else "Every titled day of the Coptic year: a feast, a fast or a commemoration."
+        )
+    )
+    body.append("</section>")
+    by_month: dict = {}
+    for day in sorted(index):
+        info = index[day]
+        if not info["title"]:
+            continue
+        by_month.setdefault((info["coptic_year"], info["coptic_month"]), []).append((day, info))
+    for (year, month), entries in sorted(by_month.items()):
+        body.append('<section class="occ-month">')
+        body.append("<h2>%s %d</h2>" % (esc(cal.month_name(month, lang)), year))
+        body.append('<ul class="occ">')
+        for day, info in entries:
+            body.append(
+                '<li><a href="%s"><b>%s</b> %s <span>%s</span></a></li>'
+                % (
+                    path_for(day, lang),
+                    esc("%s %s" % (digits(info["coptic_day"], lang), cal.month_name(month, lang))),
+                    esc(info["title"]),
+                    esc(gregorian_label(day, lang)),
+                )
+            )
+        body.append("</ul></section>")
+    path = "/occasions" if lang == "ar" else "/en/occasions"
+    title = "الأعياد والأصوام | القطمارس" if lang == "ar" else "Feasts & fasts | Katameros"
+    description = (
+        "قائمة أيام السنة القبطية التي تحمل اسم مناسبة، بتواريخها الميلادية."
+        if lang == "ar"
+        else "Every titled day of the Coptic year with its Gregorian date."
+    )
+    return path, shell(lang, path, title, description, "".join(body), base)
+
+
+def search_page(lang: str, base: str) -> tuple[str, str]:
+    body = ['<section class="page-head">']
+    body.append("<h1>%s</h1>" % ("ابحث في القطمارس" if lang == "ar" else "Search Katameros"))
+    body.append(
+        "<p>%s</p>"
+        % (
+            "اكتب تاريخًا مثل 2026-12-13، أو اسم مناسبة، أو اسم سفر. البحث يعمل داخل الصفحة من فهرس الأيام."
+            if lang == "ar"
+            else "Type a date like 2026-12-13, an occasion, or a book name. Search runs inside the page from the day index."
+        )
+    )
+    body.append("</section>")
+    body.append(
+        '<section class="search"><label for="q">%s</label>'
+        '<input id="q" type="search" autocomplete="off" placeholder="%s"/>'
+        '<ol id="results"></ol></section>'
+        % (
+            "بحث" if lang == "ar" else "Search",
+            "2026-12-13 أو كيهك أو عيد الميلاد" if lang == "ar" else "2026-12-13, Kiahk, Christmas",
+        )
+    )
+    body.append('<script src="/assets/site.js" defer></script>')
+    path = "/search" if lang == "ar" else "/en/search"
+    title = "بحث | القطمارس" if lang == "ar" else "Search | Katameros"
+    description = (
+        "ابحث في أيام القطمارس بالتاريخ أو المناسبة."
+        if lang == "ar"
+        else "Search the Katameros days by date or occasion."
+    )
+    return path, shell(lang, path, title, description, "".join(body), base)
+
+
+# --------------------------------------------------------------------------- #
+# site-wide files
+# --------------------------------------------------------------------------- #
+def sitemap_xml(pairs, base: str) -> str:
+    lines = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+        'xmlns:xhtml="http://www.w3.org/1999/xhtml">',
+    ]
+    for ar_path, en_path in sorted(set(pairs)):
+        lines.append(
+            "<url><loc>%s%s</loc>"
+            '<xhtml:link rel="alternate" hreflang="ar" href="%s%s"/>'
+            '<xhtml:link rel="alternate" hreflang="en" href="%s%s"/>'
+            "</url>" % (base, ar_path, base, ar_path, base, en_path)
+        )
+    lines.append("</urlset>")
+    return "\n".join(lines) + "\n"
+
+
+def search_index_json(index: dict, lang: str) -> str:
+    rows = []
+    for day in sorted(index):
+        info = index[day]
+        rows.append(
+            {
+                "d": day.isoformat(),
+                "c": "%d %s %d"
+                % (info["coptic_day"], cal.month_name(info["coptic_month"], lang), info["coptic_year"]),
+                "t": info["title"] or "",
+                "r": info.get("books", ""),
+            }
+        )
+    return json.dumps(rows, ensure_ascii=False, separators=(",", ":"))

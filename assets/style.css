@@ -1,0 +1,194 @@
+/* SPDX-License-Identifier: MIT
+   Copyright (c) 2026 Bishoy El Komos (بيشوي القمص ويصا صبحي إبراهيم)
+   Katameros — one stylesheet, no build step, no external fonts. */
+
+:root {
+  --ink: #1b2436;
+  --ink-soft: #4a5468;
+  --gold: #b8892f;
+  --paper: #fbf9f4;
+  --card: #ffffff;
+  --line: #e6e0d4;
+  --shadow: 0 1px 2px rgba(27, 36, 54, .06), 0 8px 24px rgba(27, 36, 54, .05);
+  --serif: "Amiri", "Scheherazade New", "Noto Naskh Arabic", Georgia, serif;
+  --sans: "Cairo", "Noto Kufi Arabic", -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 17px;
+  line-height: 1.75;
+}
+
+a { color: #1f4b8f; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.skip { position: absolute; inset-inline-start: -9999px; }
+.skip:focus { inset-inline-start: 8px; top: 8px; background: #fff; padding: 8px 12px; z-index: 9; }
+
+/* ---- header ---- */
+.top {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+  padding: 14px clamp(16px, 4vw, 40px);
+  background: var(--ink);
+  color: #fff;
+}
+.top .brand { color: #fff; font-weight: 700; font-size: 20px; letter-spacing: .2px; }
+.top .brand b { color: var(--gold); font-weight: 700; }
+.top nav { display: flex; gap: 14px; flex-wrap: wrap; margin-inline-start: auto; }
+.top nav a { color: #dfe4ee; font-size: 15px; }
+.top nav a[aria-current="page"] { color: #fff; border-bottom: 2px solid var(--gold); }
+.top .lang {
+  color: var(--gold);
+  border: 1px solid rgba(184, 137, 47, .5);
+  border-radius: 999px;
+  padding: 2px 12px;
+  font-size: 14px;
+}
+
+/* ---- layout ---- */
+main { display: block; padding: clamp(20px, 4vw, 44px) clamp(16px, 4vw, 40px) 56px; max-width: 900px; margin: 0 auto; }
+
+h1, h2, h3, h4 { line-height: 1.35; margin: 0 0 .5em; }
+h1 { font-size: clamp(26px, 4vw, 34px); }
+h2 { font-size: 22px; margin-top: 1.6em; }
+h3 { font-size: 18px; color: var(--ink-soft); margin-top: 1.2em; }
+
+.hero, .page-head, .today, .browse, .about, .year, .occ-month { margin-bottom: 34px; }
+.lead { color: var(--ink-soft); font-size: 18px; }
+.eyebrow { color: var(--gold); font-size: 14px; letter-spacing: .06em; margin: 0 0 6px; }
+.coptic { color: var(--ink-soft); }
+.sep { color: var(--line); }
+.summary { color: var(--ink-soft); font-size: 15px; }
+
+/* ---- day page ---- */
+.day-head { border-bottom: 1px solid var(--line); padding-bottom: 16px; margin-bottom: 24px; }
+.day-nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 15px;
+  margin-bottom: 28px;
+}
+.day-nav .calendar-link { color: var(--ink-soft); }
+
+.service { margin-bottom: 40px; }
+.service > h2 {
+  font-size: 15px;
+  letter-spacing: .08em;
+  color: var(--gold);
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 6px;
+  margin-bottom: 16px;
+}
+.sub { margin-bottom: 28px; }
+.sub > h3 { font-size: 17px; color: var(--ink); }
+.intro { color: var(--ink-soft); font-size: 15px; margin: 0 0 10px; }
+.concl { color: var(--ink-soft); font-size: 15px; margin: 10px 0 0; }
+
+.passage { margin-bottom: 18px; }
+.ref { font-weight: 600; margin: 0 0 6px; }
+.ref span { color: var(--gold); font-variant-numeric: tabular-nums; }
+.text {
+  font-family: var(--serif);
+  font-size: 21px;
+  line-height: 2;
+  margin: 0;
+  text-align: justify;
+}
+.text .v i {
+  font-style: normal;
+  font-family: var(--sans);
+  font-size: 12px;
+  color: var(--gold);
+  vertical-align: super;
+  margin-inline-end: 4px;
+}
+
+.syn { padding: 10px 0; border-bottom: 1px dashed var(--line); }
+.syn h4 { font-family: var(--serif); font-size: 19px; margin: 0 0 4px; }
+.syn .src { font-size: 14px; color: var(--ink-soft); }
+
+.note, .sources {
+  color: var(--ink-soft);
+  font-size: 14px;
+  border-top: 1px solid var(--line);
+  padding-top: 12px;
+  margin-top: 28px;
+}
+
+/* ---- lists and cards ---- */
+.cards, .months, .occ { list-style: none; padding: 0; margin: 0; }
+.cards { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.cards a, .months a {
+  display: block;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 14px 16px;
+  box-shadow: var(--shadow);
+}
+.cards b, .months b { display: block; color: var(--ink); }
+.cards span, .months span { color: var(--ink-soft); font-size: 14px; }
+.months { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.months em { display: block; color: var(--gold); font-size: 13px; font-style: normal; }
+
+.occ li { border-bottom: 1px solid var(--line); padding: 8px 0; }
+.occ li b { color: var(--gold); font-weight: 600; margin-inline-end: 6px; }
+.occ li span { color: var(--ink-soft); font-size: 14px; float: inline-end; }
+
+table.month { width: 100%; border-collapse: collapse; font-size: 15px; }
+table.month th, table.month td { text-align: start; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+table.month th { color: var(--ink-soft); font-weight: 600; }
+
+/* ---- search ---- */
+.search label { display: block; font-weight: 600; margin-bottom: 8px; }
+.search input {
+  width: 100%;
+  padding: 12px 14px;
+  font: inherit;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--card);
+}
+.search ol { padding-inline-start: 20px; margin-top: 18px; }
+.search li { margin-bottom: 8px; }
+
+/* ---- footer ---- */
+footer {
+  border-top: 1px solid var(--line);
+  padding: 24px clamp(16px, 4vw, 40px) 40px;
+  color: var(--ink-soft);
+  font-size: 14px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+footer nav { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 8px; }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ink: #eceff5;
+    --ink-soft: #a7b0c0;
+    --paper: #12161f;
+    --card: #1a202b;
+    --line: #2a3140;
+  }
+  .top { background: #0c1017; }
+  a { color: #8db4ee; }
+}
+
+@media print {
+  .top, footer, .day-nav { display: none; }
+  body { background: #fff; color: #000; font-size: 12pt; }
+  .text { font-size: 13pt; }
+}
