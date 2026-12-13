@@ -287,3 +287,8 @@ footer nav { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 8px; }
 .agpeya-piece h2 { font-size: 17px; color: var(--accent, #a3123a); margin: 0 0 10px; }
 .agpeya-piece p { margin: 0 0 12px; line-height: 1.95; }
 
+
+/* Rights and use */
+.rights-list { margin: 0 0 24px; }
+.rights-list dt { font-weight: 700; margin-top: 16px; }
+.rights-list dd { margin: 4px 0 0; line-height: 1.8; }

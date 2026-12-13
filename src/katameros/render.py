@@ -154,12 +154,34 @@ def shell(
         % (href, ' aria-current="page"' if href == path else "", label)
         for href, label in NAV[lang]
     )
-    ld = ""
+    author = {
+        "@type": "Person",
+        "name": AUTHOR_AR if lang == "ar" else AUTHOR_EN,
+        "url": base,
+    }
+    payload = {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "name": title,
+        "url": canonical,
+        "inLanguage": lang,
+        "author": author,
+        "copyrightHolder": author,
+        "copyrightYear": 2026,
+        "license": base + ("/rights" if lang == "ar" else "/en/rights"),
+    }
     if json_ld:
-        ld = '<script type="application/ld+json">%s</script>' % json.dumps(
-            json_ld, ensure_ascii=False
-        )
-    return """<!DOCTYPE html>
+        payload.update(json_ld)
+        payload.setdefault("author", author)
+    ld = '<script type="application/ld+json">%s</script>' % json.dumps(
+        payload, ensure_ascii=False
+    )
+    return """<!--
+  {site} — {title}
+  © 2026 {author}. المولّد والتصميم وتنظيم البيانات من عمل المؤلف، برخصة MIT.
+  النصوص المنقولة (الكتاب المقدس، السنكسار، الأجبية) ملك أصحابها، ومصادرها في {rights}
+-->
+<!DOCTYPE html>
 <html dir="{dir}" lang="{lang}">
 <head>
 <meta charset="utf-8"/>
@@ -176,6 +198,8 @@ def shell(
 <meta property="og:description" content="{description}"/>
 <meta property="og:url" content="{canonical}"/>
 <meta name="robots" content="index, follow, max-image-preview:large"/>
+<meta name="author" content="{author}"/>
+<meta name="copyright" content="© 2026 {author} — المولّد والتصميم وتنظيم الصفحة من عمله، والنصوص المنقولة ملك أصحابها ({rights})"/>
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"/>
 <link rel="apple-touch-icon" href="/assets/icon-192.png"/>
 <link rel="manifest" href="/assets/manifest.webmanifest"/>
@@ -222,6 +246,8 @@ def shell(
         other=other,
         langlink="EN" if lang == "ar" else "عربي",
         body=body,
+        author=AUTHOR_AR if lang == "ar" else AUTHOR_EN,
+        rights=esc(base + ("/rights" if lang == "ar" else "/en/rights")),
         byline=(
             "موقع القطمارس — من إعداد %s" % AUTHOR_AR
             if lang == "ar"
@@ -229,7 +255,14 @@ def shell(
         ),
         footlabel="روابط إضافية" if lang == "ar" else "More links",
         foot="".join(
-            '<a href="%s">%s</a>' % (href, label) for href, label in NAV[lang]
+            ['<a href="%s">%s</a>' % (href, label) for href, label in NAV[lang]]
+            + [
+                '<a href="%s">%s</a>'
+                % (
+                    "/rights" if lang == "ar" else "/en/rights",
+                    "حقوق واستخدام" if lang == "ar" else "Rights and use",
+                )
+            ]
         ),
     )
 
@@ -783,6 +816,63 @@ def agpeya_page(slug: str, lang: str, base: str) -> tuple[str, str]:
         "".join(body),
         base,
     )
+
+
+def rights_page(lang: str, base: str) -> tuple[str, str]:
+    """What is the author's work here, and what belongs to someone else."""
+    if lang == "ar":
+        rows = [
+            ("المولّد والتصميم", "كود بايثون الذي يبني الموقع، والتصميم والواجهة، وتنظيم البيانات، وبنية الصفحات، والاختبارات: من عمل %s، © ٢٠٢٦، برخصة MIT." % AUTHOR_AR),
+            ("الكتاب المقدس — فان دايك", "ملك عام. النص العربي المنشور هنا من طبعة فان دايك المتداولة."),
+            ("الكتاب المقدس — NKJV", "غير منشور في الموقع. الصفحات الإنجليزية تعرض المراجع فقط، والنص يبقى عند ناشره."),
+            ("بيانات القطمارس", "من مشروع katameros-api برخصة MIT (جداول القراءات والأعياد والأصوام)."),
+            ("نص السنكسار", "النص التقليدي للسنكسار القبطي، منقول كما هو من قاعدة بيانات katameros-api."),
+            ("نص الأجبية", "من مستودع abanoubha/agpeya، رخصة MIT، حقوق © ٢٠٢٣ Abanoub Hanna، ومنقول كما هو."),
+            ("خط أميري", "برخصة SIL Open Font License 1.1، وملف الرخصة مشحون مع الخط."),
+            ("برنامج القراءة ٢٠٢٦", "جدول تواريخ وقراءات من كتيّب برنامج قراءة الكنيسة — كنيسة العذراء ومارمينا بمنيا القمح. الجدول وقائع، ولا يدّعي الموقع ملكيته."),
+        ]
+        head = "حقوق واستخدام"
+        lede = ("هذا الموقع مبني بمولّد كتبه %s. المولّد والتصميم وتنظيم البيانات من عمله، "
+                "والنصوص المنقولة ملك أصحابها كما هو موضّح أدناه. لا يدّعي الموقع ملكية أي نص ليس من عمله." % AUTHOR_AR)
+        how = ("لو أعدت استخدام المولّد أو التصميم: اذكر اسم المؤلف ورابط الموقع، مع نص رخصة MIT. "
+               "ولو أعدت استخدام أي نص منقول: اتبع رخصة مصدره المذكورة أعلاه، واذكر المصدر.")
+        contact = "لأي استفسار عن الحقوق: من خلال الموقع %s." % base
+    else:
+        rows = [
+            ("The generator and the design", "The Python that builds this site, the design and interface, the arrangement of the data, the page structure and the tests are %s's work, © 2026, MIT licensed." % AUTHOR_EN),
+            ("Bible text — Van Dyck", "Public domain. The Arabic text published here is the circulating Van Dyck edition."),
+            ("Bible text — NKJV", "Not published here. The English pages list references only; the text stays with its publisher."),
+            ("Lectionary data", "From the katameros-api project under the MIT licence (reading, feast and fast tables)."),
+            ("Synaxarium text", "The traditional Coptic Synaxarium, reproduced as published in the katameros-api database."),
+            ("Agpeya text", "From the abanoubha/agpeya repository, MIT licence, © 2023 Abanoub Hanna, reproduced as published."),
+            ("Amiri font", "SIL Open Font License 1.1, shipped with its licence file."),
+            ("Reading programme 2026", "A table of dates and portions from the printed programme of the Church of St Mary & St Mina, Minya al-Qamh. The table is a schedule of facts; this site claims no ownership of it."),
+        ]
+        head = "Rights and use"
+        lede = ("This site is built by a generator written by %s. The generator, the design and the "
+                "arrangement of the data are the author's work; the texts reproduced here belong to "
+                "their sources as set out below. The site claims no ownership of any text that is not "
+                "the author's." % AUTHOR_EN)
+        how = ("If you reuse the generator or the design, credit the author and link to this site, and "
+               "keep the MIT notice. If you reuse any reproduced text, follow the licence of its source "
+               "above and name that source.")
+        contact = "Questions about rights: through the site at %s." % base
+
+    body = ['<section class="page-head">']
+    body.append('<p class="eyebrow">%s</p>' % esc(SITE_NAME[lang]))
+    body.append("<h1>%s</h1>" % esc(head))
+    body.append('<p class="lede">%s</p>' % esc(lede))
+    body.append("</section>")
+    body.append('<dl class="rights-list">')
+    for term, text in rows:
+        body.append("<dt>%s</dt><dd>%s</dd>" % (esc(term), esc(text)))
+    body.append("</dl>")
+    body.append("<h2>%s</h2>" % ("كيف تنسب" if lang == "ar" else "How to credit"))
+    body.append("<p>%s</p>" % esc(how))
+    body.append("<p>%s</p>" % esc(contact))
+    path = "/rights" if lang == "ar" else "/en/rights"
+    title = "%s | %s" % (head, SITE_NAME[lang])
+    return path, shell(lang, path, title, lede[:150], "".join(body), base)
 
 
 def synaxarion_index_page(snapshot, lang: str, base: str) -> tuple[str, str]:

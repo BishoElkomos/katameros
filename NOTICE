@@ -2,7 +2,13 @@ Katameros — قطمارس
 Copyright (c) 2026 Bishoy El Komos (بيشوي القمص ويصا صبحي إبراهيم)
 Licensed under the MIT licence. See LICENSE.
 
-The author's name in Arabic, as it appears on the site: بيشوي القمص ويصا صبحي إبراهيم
+حقوق المؤلف — Copyright
+   المولّد (كود بايثون الذي يبني الموقع)، والتصميم والواجهة، وتنظيم البيانات وبنية
+   الصفحات، والاختبارات: من عمل د. بيشوي القمص ويصا صبحي إبراهيم، © ٢٠٢٦، برخصة MIT.
+   The generator, the design, the arrangement of the data and the tests are the work
+   of Dr. Bishoy El Komos, © 2026, MIT licensed. First published 2026.
+
+   The author's name in Arabic, as it appears on the site: بيشوي القمص ويصا صبحي إبراهيم
 Project home: https://katameros.pages.dev
 
 This project builds on the work of others. Their notices stay here, and the

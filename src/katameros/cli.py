@@ -135,6 +135,7 @@ def build(args) -> int:
             render.calendar_index_page(years, lang, args.base),
             render.occasions_page(index, lang, args.base),
             render.search_page(lang, args.base),
+            render.rights_page(lang, args.base),
         ):
             _write_file(out, path.lstrip("/") + ("index.html" if path.endswith("/") else ".html"), page)
             count += 1
@@ -187,6 +188,7 @@ def build(args) -> int:
         ("/search", "/en/search"),
         ("/synaxarion", "/en/synaxarion"),
         ("/agpeya", "/agpeya"),
+        ("/rights", "/en/rights"),
     ]
     for item in render.agp.hours():
         sitemap_pairs.append(("/agpeya/%s" % item["slug"], "/agpeya/%s" % item["slug"]))
