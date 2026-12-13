@@ -183,14 +183,23 @@ ROW_RE = re.compile(r"(\d{1,2})\s*(%s)\s*(\d{1,2})" % WEEKDAY_RE)
 DAY_RE = re.compile(r"(\d{1,2})\s*(%s)" % WEEKDAY_RE)
 
 
+# A footnote under the table is not a wrapped cell: it carries numbers that
+# would otherwise land in the last row's chapters.
+FOOTNOTE_RE = re.compile(r"يصلى|طقس|\{|\}|ش\s*1742|ملحوظة|احتفال")
+
+
 def join_rows(lines):
-    """Group the page's lines into one string per day, joining wrapped rows."""
+    """Group the page's lines into one string per day, joining wrapped cells."""
     rows = []
+    stopped = False
     for line in lines:
         match = ROW_RE.search(line)
         if match:
             rows.append((int(match.group(1)), line))
-        elif rows and not re.match(r"^(ملاحظات|ش|م|\d+$)", line):
+            stopped = False
+        elif FOOTNOTE_RE.search(line):
+            stopped = True
+        elif rows and not stopped and not re.match(r"^(ملاحظات|ش|م|\d+$)", line):
             rows[-1] = (rows[-1][0], rows[-1][1] + " " + line)
     return rows
 
