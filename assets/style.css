@@ -272,6 +272,7 @@ footer nav { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 8px; }
 }
 .synaxarion-entry { line-height: 1.95; margin: 0 0 24px; }
 .synaxarion-entry p { margin: 0 0 14px; }
+.entry-source { font-size: 12px; color: var(--ink-soft); margin: 0 0 24px; }
 .synaxarion-link { margin: 0 0 24px; }
 .synaxarion-link a {
   display: inline-block;

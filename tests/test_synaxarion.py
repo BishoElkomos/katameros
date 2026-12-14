@@ -47,6 +47,22 @@ class Synaxarion(unittest.TestCase):
         self.assertIn("السنكسار", page)
         self.assertIn(syn.entries(self.snapshot, 1, 1, "ar")[0]["html"][:40], page)
 
+    def test_every_entry_names_its_source(self):
+        for month, day in ((4, 5), (4, 7), (1, 1)):
+            entries = syn.entries(self.snapshot, month, day, "ar")
+            self.assertTrue(entries, "%d/%d" % (month, day))
+            for item in entries:
+                line = syn.entry_source(item, "ar")
+                self.assertIn("katameros-api", line)
+                if item.get("story_id"):
+                    self.assertIn(str(item["story_id"]), line)
+
+    def test_every_entry_has_a_title_heading(self):
+        _, page = render.synaxarion_page(self.snapshot, 4, 7, "ar", "https://katameros.pages.dev")
+        for item in syn.entries(self.snapshot, 4, 7, "ar"):
+            if item.get("title"):
+                self.assertIn("<h2>%s</h2>" % item["title"], page)
+
     def test_index_lists_the_months(self):
         path, page = render.synaxarion_index_page(self.snapshot, "ar", "https://katameros.pages.dev")
         self.assertEqual(path, "/synaxarion")

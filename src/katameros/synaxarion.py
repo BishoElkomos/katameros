@@ -51,8 +51,30 @@ def entries(snapshot, month: int, day: int, lang: str) -> list:
         html = (row.get("text") or "").strip()
         if not html:
             continue
-        out.append({"order": row.get("order"), "html": html, "text": plain(html)})
+        out.append(
+            {
+                "order": row.get("order"),
+                "story_id": row.get("story_id"),
+                "title": (row.get("title") or "").strip(),
+                "html": html,
+                "text": plain(html),
+            }
+        )
     return out
+
+
+def entry_source(item: dict, lang: str) -> str:
+    """Where one entry comes from: the database and the story it was stored under.
+
+    The snapshot carries no printed book or page number for a story, so the line
+    names the database and the story id rather than inventing a page.
+    """
+    story = item.get("story_id")
+    if lang == "ar":
+        tail = (" · سيرة %s" % story) if story else ""
+        return "المصدر: قاعدة بيانات katameros-api، السنكسار القبطي%s — منقول كما هو." % tail
+    tail = (" · story %s" % story) if story else ""
+    return "Source: the katameros-api database, the Coptic Synaxarium%s, reproduced as published." % tail
 
 
 def day_title(month: int, day: int, lang: str) -> str:

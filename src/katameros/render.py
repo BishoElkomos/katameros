@@ -1096,7 +1096,12 @@ def synaxarion_page(snapshot, month: int, day: int, lang: str, base: str) -> tup
     body.append("<h1>%s</h1>" % esc(syn.day_title(month, day, lang)))
     body.append("</section>")
     for item in items:
-        body.append('<section class="synaxarion-entry">%s</section>' % item["html"])
+        body.append('<section class="synaxarion-entry">')
+        if item.get("title"):
+            body.append("<h2>%s</h2>" % esc(item["title"]))
+        body.append(item["html"])
+        body.append('<p class="entry-source">%s</p>' % esc(syn.entry_source(item, lang)))
+        body.append("</section>")
     body.append('<p class="source">%s</p>' % syn.ATTRIBUTION[lang])
     body.append("</article>")
 
