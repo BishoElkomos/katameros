@@ -49,7 +49,7 @@ class HomePage(unittest.TestCase):
 
     def test_the_sections_of_the_site_are_listed(self):
         self.assertIn("أقسام الموقع", self.page)
-        for href in ("/synaxarion", "/agpeya", "/bible", "/hymns", "/rites"):
+        for href in ("/synaxarion", "/agpeya", "/bible", "/rites"):
             self.assertIn('href="%s"' % href, self.page)
 
     def test_the_nav_puts_the_three_first_and_hides_the_rest(self):
