@@ -41,6 +41,13 @@ class RightsPage(unittest.TestCase):
         # the two indexes are outside the MIT licence, and the page says so
         self.assertEqual(self.page.count("مش مشمولة برخصة MIT"), 2)
 
+    def test_source_links_render_as_links_not_escaped_text(self):
+        for lang in ("ar", "en"):
+            page = render.rights_page(lang, "https://katameros.pages.dev")[1]
+            self.assertIn('<a href="https://st-takla.org', page)
+            self.assertNotIn("&lt;a href", page)
+            self.assertNotIn("[[st-takla]]", page)
+
     def test_the_page_explains_how_to_credit(self):
         self.assertIn("اذكر", self.page)
 

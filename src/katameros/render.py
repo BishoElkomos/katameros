@@ -978,7 +978,7 @@ def rights_page(lang: str, base: str) -> tuple[str, str]:
     if lang == "ar":
         rows = [
             ("المولّد والتصميم", "كود بايثون الذي يبني الموقع، والتصميم والواجهة، وتنظيم البيانات، وبنية الصفحات، والاختبارات: من عمل %s، © ٢٠٢٦، برخصة MIT." % AUTHOR_AR),
-            ("الكتاب المقدس — النص العربي المشكول", 'النسخة المشكولة التي وصلت من المالك من <a href="https://st-takla.org/Bibles/Download-Arabic-Bible-Doc.html" rel="nofollow noopener" target="_blank">st-takla.org</a>، منشورة كما هي، والنص مش من عمل الموقع. تصحيحات الترقيم الأربعة مسجّلة في corrections.md، ولا تغيير في النص غيرها.'),
+            ("الكتاب المقدس — النص العربي المشكول", 'النسخة المشكولة التي وصلت من المالك من [[st-takla]]، منشورة كما هي، والنص مش من عمل الموقع. تصحيحات الترقيم الأربعة مسجّلة في corrections.md، ولا تغيير في النص غيرها.'),
             ("الكتاب المقدس — NKJV", "غير منشور في الموقع. الصفحات الإنجليزية تعرض المراجع فقط، والنص يبقى عند ناشره."),
             ("بيانات القطمارس", "من مشروع katameros-api برخصة MIT (جداول القراءات والأعياد والأصوام)."),
             ("نص السنكسار", "النص التقليدي للسنكسار القبطي، منقول كما هو من قاعدة بيانات katameros-api."),
@@ -997,7 +997,7 @@ def rights_page(lang: str, base: str) -> tuple[str, str]:
     else:
         rows = [
             ("The generator and the design", "The Python that builds this site, the design and interface, the arrangement of the data, the page structure and the tests are %s's work, © 2026, MIT licensed." % AUTHOR_EN),
-            ("Bible text — diacritised Arabic", 'The diacritised edition supplied by the project owner from <a href="https://st-takla.org/Bibles/Download-Arabic-Bible-Doc.html" rel="nofollow noopener" target="_blank">st-takla.org</a>, published as received; the text is not this site\'s work. The four numbering corrections are recorded in corrections.md; nothing else was changed.'),
+            ("Bible text — diacritised Arabic", 'The diacritised edition supplied by the project owner from [[st-takla]], published as received; the text is not this site\'s work. The four numbering corrections are recorded in corrections.md; nothing else was changed.'),
             ("Bible text — NKJV", "Not published here. The English pages list references only; the text stays with its publisher."),
             ("Lectionary data", "From the katameros-api project under the MIT licence (reading, feast and fast tables)."),
             ("Synaxarium text", "The traditional Coptic Synaxarium, reproduced as published in the katameros-api database."),
@@ -1024,7 +1024,10 @@ def rights_page(lang: str, base: str) -> tuple[str, str]:
     body.append("</section>")
     body.append('<dl class="rights-list">')
     for term, text in rows:
-        body.append("<dt>%s</dt><dd>%s</dd>" % (esc(term), esc(text)))
+        cell = esc(text)
+        for token, anchor in _RIGHTS_LINKS.items():
+            cell = cell.replace(esc(token), anchor)
+        body.append("<dt>%s</dt><dd>%s</dd>" % (esc(term), cell))
     body.append("</dl>")
     body.append("<h2>%s</h2>" % ("كيف تنسب" if lang == "ar" else "How to credit"))
     body.append("<p>%s</p>" % esc(how))
@@ -1387,6 +1390,18 @@ def rite_book_page(slug: str, lang: str, base: str) -> tuple[str, str]:
 
 BIBLE_SOURCE_URL = "https://st-takla.org/Bibles/Download-Arabic-Bible-Doc.html"
 SYN_SOURCE_URL = "https://github.com/pierresaid/katameros-api"
+
+#: The rights page prints these tokens as links; the rest of each cell is escaped.
+_RIGHTS_LINKS = {
+    "[[st-takla]]": (
+        '<a href="https://st-takla.org/Bibles/Download-Arabic-Bible-Doc.html" '
+        'rel="nofollow noopener" target="_blank">st-takla.org</a>'
+    ),
+    "[[katameros-api]]": (
+        '<a href="https://github.com/pierresaid/katameros-api" rel="nofollow noopener" '
+        'target="_blank">katameros-api</a>'
+    ),
+}
 
 
 def bible_attribution(lang: str) -> str:
