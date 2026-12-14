@@ -251,6 +251,7 @@ def shell(
 <link rel="apple-touch-icon" href="/assets/icon-192.png"/>
 <link rel="manifest" href="/assets/manifest.webmanifest"/>
 <meta name="theme-color" content="#16223c"/>
+<meta name="google-site-verification" content="gkJpiXLiCqgG6hcSm38kWQr82kggHaudkzSATCXl5r0"/>
 <link rel="stylesheet" href="/assets/style.css"/>
 {ld}
 </head>
