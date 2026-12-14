@@ -716,11 +716,16 @@ def home_page(snapshot, day, lang: str, base: str, index: dict) -> tuple[str, st
     cards = reading_cards(data, day, lang)
     if cards:
         body.append('<ul class="reading-cards">')
-        for card in cards:
+        # An odd number of cards would leave a hole in the last row, so the last
+        # one takes the whole row instead.
+        odd = len(cards) % 2 == 1
+        for position, card in enumerate(cards):
+            wide = ' class="wide"' if odd and position == len(cards) - 1 else ""
             body.append(
-                '<li><a href="%s"><b>%s</b><span class="svc">%s</span>'
+                '<li%s><a href="%s"><b>%s</b><span class="svc">%s</span>'
                 '<span class="refs">%s</span></a></li>'
                 % (
+                    wide,
                     esc(card["href"]),
                     esc(card["label"]),
                     esc(card["service"]),
