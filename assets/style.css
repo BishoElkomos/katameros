@@ -187,11 +187,59 @@ footer {
 footer nav { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 8px; }
 
 /* ---- mobile first: the phone is the church-hall device ---- */
+/* reading cards on the home page: one card per reading, not one line of text */
+.reading-cards {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0 0;
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+.reading-cards a {
+  display: block;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  text-decoration: none;
+  background: var(--card, transparent);
+}
+.reading-cards a:hover { border-color: var(--gold); }
+.reading-cards b { display: block; font-size: 18px; color: var(--ink); }
+.reading-cards .svc { display: block; font-size: 12px; color: var(--gold); margin-top: 2px; }
+.reading-cards .refs { display: block; margin-top: 6px; font-size: 14px; line-height: 1.7; color: var(--ink-soft); }
+.upcoming, .whatsnew { margin-top: 34px; }
+
+/* the nav: three links in the bar, the rest behind "more" on a phone */
+.nav-toggle, .nav-more-label { display: none; }
+.nav-rest { display: contents; }
+
+@media (max-width: 760px) {
+  .top nav { flex-wrap: wrap; gap: 10px 14px; width: 100%; }
+  .nav-more-label {
+    display: inline-block;
+    cursor: pointer;
+    color: #dfe4ee;
+    font-size: 15px;
+    padding: 6px 2px;
+    border: 1px solid rgba(255,255,255,.25);
+    border-radius: 999px;
+    padding-inline: 12px;
+  }
+  .nav-rest { display: none; }
+  .nav-toggle:checked ~ .nav-rest {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 14px;
+    width: 100%;
+  }
+}
+
 @media (max-width: 620px) {
   body { font-size: 16.5px; }
   main { padding: 16px 16px calc(40px + env(safe-area-inset-bottom)); }
   .top { padding: 10px 16px; gap: 10px; }
-  .top nav { gap: 12px; width: 100%; overflow-x: auto; white-space: nowrap; }
+  .top nav { gap: 8px 12px; }
   .top nav a { padding: 6px 2px; }
   .top .lang { padding: 6px 14px; }
   .text { font-size: 20px; line-height: 1.95; text-align: start; }

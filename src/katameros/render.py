@@ -71,6 +71,22 @@ GREGORIAN_MONTHS_EN = (
 
 ARABIC_DIGITS = str.maketrans("0123456789", "٠١٢٣٤٥٦٧٨٩")
 
+#: The links a reader reaches for most, kept in the bar on a phone.
+NAV_PRIMARY = {
+    "ar": ["/", "/agpeya", "/synaxarion"],
+    "en": ["/en/", "/en/calendar", "/en/occasions"],
+}
+
+
+def ordered_nav(lang: str) -> list:
+    """The nav with its primary links first, the rest after them."""
+    items = list(NAV[lang])
+    primary = NAV_PRIMARY.get(lang, [])
+    by_href = {item[0]: item for item in items}
+    first = [by_href[href] for href in primary if href in by_href]
+    return first + [item for item in items if item[0] not in primary]
+
+
 NAV = {
     "ar": [
         ("/", "القطمارس"),
@@ -156,11 +172,28 @@ def shell(
     else:
         alt = path[3:] or "/"
     canonical = base + path
-    nav_items = "".join(
-        '<a href="%s"%s>%s</a>'
-        % (href, ' aria-current="page"' if href == path else "", label)
-        for href, label in NAV[lang]
-    )
+    def _nav_link(href, label):
+        return '<a href="%s"%s>%s</a>' % (
+            href,
+            ' aria-current="page"' if href == path else "",
+            label,
+        )
+
+    ordered = ordered_nav(lang)
+    # The three the reader reaches for stay in the bar; the rest open from "more"
+    # on a phone, where eight links would take two rows.
+    head, tail = ordered[:3], ordered[3:]
+    nav_items = "".join(_nav_link(href, label) for href, label in head)
+    if tail:
+        nav_items += (
+            '<input type="checkbox" id="nav-more" class="nav-toggle"/>'
+            '<label for="nav-more" class="nav-more-label">%s</label>'
+            '<span class="nav-rest">%s</span>'
+            % (
+                "المزيد" if lang == "ar" else "More",
+                "".join(_nav_link(href, label) for href, label in tail),
+            )
+        )
     author = {
         "@type": "Person",
         "name": AUTHOR_AR if lang == "ar" else AUTHOR_EN,
@@ -311,15 +344,65 @@ def _render_reading(reading: dict, lang: str, show_text: bool) -> str:
     return "".join(parts)
 
 
-def _render_section(section: dict, lang: str, show_text: bool) -> str:
+#: The reading types the lectionary uses, named the way the church says them.
+READING_LABELS = {
+    rd.PSALM: ("مزمور", "Psalm"),
+    rd.GOSPEL: ("إنجيل", "Gospel"),
+    rd.PAULINE: ("البولس", "Pauline"),
+    rd.CATHOLIC: ("الكاثوليكون", "Catholic"),
+    rd.ACTS: ("الإبركسيس", "Acts"),
+    rd.PROPHECY: ("نبوة", "Prophecy"),
+    rd.GOSPEL_LENT: ("إنجيل", "Gospel"),
+}
+
+
+def reading_label(reading_type, lang: str) -> str:
+    pair = READING_LABELS.get(reading_type)
+    return (pair[0] if lang == "ar" else pair[1]) if pair else ""
+
+
+def reading_anchor(section_index: int, sub_index: int, reading_index: int) -> str:
+    """A stable id for one reading, so a card can jump straight to it."""
+    return "r-%d-%d-%d" % (section_index, sub_index, reading_index)
+
+
+def reading_cards(data, day, lang: str) -> list:
+    """The day's readings as cards: type, service and the passages it covers."""
+    cards = []
+    for section_index, section in enumerate(data.sections):
+        for sub_index, subsection in enumerate(section["subsections"]):
+            if not subsection:
+                continue
+            for reading_index, reading in enumerate(subsection["readings"]):
+                if reading["type"] == rd.SYNAXARIUM:
+                    continue
+                refs = [
+                    "%s %s" % (passage["book_name"], reading_ref_label(passage, lang))
+                    for passage in reading["passages"]
+                ]
+                if not refs:
+                    continue
+                cards.append(
+                    {
+                        "label": reading_label(reading["type"], lang),
+                        "service": section["title"],
+                        "refs": refs,
+                        "href": "%s#%s"
+                        % (path_for(day, lang), reading_anchor(section_index, sub_index, reading_index)),
+                    }
+                )
+    return cards
+
+
+def _render_section(section: dict, lang: str, show_text: bool, section_index: int = 0) -> str:
     out = ['<section class="service">', "<h2>%s</h2>" % esc(section["title"])]
-    for subsection in section["subsections"]:
+    for sub_index, subsection in enumerate(section["subsections"]):
         if not subsection:
             continue
         out.append('<div class="sub">')
         if subsection["title"]:
             out.append("<h3>%s</h3>" % esc(subsection["title"]))
-        for reading in subsection["readings"]:
+        for reading_index, reading in enumerate(subsection["readings"]):
             if reading["type"] == rd.SYNAXARIUM:
                 out.append(
                     '<div class="syn"><h4>%s</h4><a class="src" href="https://katameros.app/" '
@@ -334,7 +417,13 @@ def _render_section(section: dict, lang: str, show_text: bool) -> str:
                 continue
             if reading["introduction"]:
                 out.append('<p class="intro">%s</p>' % esc(reading["introduction"]))
-            out.append(_render_reading(reading, lang, show_text))
+            out.append(
+                '<div class="reading" id="%s">%s</div>'
+                % (
+                    reading_anchor(section_index, sub_index, reading_index),
+                    _render_reading(reading, lang, show_text),
+                )
+            )
             if reading["conclusion"]:
                 out.append('<p class="concl">%s</p>' % esc(reading["conclusion"]))
         out.append("</div>")
@@ -516,8 +605,8 @@ def day_page(
             )
         )
 
-    for section in data.sections:
-        body.append(_render_section(section, lang, show_text))
+    for section_index, section in enumerate(data.sections):
+        body.append(_render_section(section, lang, show_text, section_index))
 
     body.append(
         '<p class="sources">%s</p>'
@@ -624,7 +713,23 @@ def home_page(snapshot, day, lang: str, base: str, index: dict) -> tuple[str, st
         '<p class="coptic">%s <span class="sep">—</span> %s</p>'
         % (esc(coptic_label(day, lang)), esc(gregorian_label(day, lang)))
     )
-    body.append('<p class="summary">%s</p>' % esc(_day_summary(data, lang)))
+    cards = reading_cards(data, day, lang)
+    if cards:
+        body.append('<ul class="reading-cards">')
+        for card in cards:
+            body.append(
+                '<li><a href="%s"><b>%s</b><span class="svc">%s</span>'
+                '<span class="refs">%s</span></a></li>'
+                % (
+                    esc(card["href"]),
+                    esc(card["label"]),
+                    esc(card["service"]),
+                    " · ".join(esc(ref) for ref in card["refs"]),
+                )
+            )
+        body.append("</ul>")
+    else:
+        body.append('<p class="summary">%s</p>' % esc(_day_summary(data, lang)))
     body.append("</section>")
     body.append('<section class="browse"><h2>%s</h2><ul class="cards">' % ("تصفّح" if lang == "ar" else "Browse"))
     coptic_year = cal.to_coptic(day)[0]
@@ -657,6 +762,54 @@ def home_page(snapshot, day, lang: str, base: str, index: dict) -> tuple[str, st
         )
     )
     body.append("</ul></section>")
+
+    # The nearest titled days, so the page does not stop at the browse cards.
+    upcoming = []
+    for offset in range(1, 150):
+        later = day + _dt.timedelta(days=offset)
+        info = index.get(later.isoformat())
+        if info and info.get("title"):
+            upcoming.append((later, info))
+        if len(upcoming) >= 4:
+            break
+    if upcoming:
+        body.append(
+            '<section class="upcoming"><h2>%s</h2><ul class="cards">'
+            % ("أقرب الأعياد والمناسبات" if lang == "ar" else "Next feasts and commemorations")
+        )
+        for later, info in upcoming:
+            body.append(
+                '<li><a href="%s"><b>%s</b><span>%s</span></a></li>'
+                % (
+                    path_for(later, lang),
+                    esc(info["title"]),
+                    esc(
+                        digits(
+                            "%d %s" % (info["coptic_day"], cal.month_name(info["coptic_month"], lang)),
+                            lang,
+                        )
+                    ),
+                )
+            )
+        body.append("</ul></section>")
+
+    if lang == "ar":
+        new_items = [
+            ("/synaxarion", "السنكسار", "سير القديسين لكل يوم، بالنص الكامل"),
+            ("/agpeya", "الأجبية", "صلوات السواعي السبع"),
+            ("/bible", "الكتاب المقدس", "النص العربي المشكول كاملًا"),
+            ("/hymns", "فهرس الألحان", "٥٠٦ أسماء لحن بأرقام صفحاتها"),
+            ("/rites", "مكتبة الطقوس", "خمسة كتب طقس بترتيب خدمتها"),
+        ]
+        body.append(
+            '<section class="whatsnew"><h2>%s</h2><ul class="cards">' % "أقسام الموقع"
+        )
+        for href, name, note in new_items:
+            body.append(
+                '<li><a href="%s"><b>%s</b><span>%s</span></a></li>' % (href, esc(name), esc(note))
+            )
+        body.append("</ul></section>")
+
     body.append('<section class="about"><h2>%s</h2>' % ("عن الموقع" if lang == "ar" else "About"))
     body.append(
         "<p>%s</p>"
