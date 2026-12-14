@@ -146,6 +146,7 @@ def shell(
     base: str,
     alternate_path: str | None = None,
     json_ld: dict | None = None,
+    sources: list | None = None,
 ) -> str:
     """Wrap a page body in the shared document shell."""
     other = "en" if lang == "ar" else "ar"
@@ -175,7 +176,12 @@ def shell(
         "copyrightHolder": author,
         "copyrightYear": 2026,
         "license": base + ("/rights" if lang == "ar" else "/en/rights"),
+        "isAccessibleForFree": True,
     }
+    if sources:
+        # The pages that carry someone else's text say what it is based on, so a
+        # machine reading the page can follow the credit the page shows.
+        payload["isBasedOn"] = [url for url in sources if url]
     if json_ld:
         payload.update(json_ld)
         payload.setdefault("author", author)
@@ -553,6 +559,7 @@ def day_page(
         "".join(body),
         base,
         json_ld=json_ld,
+        sources=[SYN_SOURCE_URL] + ([BIBLE_SOURCE_URL] if show_text else []),
     )
     return path_for(day, lang), page
 
@@ -876,6 +883,7 @@ def bible_index_page(lang: str, base: str) -> tuple[str, str]:
         "الكتاب المقدس كاملًا بالتشكيل: العهد القديم والعهد الجديد والأسفار القانونية الثانية.",
         "".join(body),
         base,
+        sources=[BIBLE_SOURCE_URL],
     )
 
 
@@ -917,6 +925,7 @@ def bible_book_page(book_id: str, lang: str, base: str) -> tuple[str, str]:
         "%s كاملًا بالتشكيل، %s إصحاحًا." % (item["name_ar"], digits(str(len(chapters)), lang)),
         "".join(body),
         base,
+        sources=[BIBLE_SOURCE_URL],
     )
 
 
@@ -960,6 +969,7 @@ def bible_chapter_page(book_id: str, number: int, lang: str, base: str) -> tuple
         "%s %s من %s بالتشكيل الكامل." % (label, digits(str(number), lang), item["name_ar"]),
         "".join(body),
         base,
+        sources=[BIBLE_SOURCE_URL],
     )
 
 
@@ -968,12 +978,14 @@ def rights_page(lang: str, base: str) -> tuple[str, str]:
     if lang == "ar":
         rows = [
             ("المولّد والتصميم", "كود بايثون الذي يبني الموقع، والتصميم والواجهة، وتنظيم البيانات، وبنية الصفحات، والاختبارات: من عمل %s، © ٢٠٢٦، برخصة MIT." % AUTHOR_AR),
-            ("الكتاب المقدس — النص العربي المشكول", "النسخة المشكولة التي وصلت من المالك (St-Takla.org)، منشورة كما هي. تصحيحات الترقيم الأربعة مسجّلة في corrections.md، ولا تغيير في النص غيرها."),
+            ("الكتاب المقدس — النص العربي المشكول", 'النسخة المشكولة التي وصلت من المالك من <a href="https://st-takla.org/Bibles/Download-Arabic-Bible-Doc.html" rel="nofollow noopener" target="_blank">st-takla.org</a>، منشورة كما هي، والنص مش من عمل الموقع. تصحيحات الترقيم الأربعة مسجّلة في corrections.md، ولا تغيير في النص غيرها.'),
             ("الكتاب المقدس — NKJV", "غير منشور في الموقع. الصفحات الإنجليزية تعرض المراجع فقط، والنص يبقى عند ناشره."),
             ("بيانات القطمارس", "من مشروع katameros-api برخصة MIT (جداول القراءات والأعياد والأصوام)."),
             ("نص السنكسار", "النص التقليدي للسنكسار القبطي، منقول كما هو من قاعدة بيانات katameros-api."),
             ("نصوص الأجبية", "الصلوات القبطية، تراث كنسي متاح للجميع، منقولة كما هي."),
             ("خط أميري", "برخصة SIL Open Font License 1.1، وملف الرخصة مشحون مع الخط."),
+            ("فهرس الألحان", "أسماء الألحان وأرقام صفحاتها وأنواعها من خمسة عشر كتاب ألحان مطبوع (إعداد المرتل مينا صبحي). كل الحقوق محفوظة ومش مشمولة برخصة MIT؛ المنشور فهرس فقط، ومفيش أي نص من نصوص الألحان على الموقع."),
+            ("بيانات كتب الطقوس", "أسماء أقسام خمسة كتب طقس مطبوعة وترتيبها وأرقام صفحاتها. كل الحقوق محفوظة لأصحاب الكتب ومش مشمولة برخصة MIT؛ المنشور فهرس وترتيب فقط، ومفيش أي نص من الكتب على الموقع."),
             ("برنامج القراءة ٢٠٢٦", "جدول تواريخ وقراءات من كتيّب برنامج قراءة الكنيسة — كنيسة العذراء ومارمينا بمنيا القمح. الجدول وقائع، ولا يدّعي الموقع ملكيته."),
         ]
         head = "حقوق واستخدام"
@@ -985,12 +997,14 @@ def rights_page(lang: str, base: str) -> tuple[str, str]:
     else:
         rows = [
             ("The generator and the design", "The Python that builds this site, the design and interface, the arrangement of the data, the page structure and the tests are %s's work, © 2026, MIT licensed." % AUTHOR_EN),
-            ("Bible text — diacritised Arabic", "The diacritised edition supplied by the project owner (St-Takla.org), published as received. The four numbering corrections are recorded in corrections.md; nothing else was changed."),
+            ("Bible text — diacritised Arabic", 'The diacritised edition supplied by the project owner from <a href="https://st-takla.org/Bibles/Download-Arabic-Bible-Doc.html" rel="nofollow noopener" target="_blank">st-takla.org</a>, published as received; the text is not this site\'s work. The four numbering corrections are recorded in corrections.md; nothing else was changed.'),
             ("Bible text — NKJV", "Not published here. The English pages list references only; the text stays with its publisher."),
             ("Lectionary data", "From the katameros-api project under the MIT licence (reading, feast and fast tables)."),
             ("Synaxarium text", "The traditional Coptic Synaxarium, reproduced as published in the katameros-api database."),
             ("Agpeya text", "The Coptic prayers, church heritage in common use, reproduced as they stand."),
             ("Amiri font", "SIL Open Font License 1.1, shipped with its licence file."),
+            ("Hymn index", "Hymn names, their printed page numbers and types, from fifteen printed hymn books (prepared by al-murattil Mena Sobhy). All rights reserved and not covered by the MIT licence; only the index is published, no hymn text appears on this site."),
+            ("Rite books index", "The section names, order and printed page numbers of five printed service books. All rights reserved to the books' publishers and not covered by the MIT licence; only the index is published, no text from the books appears on this site."),
             ("Reading programme 2026", "A table of dates and portions from the printed programme of the Church of St Mary & St Mina, Minya al-Qamh. The table is a schedule of facts; this site claims no ownership of it."),
         ]
         head = "Rights and use"
@@ -1107,7 +1121,9 @@ def synaxarion_page(snapshot, month: int, day: int, lang: str, base: str) -> tup
 
     title = "%s | %s" % (syn.day_title(month, day, lang), SITE_NAME[lang])
     description = (items[0]["text"][:155] + "…") if items else syn.day_title(month, day, lang)
-    return path, shell(lang, path, title, description, "".join(body), base)
+    return path, shell(
+        lang, path, title, description, "".join(body), base, sources=[SYN_SOURCE_URL]
+    )
 
 
 def occasions_page(index: dict, lang: str, base: str) -> tuple[str, str]:
@@ -1370,6 +1386,7 @@ def rite_book_page(slug: str, lang: str, base: str) -> tuple[str, str]:
 
 
 BIBLE_SOURCE_URL = "https://st-takla.org/Bibles/Download-Arabic-Bible-Doc.html"
+SYN_SOURCE_URL = "https://github.com/pierresaid/katameros-api"
 
 
 def bible_attribution(lang: str) -> str:
