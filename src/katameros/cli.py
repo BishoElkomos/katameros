@@ -258,7 +258,6 @@ def build(args) -> int:
     for asset in (
         "style.css",
         "site.js",
-        "hymns.js",
         "sw.js",
         "favicon.svg",
         "manifest.webmanifest",

@@ -26,7 +26,6 @@ import os
 import re
 
 from . import agpeya as agp
-from . import hymns as hym
 from . import rites as rit
 from . import bible as bib
 from . import calendar as cal
@@ -1494,96 +1493,6 @@ def search_page(lang: str, base: str) -> tuple[str, str]:
     )
     return path, shell(lang, path, title, description, "".join(body), base)
 
-
-def hymns_page(lang: str, base: str) -> tuple[str, str]:
-    """The hymn index: a filterable table of names, books and pages, no text."""
-    rows = hym.rows()
-    seasons = sorted({r["book"] for r in rows})
-    kinds = sorted({r["kind"] for r in rows})
-    tunes = sorted({r["tune"] for r in rows})
-    notations = sorted({r["notation"] for r in rows})
-    total = digits(len(rows), lang)
-
-    def options(values):
-        return "".join('<option value="%s">%s</option>' % (esc(v), esc(v)) for v in values)
-
-    body = ['<section class="page-head">']
-    body.append("<h1>%s</h1>" % "فهرس الألحان"
-                if lang == "ar" else "<h1>Hymn index</h1>")
-    if lang == "ar":
-        body.append(
-            '<div class="h-intro">'
-            "<h2>عن هذا الفهرس</h2>"
-            "<p>فهرس لأسماء الألحان في خمسة عشر كتابًا من كتب الألحان المطبوعة، ومع كل اسم: "
-            "الكتاب الذي ورد فيه، ورقم الصفحة المطبوعة، ونوعه (لحن أو ترتيب أو قراءة)، "
-            "والطقس الذي يُقال فيه.</p>"
-            "<h2>فيمَ يفيد</h2>"
-            "<p>تجد اللحن بالاسم في لحظة، وتعرف ألحان عيد أو طقس بعينه، ويصير أساسًا لربط "
-            "كل يوم في القطمارس بألحانه.</p>"
-            "<p><strong>تنبيه:</strong> الفهرس بيانات فقط — أسماء وصفحات وأنواع، "
-            "ولا يتضمن أي نص من نصوص الألحان.</p>"
-            "<h2>الاستخدام</h2>"
-            "<p>اكتب جزءًا من الاسم، أو اختر الكتاب أو النوع أو الطقس. "
-            "الافتراضي يعرض الأسماء المتحققة فقط؛ لرؤية ما هو تحت المراجعة اختر «الكل» "
-            "في فلتر الحالة.</p>"
-            "</div>"
-        )
-    else:
-        body.append(
-            '<div class="h-intro">'
-            "<h2>About this index</h2>"
-            "<p>%s entries: hymn names, their books and their printed pages. Index data only, "
-            "no hymn text.</p>"
-            "</div>" % total
-        )
-    body.append("</section>")
-    body.append(
-        '<section class="filters">'
-        '<label>%s<input id="h-q" type="search" autocomplete="off" placeholder="%s"/></label>'
-        '<label>%s<select id="h-state">'
-        '<option value="all">%s</option>'
-        '<option value="verified" selected>%s</option>'
-        "</select></label>"
-        '<label>%s<select id="h-book"><option value="">%s</option>%s</select></label>'
-        '<label>%s<select id="h-kind"><option value="">%s</option>%s</select></label>'
-        '<label>%s<select id="h-tune"><option value="">%s</option>%s</select></label>'
-        '<p class="count" id="h-count"></p>'
-        "</section>"
-        % (
-            "ابحث باسم اللحن",
-            "مزمور، ذكصولوجية، أوشية…",
-            "الحالة",
-            "الكل",
-            "متحقق فقط",
-            "الكتاب",
-            "كل الكتب",
-            options(seasons),
-            "النوع",
-            "كل الأنواع",
-            options(kinds),
-            "الطقس",
-            "كل الطقوس",
-            options(tunes),
-        )
-    )
-    body.append(
-        '<p class="h-note" id="h-note" hidden>%s</p>'
-        % "الأسماء غير المتحققة مستخرجة آليًا ومحتاجة مراجعة بشرية."
-    )
-    body.append(
-        '<section class="hymns"><table id="h-table"><thead><tr>'
-        "<th>%s</th><th>%s</th><th>%s</th><th>%s</th><th>%s</th>"
-        "</tr></thead><tbody></tbody></table></section>"
-        % ("اسم اللحن", "الكتاب", "الصفحة", "النوع", "الطقس")
-    )
-    body.append('<p class="note">%s</p>' % esc(hym.COPYRIGHT))
-    body.append('<noscript><p>%s</p></noscript>'
-                % "الفهرس بيتفلتر بالجافاسكريبت. من غيرها تقدر تشوف كل البنود في /hymns.json.")
-    body.append('<script src="/assets/hymns.js" defer></script>')
-    path = "/hymns"
-    title = "فهرس الألحان | القطمارس"
-    description = "فهرس ألحان الكنيسة القبطية: الاسم والكتاب والصفحة والنوع والطقس، مع فلترة بالكتاب والنوع والطقس."
-    return path, shell(lang, path, title, description, "".join(body), base)
 
 
 def rites_index_page(lang: str, base: str) -> tuple[str, str]:
