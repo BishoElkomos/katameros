@@ -5,7 +5,8 @@
 :root {
   --ink: #1b2436;
   --ink-soft: #4a5468;
-  --gold: #b8892f;
+  --gold: #8a6418;        /* AA on paper and on the cards (5.1 : 1) */
+  --gold-bright: #b8892f; /* the same gold, for rules and marks, not for text */
   --paper: #fbf9f4;
   --card: #ffffff;
   --line: #e6e0d4;
@@ -211,6 +212,11 @@ footer nav { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 8px; }
 .reading-cards li.wide { grid-column: 1 / -1; }
 .reading-cards li.wide a { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
 .upcoming, .whatsnew { margin-top: 34px; }
+.synax-today { margin-bottom: 34px; }
+.synax-today h2 { font-size: clamp(20px, 4vw, 26px); margin: 6px 0 4px; }
+.synax-today h3 { font-size: 18px; margin: 18px 0 8px; color: var(--ink); }
+.synax-archive { border-top: 1px solid var(--line); padding-top: 18px; }
+.synax-archive h2 { font-size: 18px; margin: 0 0 12px; }
 
 /* the Agpeya index: compact cards that say what each hour is and when it falls */
 .months.hours { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
@@ -296,6 +302,8 @@ footer nav { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 8px; }
     --paper: #12161f;
     --card: #1a202b;
     --line: #2a3140;
+    --gold: #c99a3f;        /* AA on the dark paper (6.4 : 1) */
+    --gold-bright: #e0b566;
   }
   .top { background: #0c1017; }
   a { color: #8db4ee; }

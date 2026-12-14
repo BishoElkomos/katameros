@@ -183,7 +183,12 @@ def build(args) -> int:
                 path, page = render.agpeya_page(item["slug"], lang, args.base)
                 _write_file(out, path.lstrip("/") + ".html", page)
                 count += 1
-        path, page = render.synaxarion_index_page(snapshot, lang, args.base)
+        path, page = render.synaxarion_index_page(
+            snapshot,
+            lang,
+            args.base,
+            args.today and _dt.date.fromisoformat(args.today) or _dt.date.today(),
+        )
         _write_file(out, path.lstrip("/") + ".html", page)
         count += 1
         table = snapshot.synaxarium.get(render.syn.LANG_KEY[lang], {})

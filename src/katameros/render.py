@@ -182,7 +182,9 @@ def shell(
     ordered = ordered_nav(lang)
     # The three the reader reaches for stay in the bar; the rest open from "more"
     # on a phone, where eight links would take two rows.
-    head, tail = ordered[:3], ordered[3:]
+    head, tail = ordered[:3], ordered[3:] + [
+        ("/rights" if lang == "ar" else "/en/rights", "حقوق واستخدام" if lang == "ar" else "Rights and use")
+    ]
     nav_items = "".join(_nav_link(href, label) for href, label in head)
     if tail:
         nav_items += (
@@ -298,17 +300,10 @@ def shell(
             if lang == "ar"
             else "Katameros — prepared by %s" % AUTHOR_EN
         ),
-        footlabel="روابط إضافية" if lang == "ar" else "More links",
-        foot="".join(
-            ['<a href="%s">%s</a>' % (href, label) for href, label in NAV[lang]]
-            + [
-                '<a href="%s">%s</a>'
-                % (
-                    "/rights" if lang == "ar" else "/en/rights",
-                    "حقوق واستخدام" if lang == "ar" else "Rights and use",
-                )
-            ]
-        ),
+        footlabel="روابط أساسية" if lang == "ar" else "Main links",
+        # the footer repeats the three the bar carries, and nothing that is not
+        # reachable from the bar: rights sits in its "more"
+        foot="".join(['<a href="%s">%s</a>' % (href, label) for href, label in ordered[:3]]),
     )
 
 
@@ -1246,8 +1241,25 @@ def rights_page(lang: str, base: str) -> tuple[str, str]:
     return path, shell(lang, path, title, lede[:150], "".join(body), base)
 
 
-def synaxarion_index_page(snapshot, lang: str, base: str) -> tuple[str, str]:
-    """Every day of the Coptic year that has a Synaxarium entry."""
+def _shift_coptic_day(year: int, month: int, day: int, delta: int) -> tuple:
+    """The Coptic day ``delta`` days away, across month and year edges."""
+    month_length = cal.coptic_month_length(year, month)
+    day += delta
+    if day < 1:
+        month -= 1
+        if month < 1:
+            year, month = year - 1, 13
+        day = cal.coptic_month_length(year, month)
+    elif day > month_length:
+        month += 1
+        if month > 13:
+            year, month = year + 1, 1
+        day = 1
+    return year, month, day
+
+
+def synaxarion_index_page(snapshot, lang: str, base: str, today=None) -> tuple[str, str]:
+    """Today's Synaxarium in full, then every day of the Coptic year."""
     from . import synaxarion as syn
 
     table = snapshot.synaxarium.get(syn.LANG_KEY[lang], {})
@@ -1273,6 +1285,55 @@ def synaxarion_index_page(snapshot, lang: str, base: str) -> tuple[str, str]:
         )
     )
     body.append("</section>")
+
+    if today is not None:
+        year, month, day = cal.to_coptic(today)
+        prev_year, prev_month, prev_day = _shift_coptic_day(year, month, day, -1)
+        next_year, next_month, next_day = _shift_coptic_day(year, month, day, 1)
+        body.append('<section class="synax-today">')
+        body.append(
+            '<p class="eyebrow">%s</p>' % ("سنكسار اليوم" if lang == "ar" else "Today's Synaxarium")
+        )
+        body.append(
+            "<h2>%s</h2>" % esc(syn.day_title(month, day, lang))
+        )
+        body.append(
+            '<p class="coptic">%s <span class="sep">—</span> %s</p>'
+            % (esc(coptic_label(today, lang)), esc(gregorian_label(today, lang)))
+        )
+        items = syn.entries(snapshot, month, day, lang)
+        if items:
+            for item in items:
+                body.append('<section class="synaxarion-entry">')
+                if item.get("title"):
+                    body.append("<h3>%s</h3>" % esc(item["title"]))
+                body.append(item["html"])
+                body.append(
+                    '<p class="entry-source">%s</p>' % esc(syn.entry_source(item, lang))
+                )
+                body.append("</section>")
+        else:
+            body.append(
+                '<p class="note">%s</p>'
+                % esc("ناقص: مفيش سيرة مسجّلة لهذا اليوم في المصدر." if lang == "ar" else "Missing: no life recorded for this day in the source.")
+            )
+        nav = [
+            '<a rel="prev" href="/synaxarion/%d/%d">→ %s</a>'
+            % (
+                prev_month,
+                prev_day,
+                "سنكسار أمس" if lang == "ar" else "Yesterday",
+            ),
+            '<a rel="next" href="/synaxarion/%d/%d">%s ←</a>'
+            % (next_month, next_day, "سنكسار غدًا" if lang == "ar" else "Tomorrow"),
+        ]
+        body.append('<nav class="day-nav">%s</nav>' % "".join(nav))
+        body.append("</section>")
+
+    body.append(
+        '<section class="synax-archive"><h2>%s</h2>'
+        % ("أرشيف أيام السنة" if lang == "ar" else "Every day of the year")
+    )
     for month in sorted(days_by_month):
         body.append('<section class="month-block">')
         body.append("<h2>%s</h2>" % esc(cal.month_name(month, lang)))
@@ -1289,6 +1350,7 @@ def synaxarion_index_page(snapshot, lang: str, base: str) -> tuple[str, str]:
             )
         body.append("</ul>")
         body.append("</section>")
+    body.append("</section>")
     body.append('<p class="source">%s</p>' % syn.ATTRIBUTION[lang])
 
     path = "/synaxarion" if lang == "ar" else "/en/synaxarion"
