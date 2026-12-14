@@ -80,6 +80,23 @@ class GeneratedSite(unittest.TestCase):
         self.assertIn("Romans", page)
         self.assertNotIn("بُولُسُ", page)
 
+    def test_home_shows_the_readings_as_cards(self):
+        page = self.read("index.html")
+        self.assertIn('class="reading-cards"', page)
+        self.assertGreaterEqual(page.count('<li><a href="/'), 3)
+
+    def test_home_fills_the_page_below_the_browse_cards(self):
+        page = self.read("index.html")
+        self.assertIn("أقسام الموقع", page)
+        # the three-day test build has no titled day ahead, so the upcoming block
+        # is checked in tests/test_home.py against a synthetic index
+        self.assertNotIn('<section class="upcoming"></section>', page)
+
+    def test_the_nav_keeps_three_links_and_the_rest_behind_more(self):
+        page = self.read("index.html")
+        self.assertIn('class="nav-toggle"', page)
+        self.assertIn("المزيد", page)
+
     def test_sitemap_covers_both_languages(self):
         sitemap = self.read("sitemap.xml")
         self.assertIn("/2026-12-13</loc>", sitemap)

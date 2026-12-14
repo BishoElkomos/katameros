@@ -767,7 +767,7 @@ def home_page(snapshot, day, lang: str, base: str, index: dict) -> tuple[str, st
     upcoming = []
     for offset in range(1, 150):
         later = day + _dt.timedelta(days=offset)
-        info = index.get(later.isoformat())
+        info = index.get(later)
         if info and info.get("title"):
             upcoming.append((later, info))
         if len(upcoming) >= 4:
