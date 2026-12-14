@@ -1465,6 +1465,25 @@ def search_page(lang: str, base: str) -> tuple[str, str]:
             "2026-12-13 أو كيهك أو عيد الميلاد" if lang == "ar" else "2026-12-13, Kiahk, Christmas",
         )
     )
+    if lang == "ar":
+        body.append('<section class="whatsnew"><h2>%s</h2><ul class="cards">' % "أو ابدأ من هنا")
+        for href, name, note in (
+            ("/calendar/%d" % cal.to_coptic(_dt.date.today())[0], "التقويم القبطي", "شهور السنة وأيامها"),
+            ("/occasions", "الأعياد والأصوام", "كل يوم له اسم مناسبة"),
+            ("/synaxarion", "السنكسار", "سنكسار اليوم بالنص الكامل"),
+            ("/agpeya", "الأجبية", "صلوات السواعي الثماني"),
+        ):
+            body.append(
+                '<li><a href="%s"><b>%s</b><span>%s</span></a></li>' % (href, esc(name), esc(note))
+            )
+        body.append("</ul></section>")
+        body.append(
+            '<section class="whatsnew"><h2>%s</h2><p class="note">%s</p></section>'
+            % (
+                "أمثلة تكتبها",
+                "«عيد الميلاد» · «كيهك» · «صوم يونان» · «2026-12-13» · «مزامير» — اكتب جزءًا من الاسم والنتيجة تظهر تحتها.",
+            )
+        )
     body.append('<script src="/assets/site.js" defer></script>')
     path = "/search" if lang == "ar" else "/en/search"
     title = "بحث | القطمارس" if lang == "ar" else "Search | Katameros"
