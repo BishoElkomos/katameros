@@ -951,17 +951,68 @@ def calendar_month_page(year: int, month: int, lang: str, base: str, index: dict
     return path, shell(lang, path, title, description, "".join(body), base)
 
 
+#: The hours the church prays in daylight, and the ones after sunset.
+AGPEYA_DAY = {"prime", "terce", "sext", "none"}
+
+_TIME_RE = re.compile(r"[^.،\n]{0,20}تقابل[^.،\n]{0,60}")
+
+
+def agpeya_time_hint(item: dict) -> str:
+    """The hour's own statement of which clock hour it matches, if it makes one.
+
+    The book says it in its own words («وتقابل الثانية عشرة ظهرا بالتوقيت
+    الإفرنجي»), so the card repeats that line instead of inventing a time.
+    """
+    text = " ".join(
+        paragraph for section in item["sections"] for paragraph in section.get("paragraphs", [])
+    )
+    match = _TIME_RE.search(text)
+    return match.group(0).strip(" .،") if match else ""
+
+
+def agpeya_first_line(item: dict) -> str:
+    """The opening line of the prayer, for the card."""
+    for section in item["sections"]:
+        for paragraph in section.get("paragraphs", []):
+            text = paragraph.strip()
+            if len(text) > 40:
+                return text
+    return ""
+
+
 def agpeya_index_page(lang: str, base: str) -> tuple[str, str]:
     body = ['<section class="page-head">']
     body.append('<p class="eyebrow">القطمارس</p>')
     body.append("<h1>الأجبية</h1>")
-    body.append('<p class="lede">صلوات الأجبية السبع، كل صلاة في صفحتها.</p>')
+    body.append(
+        '<p class="lede">%s</p>'
+        % esc("صلوات الأجبية الثماني بترتيبها في اليوم: أربع نهارية وأربع بعد الغروب، كل صلاة في صفحتها بالنص الكامل.")
+    )
     body.append("</section>")
-    body.append('<ul class="months">')
+    body.append('<ul class="months hours">')
     for item in agp.hours():
+        day = item["slug"] in AGPEYA_DAY
+        hint = agpeya_time_hint(item)
+        first = agpeya_first_line(item)
         body.append(
-            '<li><a href="/agpeya/%s"><b>صلاة %s</b><span>%d قطعة</span></a></li>'
-            % (item["slug"], esc(item["name_ar"]), len(item["sections"]))
+            '<li class="hour %s"><a href="/agpeya/%s">'
+            '<b>صلاة %s</b>'
+            '<span class="tag">%s</span>'
+            '%s%s'
+            '<span class="meta">%s</span>'
+            "</a></li>"
+            % (
+                "day" if day else "night",
+                item["slug"],
+                esc(item["name_ar"]),
+                "نهارية" if day else "مساء وليل",
+                ('<span class="when">%s</span>' % esc(hint)) if hint else "",
+                ('<span class="snip">%s</span>' % esc(first)) if first else "",
+                esc(
+                    "%d قطعة · %d كلمة"
+                    % (len(item["sections"]), item.get("words", 0))
+                ),
+            )
         )
     body.append("</ul>")
     path = "/agpeya"
