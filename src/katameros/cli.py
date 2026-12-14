@@ -339,6 +339,9 @@ def check(args) -> int:
                     continue
                 if "st-takla.org" in url:
                     continue
+                # the hymn index now lives on the Coptic Corner site
+                if "copticcorner.pages.dev" in url:
+                    continue
                 problems.append("%s: unexpected external link %s" % (relative, url))
             if 'dir="rtl"' not in text and not relative.startswith("en/"):
                 problems.append("%s: Arabic page is not right-to-left" % relative)
