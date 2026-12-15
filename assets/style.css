@@ -213,6 +213,8 @@ footer nav { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 8px; }
 .reading-cards li.wide a { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
 .upcoming, .whatsnew { margin-top: 34px; }
 .synax-today { margin-bottom: 34px; }
+.rd { display: inline-block; margin: 0 0 2px; font-size: 14px; }
+.rd b { color: var(--gold); font-weight: 600; margin-inline-end: 4px; }
 .synax-today h2 { font-size: clamp(20px, 4vw, 26px); margin: 6px 0 4px; }
 .synax-today h3 { font-size: 18px; margin: 18px 0 8px; color: var(--ink); }
 .synax-archive { border-top: 1px solid var(--line); padding-top: 18px; }

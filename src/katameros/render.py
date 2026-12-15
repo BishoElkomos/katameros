@@ -1597,8 +1597,14 @@ def rite_book_page(slug: str, lang: str, base: str) -> tuple[str, str]:
             % (esc("العيد"), esc("التاريخ القبطي"), esc("القراءات"), esc("القطمارس"))
         )
         for entry in feast_entries:
-            refs = " · ".join(
-                "%s %s" % (reading["book"], reading["ref"]) for reading in entry["readings"]
+            refs = "<br/>".join(
+                '<span class="rd"><b>%s</b> %s <span dir="ltr">%s</span></span>'
+                % (
+                    esc(reading_label(reading["type"], lang)),
+                    esc(reading["book"]),
+                    esc(digits(reading["ref"], lang)),
+                )
+                for reading in entry["readings"]
             )
             body.append(
                 '<tr><td>%s</td><td>%s</td><td>%s</td><td><a href="/%s">%s</a></td></tr>'
@@ -1610,7 +1616,7 @@ def rite_book_page(slug: str, lang: str, base: str) -> tuple[str, str]:
                             lang,
                         )
                     ),
-                    esc(refs or "—"),
+                    refs or esc("—"),
                     esc(entry["gregorian"]),
                     esc("اليوم"),
                 )
