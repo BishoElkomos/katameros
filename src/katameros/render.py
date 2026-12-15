@@ -1578,6 +1578,45 @@ def rite_book_page(slug: str, lang: str, base: str) -> tuple[str, str]:
             % (esc(section["title"]), esc(digits(str(section["page"]), lang)))
         )
     body.append("</tbody></table>")
+
+    feast_entries = rit.book_readings(item["id"])
+    if feast_entries:
+        body.append(
+            "<h2>%s</h2>" % esc("قراءات الأعياد من القطمارس")
+        )
+        body.append(
+            '<p class="note">%s</p>'
+            % esc(
+                "قراءات القطمارس لكل عيد بيخدمه الكتاب، مع لينك اليوم. "
+                "الجدول ده بيانات القطمارس مربوطة بالكتاب — مش نص من الكتاب."
+            )
+        )
+        body.append('<table class="month"><thead><tr>')
+        body.append(
+            "<th>%s</th><th>%s</th><th>%s</th><th>%s</th></tr></thead><tbody>"
+            % (esc("العيد"), esc("التاريخ القبطي"), esc("القراءات"), esc("القطمارس"))
+        )
+        for entry in feast_entries:
+            refs = " · ".join(
+                "%s %s" % (reading["book"], reading["ref"]) for reading in entry["readings"]
+            )
+            body.append(
+                '<tr><td>%s</td><td>%s</td><td>%s</td><td><a href="/%s">%s</a></td></tr>'
+                % (
+                    esc(entry["feast"]),
+                    esc(
+                        digits(
+                            "%d %s" % (entry["coptic_day"], cal.month_name(entry["coptic_month"], lang)),
+                            lang,
+                        )
+                    ),
+                    esc(refs or "—"),
+                    esc(entry["gregorian"]),
+                    esc("اليوم"),
+                )
+            )
+        body.append("</tbody></table>")
+
     body.append('<p class="note">%s</p>' % esc(rit.notice()))
     body.append('<p class="note">%s</p>' % esc("المصدر: " + item["toc"] + "."))
     if item.get("note"):

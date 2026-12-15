@@ -1,0 +1,1017 @@
+{
+ "coptic_year": 1743,
+ "books": {
+  "cross-entry-bishara": [
+   {
+    "title": "عيد الصليب",
+    "coptic_day": 17,
+    "coptic_month": 1,
+    "gregorian": "2026-09-27",
+    "readings": [
+     {
+      "type": 1,
+      "service": "العشية",
+      "book": "مزامير",
+      "ref": "4:6-8"
+     },
+     {
+      "type": 2,
+      "service": "العشية",
+      "book": "يوحنا",
+      "ref": "8:28-42"
+     },
+     {
+      "type": 1,
+      "service": "باكر",
+      "book": "مزامير",
+      "ref": "60:4-5"
+     },
+     {
+      "type": 2,
+      "service": "باكر",
+      "book": "يوحنا",
+      "ref": "12:26-36"
+     },
+     {
+      "type": 3,
+      "service": "قداس",
+      "book": "1 كورنثوس",
+      "ref": "1:17-31"
+     },
+     {
+      "type": 4,
+      "service": "قداس",
+      "book": "1 بطرس",
+      "ref": "2:11-25"
+     },
+     {
+      "type": 5,
+      "service": "قداس",
+      "book": "اعمال",
+      "ref": "10:34-43"
+     },
+     {
+      "type": 1,
+      "service": "قداس",
+      "book": "مزامير",
+      "ref": "65:1-2"
+     },
+     {
+      "type": 2,
+      "service": "قداس",
+      "book": "يوحنا",
+      "ref": "10:22-38"
+     }
+    ],
+    "feast": "عيد الصليب",
+    "date_source": "book"
+   },
+   {
+    "title": "عيد البشارة",
+    "coptic_day": 29,
+    "coptic_month": 7,
+    "gregorian": "2027-04-07",
+    "readings": [
+     {
+      "type": 1,
+      "service": "العشية",
+      "book": "مزامير",
+      "ref": "144:5,7"
+     },
+     {
+      "type": 2,
+      "service": "العشية",
+      "book": "لوقا",
+      "ref": "7:36-50"
+     },
+     {
+      "type": 1,
+      "service": "باكر",
+      "book": "مزامير",
+      "ref": "72:6-7"
+     },
+     {
+      "type": 2,
+      "service": "باكر",
+      "book": "لوقا",
+      "ref": "11:20-28"
+     },
+     {
+      "type": 3,
+      "service": "قداس",
+      "book": "رومية",
+      "ref": "3:1-31"
+     },
+     {
+      "type": 4,
+      "service": "قداس",
+      "book": "1 يوحنا",
+      "ref": "1:1-10"
+     },
+     {
+      "type": 4,
+      "service": "قداس",
+      "book": "1 يوحنا",
+      "ref": "2:1-6"
+     },
+     {
+      "type": 5,
+      "service": "قداس",
+      "book": "اعمال",
+      "ref": "7:23-34"
+     },
+     {
+      "type": 1,
+      "service": "قداس",
+      "book": "مزامير",
+      "ref": "45:10-11"
+     },
+     {
+      "type": 2,
+      "service": "قداس",
+      "book": "لوقا",
+      "ref": "1:26-38"
+     }
+    ],
+    "feast": "البشارة (٢٩ برمهات)",
+    "date_source": "book"
+   }
+  ],
+  "nativity-circumcision": [
+   {
+    "title": "برامون الميلاد",
+    "coptic_day": 28,
+    "coptic_month": 4,
+    "gregorian": "2027-01-06",
+    "readings": [
+     {
+      "type": 1,
+      "service": "العشية",
+      "book": "مزامير",
+      "ref": "50:2,23"
+     },
+     {
+      "type": 2,
+      "service": "العشية",
+      "book": "متى",
+      "ref": "1:1-17"
+     },
+     {
+      "type": 1,
+      "service": "باكر",
+      "book": "مزامير",
+      "ref": "76:1-2"
+     },
+     {
+      "type": 2,
+      "service": "باكر",
+      "book": "متى",
+      "ref": "1:18-25"
+     },
+     {
+      "type": 3,
+      "service": "قداس",
+      "book": "غلاطية",
+      "ref": "3:15-29"
+     },
+     {
+      "type": 3,
+      "service": "قداس",
+      "book": "غلاطية",
+      "ref": "4:1-18"
+     },
+     {
+      "type": 4,
+      "service": "قداس",
+      "book": "1 يوحنا",
+      "ref": "4:1-14"
+     },
+     {
+      "type": 5,
+      "service": "قداس",
+      "book": "اعمال",
+      "ref": "13:13-25"
+     },
+     {
+      "type": 1,
+      "service": "قداس",
+      "book": "مزامير",
+      "ref": "110:3"
+     },
+     {
+      "type": 2,
+      "service": "قداس",
+      "book": "لوقا",
+      "ref": "2:1-20"
+     }
+    ],
+    "feast": "برمون الميلاد",
+    "date_source": "book"
+   },
+   {
+    "title": "عيد الميلاد",
+    "coptic_day": 29,
+    "coptic_month": 4,
+    "gregorian": "2027-01-07",
+    "readings": [
+     {
+      "type": 1,
+      "service": "العشية",
+      "book": "مزامير",
+      "ref": "72:10"
+     },
+     {
+      "type": 2,
+      "service": "العشية",
+      "book": "لوقا",
+      "ref": "3:23-38"
+     },
+     {
+      "type": 1,
+      "service": "باكر",
+      "book": "مزامير",
+      "ref": "72:15"
+     },
+     {
+      "type": 2,
+      "service": "باكر",
+      "book": "يوحنا",
+      "ref": "1:14-17"
+     },
+     {
+      "type": 3,
+      "service": "قداس",
+      "book": "عبرانيين",
+      "ref": "1:1-14"
+     },
+     {
+      "type": 3,
+      "service": "قداس",
+      "book": "عبرانيين",
+      "ref": "2:1-4"
+     },
+     {
+      "type": 4,
+      "service": "قداس",
+      "book": "2 بطرس",
+      "ref": "1:12-17"
+     },
+     {
+      "type": 5,
+      "service": "قداس",
+      "book": "اعمال",
+      "ref": "13:26-33"
+     },
+     {
+      "type": 1,
+      "service": "قداس",
+      "book": "مزامير",
+      "ref": "2:7-8"
+     },
+     {
+      "type": 2,
+      "service": "قداس",
+      "book": "متى",
+      "ref": "2:1-12"
+     }
+    ],
+    "feast": "عيد الميلاد المجيد (٢٩ كيهك)",
+    "date_source": "book"
+   },
+   {
+    "title": "عيد الختان",
+    "coptic_day": 6,
+    "coptic_month": 5,
+    "gregorian": "2027-01-14",
+    "readings": [
+     {
+      "type": 1,
+      "service": "العشية",
+      "book": "مزامير",
+      "ref": "116:16-19"
+     },
+     {
+      "type": 2,
+      "service": "العشية",
+      "book": "لوقا",
+      "ref": "2:15-20"
+     },
+     {
+      "type": 1,
+      "service": "باكر",
+      "book": "مزامير",
+      "ref": "66:13-15"
+     },
+     {
+      "type": 2,
+      "service": "باكر",
+      "book": "لوقا",
+      "ref": "2:40-52"
+     },
+     {
+      "type": 3,
+      "service": "قداس",
+      "book": "فيلبي",
+      "ref": "3:1-12"
+     },
+     {
+      "type": 4,
+      "service": "قداس",
+      "book": "2 بطرس",
+      "ref": "1:12-21"
+     },
+     {
+      "type": 5,
+      "service": "قداس",
+      "book": "اعمال",
+      "ref": "15:13-21"
+     },
+     {
+      "type": 1,
+      "service": "قداس",
+      "book": "مزامير",
+      "ref": "50:14,23"
+     },
+     {
+      "type": 2,
+      "service": "قداس",
+      "book": "لوقا",
+      "ref": "2:21-39"
+     }
+    ],
+    "feast": "عيد الختان (٦ طوبة)",
+    "date_source": "book"
+   }
+  ],
+  "epiphany-qana": [
+   {
+    "title": "برامون الغطاس",
+    "coptic_day": 10,
+    "coptic_month": 5,
+    "gregorian": "2027-01-18",
+    "readings": [
+     {
+      "type": 1,
+      "service": "العشية",
+      "book": "مزامير",
+      "ref": "42:2,5"
+     },
+     {
+      "type": 2,
+      "service": "العشية",
+      "book": "متى",
+      "ref": "4:12-22"
+     },
+     {
+      "type": 1,
+      "service": "باكر",
+      "book": "مزامير",
+      "ref": "42:7,8"
+     },
+     {
+      "type": 2,
+      "service": "باكر",
+      "book": "يوحنا",
+      "ref": "3:22-29"
+     },
+     {
+      "type": 3,
+      "service": "قداس",
+      "book": "1 كورنثوس",
+      "ref": "1:1-17"
+     },
+     {
+      "type": 4,
+      "service": "قداس",
+      "book": "2 بطرس",
+      "ref": "1:12-19"
+     },
+     {
+      "type": 5,
+      "service": "قداس",
+      "book": "اعمال",
+      "ref": "16:25-34"
+     },
+     {
+      "type": 1,
+      "service": "قداس",
+      "book": "مزامير",
+      "ref": "45:2"
+     },
+     {
+      "type": 2,
+      "service": "قداس",
+      "book": "لوقا",
+      "ref": "3:1-18"
+     }
+    ],
+    "feast": "برمون الغطاس",
+    "date_source": "book"
+   },
+   {
+    "title": "عيد الغطاس",
+    "coptic_day": 11,
+    "coptic_month": 5,
+    "gregorian": "2027-01-19",
+    "readings": [
+     {
+      "type": 1,
+      "service": "العشية",
+      "book": "مزامير",
+      "ref": "42:6,11"
+     },
+     {
+      "type": 2,
+      "service": "العشية",
+      "book": "متى",
+      "ref": "3:1-12"
+     },
+     {
+      "type": 1,
+      "service": "باكر",
+      "book": "مزامير",
+      "ref": "29:3-4"
+     },
+     {
+      "type": 2,
+      "service": "باكر",
+      "book": "مرقس",
+      "ref": "1:1-11"
+     },
+     {
+      "type": 3,
+      "service": "قداس",
+      "book": "تيطس",
+      "ref": "2:11-15"
+     },
+     {
+      "type": 3,
+      "service": "قداس",
+      "book": "تيطس",
+      "ref": "3:1-7"
+     },
+     {
+      "type": 4,
+      "service": "قداس",
+      "book": "1 يوحنا",
+      "ref": "5:5-21"
+     },
+     {
+      "type": 5,
+      "service": "قداس",
+      "book": "اعمال",
+      "ref": "18:24-28"
+     },
+     {
+      "type": 5,
+      "service": "قداس",
+      "book": "اعمال",
+      "ref": "19:1-6"
+     },
+     {
+      "type": 1,
+      "service": "قداس",
+      "book": "مزامير",
+      "ref": "118:26,28"
+     },
+     {
+      "type": 2,
+      "service": "قداس",
+      "book": "يوحنا",
+      "ref": "1:18-34"
+     }
+    ],
+    "feast": "عيد الغطاس المجيد (١١ طوبة)",
+    "date_source": "book"
+   },
+   {
+    "title": "عرس قانا الجليل",
+    "coptic_day": 13,
+    "coptic_month": 5,
+    "gregorian": "2027-01-21",
+    "readings": [
+     {
+      "type": 1,
+      "service": "العشية",
+      "book": "مزامير",
+      "ref": "4:7-8"
+     },
+     {
+      "type": 2,
+      "service": "العشية",
+      "book": "متى",
+      "ref": "19:1-12"
+     },
+     {
+      "type": 1,
+      "service": "باكر",
+      "book": "مزامير",
+      "ref": "104:15,24"
+     },
+     {
+      "type": 2,
+      "service": "باكر",
+      "book": "يوحنا",
+      "ref": "4:43-54"
+     },
+     {
+      "type": 3,
+      "service": "قداس",
+      "book": "رومية",
+      "ref": "6:3-16"
+     },
+     {
+      "type": 4,
+      "service": "قداس",
+      "book": "1 يوحنا",
+      "ref": "2:20-25"
+     },
+     {
+      "type": 5,
+      "service": "قداس",
+      "book": "اعمال",
+      "ref": "8:3-13"
+     },
+     {
+      "type": 1,
+      "service": "قداس",
+      "book": "مزامير",
+      "ref": "77:14-16"
+     },
+     {
+      "type": 2,
+      "service": "قداس",
+      "book": "يوحنا",
+      "ref": "2:1-11"
+     }
+    ],
+    "feast": "عرس قانا الجليل",
+    "date_source": "title"
+   }
+  ],
+  "theotokos-transfiguration": [
+   {
+    "title": "",
+    "coptic_day": 3,
+    "coptic_month": 4,
+    "gregorian": "2026-12-12",
+    "readings": [
+     {
+      "type": 1,
+      "service": "العشية",
+      "book": "مزامير",
+      "ref": "87:3,5,7"
+     },
+     {
+      "type": 2,
+      "service": "العشية",
+      "book": "لوقا",
+      "ref": "10:38-42"
+     },
+     {
+      "type": 1,
+      "service": "باكر",
+      "book": "مزامير",
+      "ref": "48:8,1"
+     },
+     {
+      "type": 2,
+      "service": "باكر",
+      "book": "متى",
+      "ref": "12:35-50"
+     },
+     {
+      "type": 3,
+      "service": "قداس",
+      "book": "عبرانيين",
+      "ref": "9:1-12"
+     },
+     {
+      "type": 4,
+      "service": "قداس",
+      "book": "2 يوحنا",
+      "ref": "1:1-13"
+     },
+     {
+      "type": 5,
+      "service": "قداس",
+      "book": "اعمال",
+      "ref": "1:1-14"
+     },
+     {
+      "type": 1,
+      "service": "قداس",
+      "book": "مزامير",
+      "ref": "45:12-13"
+     },
+     {
+      "type": 2,
+      "service": "قداس",
+      "book": "لوقا",
+      "ref": "1:39-56"
+     }
+    ],
+    "feast": "دخول العذراء الهيكل (٣ كيهك)",
+    "date_source": "book"
+   },
+   {
+    "title": "عيد التجلي",
+    "coptic_day": 13,
+    "coptic_month": 12,
+    "gregorian": "2027-08-19",
+    "readings": [
+     {
+      "type": 1,
+      "service": "العشية",
+      "book": "مزامير",
+      "ref": "99:6-7"
+     },
+     {
+      "type": 2,
+      "service": "العشية",
+      "book": "لوقا",
+      "ref": "9:28-36"
+     },
+     {
+      "type": 1,
+      "service": "باكر",
+      "book": "مزامير",
+      "ref": "104:31-32"
+     },
+     {
+      "type": 2,
+      "service": "باكر",
+      "book": "متى",
+      "ref": "17:1-9"
+     },
+     {
+      "type": 3,
+      "service": "قداس",
+      "book": "كولوسي",
+      "ref": "1:1-23"
+     },
+     {
+      "type": 4,
+      "service": "قداس",
+      "book": "2 بطرس",
+      "ref": "1:12-21"
+     },
+     {
+      "type": 5,
+      "service": "قداس",
+      "book": "اعمال",
+      "ref": "7:44-60"
+     },
+     {
+      "type": 5,
+      "service": "قداس",
+      "book": "اعمال",
+      "ref": "8:1"
+     },
+     {
+      "type": 1,
+      "service": "قداس",
+      "book": "مزامير",
+      "ref": "87:1,2,5"
+     },
+     {
+      "type": 2,
+      "service": "قداس",
+      "book": "مرقس",
+      "ref": "9:2-13"
+     }
+    ],
+    "feast": "عيد التجلي (١٣ مسرى)",
+    "date_source": "book"
+   },
+   {
+    "title": "عيد صعود جسد العذراء",
+    "coptic_day": 16,
+    "coptic_month": 12,
+    "gregorian": "2027-08-22",
+    "readings": [
+     {
+      "type": 1,
+      "service": "العشية",
+      "book": "مزامير",
+      "ref": "5:7,11"
+     },
+     {
+      "type": 2,
+      "service": "العشية",
+      "book": "لوقا",
+      "ref": "11:27-36"
+     },
+     {
+      "type": 1,
+      "service": "باكر",
+      "book": "مزامير",
+      "ref": "15:1-2"
+     },
+     {
+      "type": 2,
+      "service": "باكر",
+      "book": "لوقا",
+      "ref": "24:1-12"
+     },
+     {
+      "type": 3,
+      "service": "قداس",
+      "book": "رومية",
+      "ref": "16:17-20"
+     },
+     {
+      "type": 4,
+      "service": "قداس",
+      "book": "1 بطرس",
+      "ref": "2:18-25"
+     },
+     {
+      "type": 4,
+      "service": "قداس",
+      "book": "1 بطرس",
+      "ref": "3:1-7"
+     },
+     {
+      "type": 5,
+      "service": "قداس",
+      "book": "اعمال",
+      "ref": "21:8-14"
+     },
+     {
+      "type": 1,
+      "service": "قداس",
+      "book": "مزامير",
+      "ref": "28:2,6"
+     },
+     {
+      "type": 2,
+      "service": "قداس",
+      "book": "مرقس",
+      "ref": "3:22-35"
+     }
+    ],
+    "feast": "عيد صعود جسد العذراء",
+    "date_source": "title"
+   }
+  ],
+  "jonah-great-lent": [
+   {
+    "title": "صوم نينوى",
+    "coptic_day": 15,
+    "coptic_month": 6,
+    "gregorian": "2027-02-22",
+    "readings": [
+     {
+      "type": 7,
+      "service": "العشية",
+      "book": "يونان",
+      "ref": "1:1-17"
+     },
+     {
+      "type": 1,
+      "service": "العشية",
+      "book": "مزامير",
+      "ref": "95:1-2"
+     },
+     {
+      "type": 2,
+      "service": "العشية",
+      "book": "لوقا",
+      "ref": "13:1-5"
+     },
+     {
+      "type": 1,
+      "service": "باكر",
+      "book": "مزامير",
+      "ref": "103:1,8"
+     },
+     {
+      "type": 2,
+      "service": "باكر",
+      "book": "متى",
+      "ref": "7:6-12"
+     },
+     {
+      "type": 3,
+      "service": "قداس",
+      "book": "رومية",
+      "ref": "6:17-23"
+     },
+     {
+      "type": 4,
+      "service": "قداس",
+      "book": "يهوذا",
+      "ref": "1:1-13"
+     },
+     {
+      "type": 5,
+      "service": "قداس",
+      "book": "اعمال",
+      "ref": "2:38-47"
+     },
+     {
+      "type": 1,
+      "service": "قداس",
+      "book": "مزامير",
+      "ref": "130:3-4"
+     },
+     {
+      "type": 2,
+      "service": "قداس",
+      "book": "متى",
+      "ref": "12:35-45"
+     }
+    ],
+    "feast": "صوم نينوى",
+    "date_source": "title"
+   },
+   {
+    "title": "فصح يونان",
+    "coptic_day": 18,
+    "coptic_month": 6,
+    "gregorian": "2027-02-25",
+    "readings": [
+     {
+      "type": 1,
+      "service": "باكر",
+      "book": "مزامير",
+      "ref": "30:10,11"
+     },
+     {
+      "type": 2,
+      "service": "باكر",
+      "book": "مرقس",
+      "ref": "8:10-21"
+     },
+     {
+      "type": 3,
+      "service": "قداس",
+      "book": "رومية",
+      "ref": "10:4-18"
+     },
+     {
+      "type": 4,
+      "service": "قداس",
+      "book": "1 بطرس",
+      "ref": "3:17-22"
+     },
+     {
+      "type": 5,
+      "service": "قداس",
+      "book": "اعمال",
+      "ref": "3:22-26"
+     },
+     {
+      "type": 1,
+      "service": "قداس",
+      "book": "مزامير",
+      "ref": "118:5,18"
+     },
+     {
+      "type": 2,
+      "service": "قداس",
+      "book": "يوحنا",
+      "ref": "2:13-25"
+     }
+    ],
+    "feast": "فصح يونان",
+    "date_source": "title"
+   },
+   {
+    "title": "السبت قبل الصوم الكبير",
+    "coptic_day": 27,
+    "coptic_month": 6,
+    "gregorian": "2027-03-06",
+    "readings": [
+     {
+      "type": 1,
+      "service": "العشية",
+      "book": "مزامير",
+      "ref": "17:1-2"
+     },
+     {
+      "type": 2,
+      "service": "العشية",
+      "book": "لوقا",
+      "ref": "17:3-6"
+     },
+     {
+      "type": 1,
+      "service": "باكر",
+      "book": "مزامير",
+      "ref": "119:49,52"
+     },
+     {
+      "type": 2,
+      "service": "باكر",
+      "book": "مرقس",
+      "ref": "13:33-37"
+     },
+     {
+      "type": 3,
+      "service": "قداس",
+      "book": "2 كورنثوس",
+      "ref": "6:14-18"
+     },
+     {
+      "type": 3,
+      "service": "قداس",
+      "book": "2 كورنثوس",
+      "ref": "7:1-16"
+     },
+     {
+      "type": 4,
+      "service": "قداس",
+      "book": "1 بطرس",
+      "ref": "1:1-12"
+     },
+     {
+      "type": 5,
+      "service": "قداس",
+      "book": "اعمال",
+      "ref": "21:1-14"
+     },
+     {
+      "type": 1,
+      "service": "قداس",
+      "book": "مزامير",
+      "ref": "95:1-2"
+     },
+     {
+      "type": 2,
+      "service": "قداس",
+      "book": "لوقا",
+      "ref": "13:1-5"
+     }
+    ],
+    "feast": "السبت قبل الصوم الكبير",
+    "date_source": "title"
+   },
+   {
+    "title": "الأحد قبل الصوم الكبير",
+    "coptic_day": 28,
+    "coptic_month": 6,
+    "gregorian": "2027-03-07",
+    "readings": [
+     {
+      "type": 1,
+      "service": "العشية",
+      "book": "مزامير",
+      "ref": "46:10"
+     },
+     {
+      "type": 2,
+      "service": "العشية",
+      "book": "مرقس",
+      "ref": "11:22-26"
+     },
+     {
+      "type": 1,
+      "service": "باكر",
+      "book": "مزامير",
+      "ref": "100:2-3"
+     },
+     {
+      "type": 2,
+      "service": "باكر",
+      "book": "لوقا",
+      "ref": "17:3-10"
+     },
+     {
+      "type": 3,
+      "service": "قداس",
+      "book": "2 كورنثوس",
+      "ref": "11:16-28"
+     },
+     {
+      "type": 4,
+      "service": "قداس",
+      "book": "2 بطرس",
+      "ref": "1:1-11"
+     },
+     {
+      "type": 5,
+      "service": "قداس",
+      "book": "اعمال",
+      "ref": "21:15-26"
+     },
+     {
+      "type": 1,
+      "service": "قداس",
+      "book": "مزامير",
+      "ref": "2:11,10"
+     },
+     {
+      "type": 2,
+      "service": "قداس",
+      "book": "متى",
+      "ref": "6:1-18"
+     }
+    ],
+    "feast": "الأحد قبل الصوم الكبير",
+    "date_source": "title"
+   }
+  ]
+ }
+}

@@ -17,7 +17,10 @@ _HERE = os.path.dirname(os.path.abspath(__file__))
 _ROOT = os.path.dirname(os.path.dirname(_HERE))
 DATA = os.path.join(_ROOT, "data", "rites.json")
 
+READINGS = os.path.join(_ROOT, "data", "rites-readings.json")
+
 _cache = None
+_readings_cache = None
 
 
 def _load() -> dict:
@@ -36,6 +39,23 @@ def notice() -> str:
 def books() -> list:
     """The five books, in the order the library lists them."""
     return _load()["books"]
+
+
+def readings() -> dict:
+    """The feast-by-feast readings linked from the Katameros, per book id."""
+    global _readings_cache
+    if _readings_cache is None:
+        try:
+            with open(READINGS, encoding="utf-8") as handle:
+                _readings_cache = json.load(handle)
+        except FileNotFoundError:
+            _readings_cache = {"coptic_year": None, "books": {}}
+    return _readings_cache
+
+
+def book_readings(slug: str) -> list:
+    """The feast entries the Katameros links to for one book."""
+    return readings().get("books", {}).get(slug, [])
 
 
 def book(slug: str):

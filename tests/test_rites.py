@@ -61,6 +61,35 @@ class RiteData(unittest.TestCase):
         self.assertIn("nativity-circumcision", nativity)
 
 
+class RiteReadings(unittest.TestCase):
+    def test_every_linked_feast_has_readings_and_a_date(self):
+        for book in rites.books():
+            for entry in rites.book_readings(book["id"]):
+                self.assertTrue(entry["readings"], entry["feast"])
+                self.assertTrue(1 <= entry["coptic_month"] <= 13, entry["feast"])
+                self.assertTrue(1 <= entry["coptic_day"] <= 31, entry["feast"])
+                for reading in entry["readings"]:
+                    self.assertTrue(reading["book"] and reading["ref"], entry["feast"])
+
+    def test_the_readings_are_the_katameros_side_not_the_book(self):
+        # the file carries references and links only: no sentence of any book
+        import json, os
+        path = os.path.join(ROOT, "data", "rites-readings.json")
+        with open(path, encoding="utf-8") as handle:
+            payload = json.load(handle)
+        for entries in payload["books"].values():
+            for entry in entries:
+                for reading in entry["readings"]:
+                    self.assertLess(len(reading["ref"]), 40)
+
+    def test_the_book_page_shows_the_feast_readings(self):
+        book = rites.books()[2]
+        page = render.rite_book_page(book["id"], "ar", "https://katameros.pages.dev")[1]
+        self.assertIn("قراءات الأعياد من القطمارس", page)
+        for entry in rites.book_readings(book["id"]):
+            self.assertIn(entry["feast"], page)
+
+
 class RitePages(unittest.TestCase):
     def test_index_lists_every_book_and_section(self):
         path, page = render.rites_index_page("ar", "https://katameros.pages.dev")
