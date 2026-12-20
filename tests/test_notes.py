@@ -54,6 +54,17 @@ class NotesPage(unittest.TestCase):
         self.assertIn('href="/bible/nehemiah/7"', self.ar)
         self.assertIn('href="/bible/3-john/1"', self.ar)
 
+    def test_the_days_under_review_are_listed_with_both_sides(self):
+        from katameros import disputed
+
+        self.assertIn("أيام قيد التحقق", self.ar)
+        self.assertIn("Days under review", self.en)
+        first = disputed.DISPUTED[0]
+        self.assertIn(first["day"], self.ar)
+        self.assertIn("سبت النور", self.ar)
+        self.assertIn("Joyous Saturday", self.en)
+        self.assertGreater(len(disputed.DISPUTED), 10)
+
     def test_it_carries_no_unexpected_external_link(self):
         import re
 

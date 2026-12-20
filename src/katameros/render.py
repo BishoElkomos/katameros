@@ -29,6 +29,7 @@ from . import agpeya as agp
 from . import rites as rit
 from . import bible as bib
 from . import calendar as cal
+from . import disputed
 from . import programme
 from . import readings as rd
 from . import synaxarion as syn
@@ -1277,12 +1278,12 @@ NOTED_DAYS = [
         "ar": (
             "٢٣ برمودة",
             "الخلاف في مجموعة القراءات كلها",
-            "في سنة ١٧٤٣ وقع اليوم سبت النور، وله قداس واحد.",
+            "في سنة ١٧٤٣ وقع اليوم سبت النور؛ شوف القسم اللي تحت.",
         ),
         "en": (
             "23 Baramouda",
             "The whole set of readings differs",
-            "In 1743 the day fell on Joyous Saturday, which carries a single liturgy.",
+            "In 1743 the day fell on Joyous Saturday; see the section below.",
         ),
     },
     {
@@ -1463,6 +1464,27 @@ def notes_page(lang: str, base: str, first=None, last=None) -> tuple[str, str]:
             "كلها في الترقيم أو نقص في ملف المصدر، ومفيش أي تبديل في المفردات."
         )
         source_head = "ملاحظات على المصدر من غير تغيير"
+        review_head = "أيام قيد التحقق على القطمارس المطبوع"
+        review_lede = (
+            "الأيام دي اختلفت فيها قراءات الموقع عن صفحة القطمارس في st-takla.org، في مقارنة "
+            "اتعملت ٢٠ ديسمبر ٢٠٢٦ على السنة القبطية ١٧٤٣. الجدول بيقول عند مين القراءة الزيادة، "
+            "ومش بيحكم مين الصح: الحكم بيتعمل على القطمارس المطبوع. المزامير مستبعدة من المقارنة "
+            "لأن ترقيمها مختلف (سبعينية وعبرية)، ولأن st-takla كتير بتكتفي بمزمور الإنجيل."
+        )
+        review_labels = ("اليوم", "عندنا زيادة", "عندهم زيادة")
+        review_note = (
+            "٧١ يوم من ٣٦٥. اللي يتحسم بعد المراجعة يتشال من الجدول ده، ويتحوّل لملاحظة على "
+            "صفحة اليوم نفسه."
+        )
+        bright_head = "سبت النور: نطاق مختلف"
+        bright_text = (
+            "في ٢٣ برمودة ١٧٤٣ (١ مايو ٢٠٢٧) عندنا ست قراءات: ١ كورنثوس ١٥: ١-٢٢، "
+            "١ بطرس ١: ١-٩، اعمال ٣: ١٢-٢١، مزمور ٣، مزمور ٨٢، وإنجيل متى ٢٨: ١-٢٠. "
+            "وصفحة st-takla لنفس اليوم بتضم كمان قراءات خدمة سبت النور، وفيها سفر الرؤيا كامل "
+            "إصحاح ورا إصحاح (١ إلى ٢٢) مع قراءات من العهد القديم. يعني الفرق في نطاق اللي "
+            "الصفحتين بيعرضوه، والمراجعة على القطمارس المطبوع هي اللي تحدد لو الموقع محتاج "
+            "يعرض خدمة اليوم كاملة."
+        )
         report_head = "إزاي تبلّغ عن خطأ"
         report_lead = (
             "لو لقيت قراءة مختلفة عن كتاب كنيستك، أو رقم آية غلط، افتح مشكلة في ريبو المشروع: "
@@ -1531,6 +1553,30 @@ def notes_page(lang: str, base: str, first=None, last=None) -> tuple[str, str]:
             "altered."
         )
         source_head = "Source notes left unchanged"
+        review_head = "Days under review against the printed Katameros"
+        review_lede = (
+            "On these days this site's readings differ from the Katameros page at st-takla.org, "
+            "in a comparison made on 20 December 2026 over the Coptic year 1743. The table says "
+            "which side carries the extra reading; it does not decide which side is right, which "
+            "is settled against the printed Katameros. Psalms are left out of the comparison: the "
+            "Septuagint and Hebrew numberings differ, and st-takla often lists only the psalm of "
+            "the gospel."
+        )
+        review_labels = ("Day", "Extra here", "Extra there")
+        review_note = (
+            "71 of 365 days. A day that is settled drops out of this table and becomes a note on "
+            "the day's own page."
+        )
+        bright_head = "Joyous Saturday: a different scope"
+        bright_text = (
+            "On 23 Baramouda 1743 (1 May 2027) this site carries six readings: 1 Corinthians "
+            "15:1-22, 1 Peter 1:1-9, Acts 3:12-21, Psalm 3, Psalm 82 and Matthew 28:1-20. The "
+            "st-takla page for the same day also carries the readings of the Joyous Saturday "
+            "service itself, including the whole book of Revelation chapter by chapter (1 to 22) "
+            "with readings from the Old Testament. The difference is in what each page covers, "
+            "and the review against the printed Katameros is what decides whether this site needs "
+            "to show the whole service of that day."
+        )
         report_head = "Reporting an error"
         report_lead = (
             "If a reading differs from your church's book, or a verse number is wrong, open an "
@@ -1603,6 +1649,36 @@ def notes_page(lang: str, base: str, first=None, last=None) -> tuple[str, str]:
             % (book, chapter, esc(name), esc(note_ar if arabic else note_en))
         )
     body.append("</dl>")
+    body.append("</section>")
+
+    body.append('<section class="about"><h2>%s</h2>' % esc(review_head))
+    body.append("<p>%s</p>" % esc(review_lede))
+    body.append('<table class="month"><thead><tr>')
+    body.append("".join("<th>%s</th>" % esc(label) for label in review_labels))
+    body.append("</tr></thead><tbody>")
+    for item in disputed.DISPUTED:
+        day = _dt.date.fromisoformat(item["day"])
+        month, day_of_month = item["coptic"]
+        label = "%s %s" % (digits(day_of_month, lang), cal.month_name(month, lang))
+        cell = '<b>%s</b><br/><span class="source">%s</span>%s' % (
+            esc(label),
+            esc(gregorian_label(day, lang)),
+            day_link(day),
+        )
+        body.append(
+            "<tr><td>%s</td><td>%s</td><td>%s</td></tr>"
+            % (
+                cell,
+                esc(digits("، ".join(item["ours"]), lang) or "—"),
+                esc(digits("، ".join(item["theirs"]), lang) or "—"),
+            )
+        )
+    body.append("</tbody></table>")
+    body.append("<p>%s</p>" % esc(review_note))
+    body.append("</section>")
+
+    body.append('<section class="about"><h2>%s</h2>' % esc(bright_head))
+    body.append("<p>%s</p>" % esc(bright_text))
     body.append("</section>")
 
     body.append('<section class="about"><h2>%s</h2>' % esc(report_head))
