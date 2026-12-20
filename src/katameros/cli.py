@@ -138,6 +138,7 @@ def build(args) -> int:
             render.occasions_page(index, lang, args.base),
             render.search_page(lang, args.base),
             render.rights_page(lang, args.base),
+            render.notes_page(lang, args.base, first, last),
         ):
             _write_file(out, path.lstrip("/") + ("index.html" if path.endswith("/") else ".html"), page)
             count += 1
@@ -220,6 +221,7 @@ def build(args) -> int:
         ("/agpeya", "/agpeya"),
         ("/bible", "/bible"),
         ("/rights", "/en/rights"),
+        ("/notes", "/en/notes"),
     ]
     for item in render.rit.books():
         sitemap_pairs.append(("/rites/%s" % item["id"], "/rites/%s" % item["id"]))

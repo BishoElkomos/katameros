@@ -72,8 +72,8 @@ ARABIC_DIGITS = str.maketrans("0123456789", "٠١٢٣٤٥٦٧٨٩")
 
 #: The links a reader reaches for most, kept in the bar on a phone.
 NAV_PRIMARY = {
-    "ar": ["/", "/agpeya", "/synaxarion"],
-    "en": ["/en/", "/en/calendar", "/en/occasions"],
+    "ar": ["/", "/agpeya", "/synaxarion", "/notes"],
+    "en": ["/en/", "/en/calendar", "/en/occasions", "/en/notes"],
 }
 
 
@@ -95,6 +95,7 @@ NAV = {
         ("/agpeya", "الأجبية"),
         ("/bible", "الكتاب المقدس"),
         ("/rites", "مكتبة الطقوس"),
+        ("/notes", "ملاحظات"),
         ("/search", "بحث"),
         ("https://copticcorner.pages.dev/", "زاوية قبطية"),
     ],
@@ -103,6 +104,7 @@ NAV = {
         ("/en/calendar", "Coptic calendar"),
         ("/en/occasions", "Feasts &amp; fasts"),
         ("/en/synaxarion", "Synaxarium"),
+        ("/en/notes", "Notes"),
         ("/en/search", "Search"),
     ],
 }
@@ -179,9 +181,10 @@ def shell(
         )
 
     ordered = ordered_nav(lang)
-    # The three the reader reaches for stay in the bar; the rest open from "more"
-    # on a phone, where eight links would take two rows.
-    head, tail = ordered[:3], ordered[3:] + [
+    # The links the reader reaches for stay in the bar (NAV_PRIMARY decides how
+    # many); the rest open from "more" on a phone, where they would take two rows.
+    primary_count = len(NAV_PRIMARY.get(lang, [])) or 3
+    head, tail = ordered[:primary_count], ordered[primary_count:] + [
         ("/rights" if lang == "ar" else "/en/rights", "حقوق واستخدام" if lang == "ar" else "Rights and use")
     ]
     nav_items = "".join(_nav_link(href, label) for href, label in head)
@@ -816,11 +819,15 @@ def home_page(snapshot, day, lang: str, base: str, index: dict) -> tuple[str, st
         % (
             'موقع ثابت سريع، من غير سيرفر ولا قاعدة بيانات، مبني بمولّد مفتوح المصدر في '
             '<a href="https://github.com/BishoElkomos/katameros" rel="noopener">ريبو القطمارس</a>. '
-            'القراءات من بيانات <a href="https://github.com/pierresaid/katameros-api" rel="noopener">katameros-api</a> (رخصة MIT).'
+            'القراءات من بيانات <a href="https://github.com/pierresaid/katameros-api" rel="noopener">katameros-api</a> (رخصة MIT). '
+            'وإزاي بتتختار، والأيام اللي المصادر بتختلف عليها، وتصحيحات النص، كلها في '
+            '<a href="/notes">صفحة الملاحظات</a>.'
             if lang == "ar"
             else 'A fast static site, no server and no database, built by the open-source generator in the '
             '<a href="https://github.com/BishoElkomos/katameros" rel="noopener">Katameros repository</a>. '
-            'Readings from the <a href="https://github.com/pierresaid/katameros-api" rel="noopener">katameros-api</a> dataset (MIT).'
+            'Readings from the <a href="https://github.com/pierresaid/katameros-api" rel="noopener">katameros-api</a> dataset (MIT). '
+            'How a day is chosen, the days the sources disagree on and the corrections to the text are all on '
+            '<a href="/en/notes">the notes page</a>.'
         )
     )
     body.append("</section>")
@@ -1238,6 +1245,374 @@ def rights_page(lang: str, base: str) -> tuple[str, str]:
     body.append("<p>%s</p>" % esc(contact))
     path = "/rights" if lang == "ar" else "/en/rights"
     title = "%s | %s" % (head, SITE_NAME[lang])
+    return path, shell(lang, path, title, lede[:150], "".join(body), base)
+
+
+# --------------------------------------------------------------------------- #
+# notes page
+# --------------------------------------------------------------------------- #
+#: The days the comparison before publishing found the sources disagreeing on,
+#: plus the one day the owner settled himself.  The Coptic date is the key; the
+#: Gregorian date and the link are worked out at build time, so the page never
+#: points at a day the build did not produce.
+NOTED_DAYS = [
+    {
+        "coptic": (1743, 6, 8),
+        "ar": (
+            "٨ أمشير",
+            "عيد دخول السيد المسيح الهيكل",
+            "قواعد التقويم اللي المولّد اتبنى عليها بتحط العيد ٦ برمودة، والكنيسة والتطبيق "
+            "اللي البيانات جاية منه بيحطوه ٨ أمشير. الموقع بيتبع ٨ أمشير، و٦ برمودة عنده يوم عادي.",
+        ),
+        "en": (
+            "8 Amshir",
+            "The Entry of our Lord into the Temple",
+            "The calendar rules the generator was built on place the feast on 6 Baramouda; "
+            "the Coptic Church, and the application the data comes from, keep it on 8 Amshir. "
+            "This site follows 8 Amshir, and 6 Baramouda is an ordinary day here.",
+        ),
+    },
+    {
+        "coptic": (1743, 8, 23),
+        "ar": (
+            "٢٣ برمودة",
+            "الخلاف في مجموعة القراءات كلها",
+            "في سنة ١٧٤٣ وقع اليوم سبت النور، وله قداس واحد.",
+        ),
+        "en": (
+            "23 Baramouda",
+            "The whole set of readings differs",
+            "In 1743 the day fell on Joyous Saturday, which carries a single liturgy.",
+        ),
+    },
+    {
+        "coptic": (1743, 6, 30),
+        "ar": (
+            "٣٠ أمشير",
+            "الخلاف في مجموعة القراءات كلها",
+            "في سنة ١٧٤٣ وقع اليوم في أول أسبوع من الصوم الكبير.",
+        ),
+        "en": (
+            "30 Amshir",
+            "The whole set of readings differs",
+            "In 1743 the day fell in the first week of Great Lent.",
+        ),
+    },
+    {
+        "coptic": (1743, 11, 26),
+        "ar": (
+            "٢٦ أبيب",
+            "الخلاف في مجموعة القراءات كلها",
+            "مفيش عيد ولا صوم على اليوم في ١٧٤٣.",
+        ),
+        "en": (
+            "26 Abib",
+            "The whole set of readings differs",
+            "The day carries no feast or fast in 1743.",
+        ),
+    },
+]
+
+#: The four places the published Bible text differs from the file it came in,
+#: taken from corrections.md in the repository.
+BIBLE_CORRECTIONS = [
+    (
+        "مزامير ٧٢",
+        "Psalms 72",
+        "psalms",
+        72,
+        "اتضافت الآية ٢٠: «هُنَا تَنْتَهِي صَلَوَاتُ دَاوُدَ بْنِ يَسَّى.»",
+        "Verse 20 was added: “The prayers of David the son of Jesse are ended.”",
+        "خاتمة المزمور كانت ساقطة من ملف المصدر، وموجودة في الطبعات القياسية.",
+        "The psalm's closing verse was missing from the source file and is present in the standard editions.",
+    ),
+    (
+        "متى ١٧",
+        "Matthew 17",
+        "matthew",
+        17,
+        "الآية ٢٥ كانت شايلة نص ٢٥ و٢٦ مع بعض، والرقم ٢٦ ساقط؛ فُصلت عند «قَالَ لَهُ بُطْرُسُ»، فصار الإصحاح ٢٧ آية.",
+        "Verse 25 carried the text of 25 and 26 together and the number 26 was missing; the two were split at “Peter said unto him”, so the chapter now has 27 verses.",
+        "الرقم ٢٦ مش موجود في المصدر والنص موجود، والفصل بيرجّع الترقيم المعياري.",
+        "The number 26 is absent from the source while its text is there; splitting restores the standard numbering.",
+    ),
+    (
+        "مزامير ١٥٠",
+        "Psalms 150",
+        "psalms",
+        150,
+        "الآية ٥ كانت شايلة نص ٥ و٦ مع بعض؛ فُصلت عند «كُلُّ نَسَمَةٍ»، فصار المزمور ٦ آيات.",
+        "Verse 5 carried the text of 5 and 6 together; the two were split at “Let every thing that hath breath”, so the psalm now has 6 verses.",
+        "الرقم ٦ مش موجود في المصدر والنص موجود.",
+        "The number 6 is absent from the source while its text is there.",
+    ),
+    (
+        "نحميا ٧",
+        "Nehemiah 7",
+        "nehemiah",
+        7,
+        "المصدر بيقسم ٧:٧٣ لآيتين (٧٣ و٧٤)، ودُمجوا في آية واحدة، فصار الإصحاح ٧٣ آية.",
+        "The source splits 7:73 into two verses (73 and 74); they were joined into one, so the chapter now has 73 verses.",
+        "الترقيم المعياري آية واحدة، والنص ما اتغيّرش.",
+        "The standard numbering is a single verse, and the text is unchanged.",
+    ),
+]
+
+#: Places the source itself is unusual, left exactly as it came.
+SOURCE_NOTES = [
+    (
+        "سيراخ ٢٩:١٦-١٧",
+        "Sirach 29:16-17",
+        "sirach",
+        29,
+        "رقمان بلا نص في المصدر. الترقيم محفوظ زي ما هو عشان ما يزحزش اللي بعده، والآيتين ما بيتعرضوش في الصفحة.",
+        "Two numbers with no text in the source. The numbering is kept as it stands so nothing after it shifts, and the two verses are not shown on the page.",
+    ),
+    (
+        "١ تيموثاوس ٦:٢٢",
+        "1 Timothy 6:22",
+        "1-timothy",
+        6,
+        "المصدر بيفرد «النعمة معك. آمين» آية ٢٢، والترقيم المعياري بيضمّها لـ٢١. سبناها زي المصدر لأنها زيادة في آخر الإصحاح.",
+        "The source gives “Grace be with thee. Amen.” its own verse 22; the standard numbering keeps it in 21. It is left as the source has it, an addition at the end of the chapter.",
+    ),
+    (
+        "٣ يوحنا ١:١٥",
+        "3 John 1:15",
+        "3-john",
+        1,
+        "المصدر بيفرد السلام آية ١٥، والترقيم المعياري ١٤ آية. سبناها زي المصدر لأنها زيادة في آخر الإصحاح.",
+        "The source gives the greeting its own verse 15; the standard numbering has 14 verses. It is left as the source has it, an addition at the end of the chapter.",
+    ),
+    (
+        "نحميا ٧:٦٨",
+        "Nehemiah 7:68",
+        "nehemiah",
+        7,
+        "مش موجود في الطبعة دي، وموجود في طبعات تانية. ما اتضافش.",
+        "Absent from this edition and present in others. It was not added.",
+    ),
+]
+
+
+def notes_page(lang: str, base: str, first=None, last=None) -> tuple[str, str]:
+    """The notes page: the method, the days in dispute, the recorded corrections.
+
+    ``first`` and ``last`` are the range the build covered; a day outside it is
+    named but not linked, so the page never carries a link to a page that is not
+    there.
+    """
+    arabic = lang == "ar"
+
+    def day_link(day: _dt.date) -> str:
+        if first is not None and last is not None and not (first <= day <= last):
+            return ""
+        return '<br/><a href="%s">%s</a>' % (
+            path_for(day, lang),
+            "افتح اليوم" if arabic else "Open the day",
+        )
+
+    if arabic:
+        head = "ملاحظات"
+        lede = (
+            "كل قرار في بيانات الموقع مكتوب هنا: من أين تأتي القراءات، وإزاي بتتختار، "
+            "والأيام اللي المصادر بتختلف عليها، والتصحيحات اللي عملناها في النص. "
+            "الهدف إنك تقدر تقارن أي يوم بكتاب كنيستك وتعرف الموقع ماشي على إيه."
+        )
+        method_head = "إزاي بتُبنى قراءات اليوم"
+        method = [
+            (
+                "الجداول",
+                "جداول القراءات والأعياد والأصوام من مشروع katameros-api برخصة MIT. "
+                "النسخة اللي الموقع بيتبني منها مثبّتة عندنا (كوميت 891171d، ٥ ديسمبر ٢٠٢٦)، "
+                "وبتتقرأ وقت البناء بس، فمفيش أي طلب لسيرفر حد وقت الزيارة.",
+            ),
+            (
+                "اختيار القراءة",
+                "قراءات اليوم بتتختار بالترتيب ده: حالة خاصة (آحاد كيهك، برمون الغطاس)، "
+                "وبعدها عيد له قراءات ثابتة (الميلاد، الشعانين، البصخة، العنصرة)، "
+                "وبعدها جدول الصوم الكبير، وبعدها جدول الخمسين، وأخيرًا الجدول السنوي، "
+                "وجدول الآحاد لو اليوم حد.",
+            ),
+            (
+                "النص",
+                "القراءات العربية بتتعرض من النص المشكول اللي وصل من المالك، ومصدره st-takla.org. "
+                "الصفحات الإنجليزية بتعرض المراجع بس من غير نص.",
+            ),
+            (
+                "الفحص",
+                "البناء بيمشي على ٨٠ اختبار، وفحص بيتأكد من الروابط الخارجة واتجاه الصفحة "
+                "ونسبة العمل للمؤلف، وأمر تحقق بيقارن الأيام بصفحاتها المنشورة.",
+            ),
+        ]
+        days_head = "أيام المصادر بتختلف عليها"
+        days_lede = (
+            "قبل النشر قارنّا القراءات بمصادر مستقلة: ٣١٧ يوم من ٣٦٦ اتفقوا في كل القراءات، "
+            "و٤٩ يوم فيهم خلاف. تلاتة منهم الخلاف في مجموعة القراءات كلها، والباقي فرق آية "
+            "واحدة في أول القراءة أو آخرها. نصوص القراءات من بيانات katameros-api، "
+            "وقواعد اختيار قراءة اليوم هي نفس قواعد التطبيق اللي البيانات جاية منه."
+        )
+        days_note = (
+            "الورقة الكاملة بالـ٤٩ يوم، النسختين جنب بعض، بتتراجع على القطمارس المطبوع، "
+            "وهتتضاف هنا في جدول لوحده أول ما تخلص المراجعة. "
+            "ولو يوم عندك مختلف مع كتاب كنيستك، ابعته وهنراجعه."
+        )
+        corr_head = "تصحيحات في نص الكتاب المقدس"
+        corr_lede = (
+            "النص المنشور هو النسخة المشكولة اللي وصلت من المالك. اللي اتغيّر فيه أربع مواضع، "
+            "كلها في الترقيم أو نقص في ملف المصدر، ومفيش أي تبديل في المفردات."
+        )
+        source_head = "ملاحظات على المصدر من غير تغيير"
+        report_head = "إزاي تبلّغ عن خطأ"
+        report_lead = (
+            "لو لقيت قراءة مختلفة عن كتاب كنيستك، أو رقم آية غلط، افتح مشكلة في ريبو المشروع: "
+        )
+        report_tail = (
+            " واكتب اليوم والتاريخ والقراءة اللي عندك. تصحيحات النص الكتابي مسجّلة كاملة في "
+            "corrections.md في نفس الريبو."
+        )
+        head_labels = ("اليوم", "الملاحظة")
+        title = "ملاحظات: منهج التحرير، وأيام الخلاف، والتصحيحات | %s" % SITE_NAME[lang]
+    else:
+        head = "Notes"
+        lede = (
+            "Every decision behind the data on this site is written down here: where the "
+            "readings come from, how a day's readings are chosen, the days the sources "
+            "disagree on, and the corrections made to the text. The point is that you can "
+            "compare any day with your church's Katameros and know what this site follows."
+        )
+        method_head = "How a day's readings are built"
+        method = [
+            (
+                "The tables",
+                "The reading, feast and fast tables come from the katameros-api project under "
+                "the MIT licence. The copy this site is built from is pinned in the repository "
+                "(commit 891171d, 5 December 2026) and read at build time only, so a visit "
+                "makes no request to anyone's server.",
+            ),
+            (
+                "Choosing the readings",
+                "A day's readings are taken in this order: a special case (the Kiahk Sundays, "
+                "the eve of Theophany); a feast with its own fixed readings (Nativity, Palm "
+                "Sunday, Holy Week, Pentecost); the Great Lent table; the Pentecost table; and "
+                "otherwise the annual table, or the Sunday table when the day is a Sunday.",
+            ),
+            (
+                "The text",
+                "The Arabic readings are shown from the diacritised edition supplied by the "
+                "project owner, sourced from st-takla.org. The English pages list references "
+                "only, with no text.",
+            ),
+            (
+                "The checks",
+                "The build runs 80 tests, a check on outgoing links, page direction and the "
+                "author's attribution, and a verify command that compares days against their "
+                "published pages.",
+            ),
+        ]
+        days_head = "Days the sources disagree on"
+        days_lede = (
+            "Before publishing, the readings were compared with independent sources: 317 of "
+            "366 days agreed in every reading, and 49 differed. Three of those differ in the "
+            "whole set of readings; the rest differ by one verse at the start or the end of a "
+            "reading. The reading texts come from the katameros-api data, and the rules that "
+            "choose a day's readings are the ones the application behind that data uses."
+        )
+        days_note = (
+            "The full sheet of the 49 days, both versions side by side, is being checked "
+            "against the printed Katameros and will be added here as its own table once that "
+            "review is done. If a day here differs from your church's book, send it and it will "
+            "be reviewed."
+        )
+        corr_head = "Corrections to the Bible text"
+        corr_lede = (
+            "The published text is the diacritised edition supplied by the owner. Four places "
+            "were changed, all of them numbering or a gap in the source file; no wording was "
+            "altered."
+        )
+        source_head = "Source notes left unchanged"
+        report_head = "Reporting an error"
+        report_lead = (
+            "If a reading differs from your church's book, or a verse number is wrong, open an "
+            "issue in the project repository: "
+        )
+        report_tail = (
+            " Include the day, the date and the reading you have. The Bible text corrections "
+            "are recorded in full in corrections.md in the same repository."
+        )
+        head_labels = ("Day", "Note")
+        title = "Notes: the method, the disputed days, the corrections | %s" % SITE_NAME[lang]
+
+    body = ['<section class="page-head">']
+    body.append('<p class="eyebrow">%s</p>' % esc(SITE_NAME[lang]))
+    body.append("<h1>%s</h1>" % esc(head))
+    body.append('<p class="lede">%s</p>' % esc(lede))
+    body.append("</section>")
+
+    body.append('<section class="about"><h2>%s</h2>' % esc(method_head))
+    body.append('<dl class="rights-list">')
+    for term, text in method:
+        body.append("<dt>%s</dt><dd>%s</dd>" % (esc(term), esc(text)))
+    body.append("</dl></section>")
+
+    body.append('<section class="about"><h2>%s</h2>' % esc(days_head))
+    body.append("<p>%s</p>" % esc(days_lede))
+    body.append('<table class="month"><thead><tr>')
+    body.append("".join("<th>%s</th>" % esc(label) for label in head_labels))
+    body.append("</tr></thead><tbody>")
+    for item in NOTED_DAYS:
+        year, month, day_of_month = item["coptic"]
+        day = cal.to_gregorian(year, month, day_of_month)
+        label, occasion, note = item[lang]
+        cell = '<b>%s</b> <span class="source">%s</span><br/><span class="coptic">%s</span>' % (
+            esc(label),
+            esc(gregorian_label(day, lang)),
+            esc(occasion),
+        )
+        body.append(
+            "<tr><td>%s</td><td>%s%s</td></tr>" % (cell, esc(note), day_link(day))
+        )
+    body.append("</tbody></table>")
+    body.append("<p>%s</p>" % esc(days_note))
+    body.append("</section>")
+
+    body.append('<section class="about"><h2>%s</h2>' % esc(corr_head))
+    body.append("<p>%s</p>" % esc(corr_lede))
+    body.append('<dl class="rights-list">')
+    for name_ar, name_en, book, chapter, what_ar, what_en, why_ar, why_en in BIBLE_CORRECTIONS:
+        name = name_ar if arabic else name_en
+        body.append(
+            '<dt><a href="/bible/%s/%d">%s</a></dt><dd>%s %s</dd>'
+            % (
+                book,
+                chapter,
+                esc(name),
+                esc(what_ar if arabic else what_en),
+                esc(why_ar if arabic else why_en),
+            )
+        )
+    body.append("</dl>")
+    body.append("</section>")
+
+    body.append('<section class="about"><h2>%s</h2>' % esc(source_head))
+    body.append('<dl class="rights-list">')
+    for name_ar, name_en, book, chapter, note_ar, note_en in SOURCE_NOTES:
+        name = name_ar if arabic else name_en
+        body.append(
+            '<dt><a href="/bible/%s/%d">%s</a></dt><dd>%s</dd>'
+            % (book, chapter, esc(name), esc(note_ar if arabic else note_en))
+        )
+    body.append("</dl>")
+    body.append("</section>")
+
+    body.append('<section class="about"><h2>%s</h2>' % esc(report_head))
+    body.append(
+        '<p>%s<a href="https://github.com/BishoElkomos/katameros/issues" rel="noopener">GitHub</a>%s</p>'
+        % (esc(report_lead), esc(report_tail))
+    )
+    body.append("</section>")
+
+    path = "/notes" if arabic else "/en/notes"
     return path, shell(lang, path, title, lede[:150], "".join(body), base)
 
 

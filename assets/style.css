@@ -272,6 +272,13 @@ footer nav { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 8px; }
   }
 }
 
+/* phones: أربع روابط أساسية + «المزيد» لازم يدخلوا في سطر واحد */
+@media (max-width: 430px) {
+  .top nav { gap: 6px 8px; }
+  .top nav a { font-size: 13.5px; padding: 6px 1px; }
+  .nav-more-label { font-size: 13.5px; padding: 5px 10px; }
+}
+
 @media (max-width: 620px) {
   body { font-size: 16.5px; }
   main { padding: 16px 16px calc(40px + env(safe-area-inset-bottom)); }
