@@ -72,8 +72,8 @@ ARABIC_DIGITS = str.maketrans("0123456789", "٠١٢٣٤٥٦٧٨٩")
 
 #: The links a reader reaches for most, kept in the bar on a phone.
 NAV_PRIMARY = {
-    "ar": ["/", "/agpeya", "/synaxarion"],
-    "en": ["/en/", "/en/calendar", "/en/occasions"],
+    "ar": ["/", "/agpeya", "/synaxarion", "/notes"],
+    "en": ["/en/", "/en/calendar", "/en/occasions", "/en/notes"],
 }
 
 
@@ -181,9 +181,10 @@ def shell(
         )
 
     ordered = ordered_nav(lang)
-    # The three the reader reaches for stay in the bar; the rest open from "more"
-    # on a phone, where eight links would take two rows.
-    head, tail = ordered[:3], ordered[3:] + [
+    # The links the reader reaches for stay in the bar (NAV_PRIMARY decides how
+    # many); the rest open from "more" on a phone, where they would take two rows.
+    primary_count = len(NAV_PRIMARY.get(lang, [])) or 3
+    head, tail = ordered[:primary_count], ordered[primary_count:] + [
         ("/rights" if lang == "ar" else "/en/rights", "حقوق واستخدام" if lang == "ar" else "Rights and use")
     ]
     nav_items = "".join(_nav_link(href, label) for href, label in head)
