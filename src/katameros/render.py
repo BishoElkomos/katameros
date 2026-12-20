@@ -1396,6 +1396,23 @@ SOURCE_NOTES = [
 ]
 
 
+def _disputed_label(item, lang: str) -> str:
+    """One reading as the page in that language writes it."""
+    slug, first, last = item
+    name_ar, name_en = disputed.BOOKS[slug]
+    if lang == "ar":
+        if first == last:
+            return "%s %s" % (name_ar, digits(first, lang))
+        if last == first + 1:
+            return "%s، الإصحاحان %s و%s" % (name_ar, digits(first, lang), digits(last, lang))
+        return "%s، الإصحاحات %s إلى %s" % (name_ar, digits(first, lang), digits(last, lang))
+    if first == last:
+        return "%s %d" % (name_en, first)
+    # English reads left to right, so a hyphen cannot flip the range the way it
+    # does inside an Arabic line.
+    return "%s %d-%d" % (name_en, first, last)
+
+
 def notes_page(lang: str, base: str, first=None, last=None) -> tuple[str, str]:
     """The notes page: the method, the days in dispute, the recorded corrections.
 
@@ -1665,12 +1682,13 @@ def notes_page(lang: str, base: str, first=None, last=None) -> tuple[str, str]:
             esc(gregorian_label(day, lang)),
             day_link(day),
         )
+        separator = "، " if arabic else ", "
         body.append(
             "<tr><td>%s</td><td>%s</td><td>%s</td></tr>"
             % (
                 cell,
-                esc(digits("، ".join(item["ours"]), lang) or "—"),
-                esc(digits("، ".join(item["theirs"]), lang) or "—"),
+                esc(separator.join(_disputed_label(entry, lang) for entry in item["ours"]) or "—"),
+                esc(separator.join(_disputed_label(entry, lang) for entry in item["theirs"]) or "—"),
             )
         )
     body.append("</tbody></table>")
