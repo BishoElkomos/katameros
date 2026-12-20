@@ -64,6 +64,9 @@ class NotesPage(unittest.TestCase):
         self.assertIn("سبت النور", self.ar)
         self.assertIn("Joyous Saturday", self.en)
         self.assertGreater(len(disputed.DISPUTED), 10)
+        # the English table carries English book names, not the Arabic ones
+        self.assertIn("Corinthians", self.en)
+        self.assertNotIn("كورنثوس", self.en)
 
     def test_it_carries_no_unexpected_external_link(self):
         import re
