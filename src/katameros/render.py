@@ -714,13 +714,19 @@ if(box){
   p.className='summary';
   var l=document.createElement('a');
   l.setAttribute('href',href);
-  l.textContent=LABEL;
+  l.textContent=LABEL_JSON;
   p.appendChild(l);
   box.innerHTML='';
   box.appendChild(p);
 }
 })();</script>"""
-    return js.replace("LABEL", label) + '<noscript><p class="summary">' + note + "</p></noscript>"
+    # The label goes into JavaScript, so it must be a real string literal:
+    # dropping the raw Arabic text in unquoted is a syntax error that kills the
+    # whole script (the site then silently keeps the baked day).
+    return (
+        js.replace("LABEL_JSON", json.dumps(label, ensure_ascii=False))
+        + '<noscript><p class="summary">' + note + "</p></noscript>"
+    )
 
 
 def home_page(snapshot, day, lang: str, base: str, index: dict) -> tuple[str, str]:
