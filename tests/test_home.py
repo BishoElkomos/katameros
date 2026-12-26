@@ -65,6 +65,15 @@ class HomePage(unittest.TestCase):
         self.assertIn("Africa/Cairo", self.page)
         self.assertIn("<noscript>", self.page)
         self.assertIn('href="/calendar"', self.page)
+        # The label goes inside JavaScript: it has to be a quoted string literal,
+        # or the whole script is a syntax error and the page silently keeps the
+        # day it was built on.
+        self.assertIn('l.textContent="افتح قراءات اليوم كاملة";', self.page)
+        english = render.home_page(
+            self.snapshot, self.day, "en", "https://katameros.pages.dev", self.index
+        )[1]
+        self.assertIn('data-lang="en"', english)
+        self.assertIn("l.textContent=\"Open today\u2019s full readings\";", english)
 
     def test_the_nav_puts_the_three_first_and_hides_the_rest(self):
         ordered = [href for href, _ in render.ordered_nav("ar")]
