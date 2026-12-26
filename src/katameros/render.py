@@ -672,6 +672,57 @@ def _day_summary(data, lang: str) -> str:
     return " · ".join(bits)
 
 
+def _today_date_script(lang: str) -> str:
+    """Re-point the homepage's "today" block at the visitor's real day.
+
+    The site is generated once per build, so the day baked into the homepage
+    freezes until the next deploy. This script moves the block to today's
+    Cairo date in the browser. Without JavaScript the baked day stays on the
+    page and the fallback links below still reach the calendar and the search.
+    """
+    label = "افتح قراءات اليوم كاملة" if lang == "ar" else "Open today’s full readings"
+    note = (
+        'لو الجافاسكريبت متوقف، اختَر تاريخًا من <a href="/calendar">التقويم</a> '
+        'أو <a href="/search">البحث</a>.'
+        if lang == "ar"
+        else 'If JavaScript is off, pick a date from the <a href="/en/calendar">calendar</a> '
+        'or <a href="/en/search">search</a>.'
+    )
+    js = """<script>(function(){
+var s=document.getElementById('today');
+if(!s||!window.Intl)return;
+var baked=s.getAttribute('data-day'),lang=s.getAttribute('data-lang'),iso=null;
+try{
+  var parts=new Intl.DateTimeFormat('en-GB',{timeZone:'Africa/Cairo',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());
+  var o={};
+  for(var i=0;i<parts.length;i++){o[parts[i].type]=parts[i].value;}
+  iso=o.year+'-'+o.month+'-'+o.day;
+}catch(e){return;}
+if(!iso||iso===baked)return;
+var href=(lang==='ar'?'/':'/en/')+iso;
+var label;
+try{
+  label=new Intl.DateTimeFormat(lang==='ar'?'ar-EG':'en-GB',{timeZone:'Africa/Cairo',weekday:'long',day:'numeric',month:'long',year:'numeric'}).format(new Date());
+}catch(e){label=iso;}
+var a=document.getElementById('today-link');
+if(a){a.setAttribute('href',href);a.textContent=label;}
+var d=document.getElementById('today-date');
+if(d){d.textContent=label;}
+var box=document.getElementById('today-readings');
+if(box){
+  var p=document.createElement('p');
+  p.className='summary';
+  var l=document.createElement('a');
+  l.setAttribute('href',href);
+  l.textContent=LABEL;
+  p.appendChild(l);
+  box.innerHTML='';
+  box.appendChild(p);
+}
+})();</script>"""
+    return js.replace("LABEL", label) + '<noscript><p class="summary">' + note + "</p></noscript>"
+
+
 def home_page(snapshot, day, lang: str, base: str, index: dict) -> tuple[str, str]:
     from .lectionary import readings_for_day
 
@@ -697,22 +748,26 @@ def home_page(snapshot, day, lang: str, base: str, index: dict) -> tuple[str, st
         )
     )
     body.append("</section>")
-    body.append('<section class="today">')
+    body.append(
+        '<section class="today" id="today" data-day="%s" data-lang="%s">'
+        % (day.isoformat(), lang)
+    )
     body.append(
         '<p class="eyebrow">%s</p>' % ("قراءات اليوم" if lang == "ar" else "Today's readings")
     )
     body.append(
-        '<h2><a href="%s">%s</a></h2>'
+        '<h2><a id="today-link" href="%s">%s</a></h2>'
         % (
             path_for(day, lang),
             esc(data.title or "%s %s" % (cal.weekday_name(day, lang), gregorian_label(day, lang))),
         )
     )
     body.append(
-        '<p class="coptic">%s <span class="sep">—</span> %s</p>'
+        '<p class="coptic" id="today-date">%s <span class="sep">—</span> %s</p>'
         % (esc(coptic_label(day, lang)), esc(gregorian_label(day, lang)))
     )
     cards = reading_cards(data, day, lang)
+    body.append('<div id="today-readings">')
     if cards:
         body.append('<ul class="reading-cards">')
         # An odd number of cards would leave a hole in the last row, so the last
@@ -734,6 +789,8 @@ def home_page(snapshot, day, lang: str, base: str, index: dict) -> tuple[str, st
         body.append("</ul>")
     else:
         body.append('<p class="summary">%s</p>' % esc(_day_summary(data, lang)))
+    body.append("</div>")
+    body.append(_today_date_script(lang))
     body.append("</section>")
     body.append('<section class="browse"><h2>%s</h2><ul class="cards">' % ("تصفّح" if lang == "ar" else "Browse"))
     coptic_year = cal.to_coptic(day)[0]
