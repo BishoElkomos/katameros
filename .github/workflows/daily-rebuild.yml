@@ -1,0 +1,57 @@
+# SPDX-License-Identifier: MIT — Copyright (c) 2026 Bishoy El Komos
+# A daily rebuild so the home page never carries an old day's readings.
+#
+# The site is generated once per build and Cloudflare Pages deploys every push
+# to main, so a push is a deploy. This job rebuilds, checks, and commits a small
+# stamp file; the commit is what asks Pages to publish today's build.
+#
+# 02:30 UTC is 04:30 in Cairo in winter. Egypt adds an hour in summer, so the
+# summer run lands at 05:30 Cairo — still after midnight and before the site's
+# readers wake up.
+name: daily-rebuild
+
+on:
+  schedule:
+    - cron: "30 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Tests
+        run: PYTHONPATH=src python3 -m unittest discover -s tests
+      - name: Build the site for today
+        run: PYTHONPATH=src python3 -m katameros.cli build
+      - name: Checks (attribution, size, links, RTL)
+        run: PYTHONPATH=src python3 -m katameros.cli check
+      - name: Write the build stamp
+        run: python3 scripts/build_stamp.py
+      - name: Commit the stamp (this is the deploy)
+        run: |
+          git config user.name "katameros-daily-build"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add build-stamp.json
+          if git diff --cached --quiet; then
+            echo "The stamp did not change; nothing to publish."
+            exit 0
+          fi
+          git commit -m "بناء يومي: $(date -u +%Y-%m-%d)"
+          git push
+      - name: Say so when the daily build fails
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create \
+            --title "البناء اليومي فشل: $(date -u +%Y-%m-%d)" \
+            --body "البناء اليومي على \`main\` فشل، والموقع ممكن يفضل على محتوى اليوم اللي قبله. اللوج: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" \
+            || echo "Could not open an issue; the run log is the record."
