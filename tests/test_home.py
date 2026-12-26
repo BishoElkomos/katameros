@@ -52,6 +52,20 @@ class HomePage(unittest.TestCase):
         for href in ("/synaxarion", "/agpeya", "/bible", "/rites"):
             self.assertIn('href="%s"' % href, self.page)
 
+    def test_the_today_block_can_move_to_the_visitors_day(self):
+        # The site is generated once per build, so the day baked into the home
+        # page freezes until the next deploy. The page has to be able to
+        # re-point the block at the visitor's real Cairo date in the browser,
+        # and still offer a way in when JavaScript is off.
+        self.assertIn('id="today"', self.page)
+        self.assertIn('data-day="2026-12-14"', self.page)
+        self.assertIn('data-lang="ar"', self.page)
+        self.assertIn('id="today-link"', self.page)
+        self.assertIn('id="today-readings"', self.page)
+        self.assertIn("Africa/Cairo", self.page)
+        self.assertIn("<noscript>", self.page)
+        self.assertIn('href="/calendar"', self.page)
+
     def test_the_nav_puts_the_three_first_and_hides_the_rest(self):
         ordered = [href for href, _ in render.ordered_nav("ar")]
         self.assertEqual(ordered[:3], ["/", "/agpeya", "/synaxarion"])
