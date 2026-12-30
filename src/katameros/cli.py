@@ -340,6 +340,9 @@ def check(args) -> int:
                     continue
                 if "st-takla.org" in url:
                     continue
+                # the Bohairic Coptic text, credited on the day pages
+                if "ebible.org" in url:
+                    continue
                 # the hymn index now lives on the Coptic Corner site
                 if "copticcorner.pages.dev" in url:
                     continue

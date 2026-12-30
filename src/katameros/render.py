@@ -34,6 +34,7 @@ from . import programme
 from . import readings as rd
 from . import synaxarion as syn
 from .lectionary import DayReadings
+from . import coptic as cop
 
 SITE_NAME = {"ar": "القطمارس", "en": "Katameros"}
 AUTHOR_AR = "د. بيشوي القمص ويصا"
@@ -256,6 +257,7 @@ def shell(
 <meta name="theme-color" content="#16223c"/>
 <meta name="google-site-verification" content="gkJpiXLiCqgG6hcSm38kWQr82kggHaudkzSATCXl5r0"/>
 <link rel="stylesheet" href="/assets/style.css"/>
+<script>try{{if(localStorage.getItem('katameros-coptic')==='0')document.documentElement.className+=' nocoptic'}}catch(e){{}}</script>
 {ld}
 </head>
 <body>
@@ -268,9 +270,11 @@ def shell(
 <main id="main">
 {body}
 </main>
+<script src="/assets/site.js" defer></script>
 <script>if('serviceWorker' in navigator){{addEventListener('load',function(){{navigator.serviceWorker.register('/sw.js')}})}}</script>
 <footer>
   <p>{byline}</p>
+  <p class="credit">{credit}</p>
   <nav aria-label="{footlabel}">{foot}</nav>
 </footer>
 </body>
@@ -303,6 +307,11 @@ def shell(
             "موقع القطمارس — من إعداد %s" % AUTHOR_AR
             if lang == "ar"
             else "Katameros — prepared by %s" % AUTHOR_EN
+        ),
+        credit=(
+            'النص القبطي (العهد الجديد بالبحيري): هورنر 1898، طبعة Bohairica 1.2، ملك عام، عبر eBible.org'
+            if lang == "ar"
+            else 'Coptic text (Bohairic NT): Horner 1898, Bohairica 1.2, public domain, via eBible.org'
         ),
         footlabel="روابط أساسية" if lang == "ar" else "Main links",
         # the footer repeats the three the bar carries, and nothing that is not
@@ -339,6 +348,12 @@ def _render_reading(reading: dict, lang: str, show_text: bool) -> str:
                 for number, text in passage["verses"]
             )
             parts.append("<p class=\"text\">%s</p>" % verses)
+            # The Coptic sits under the Arabic, never beside it: at 390 px two
+            # columns leave about 170 px each, which is unreadable for a
+            # script that has no word spacing to fall back on.
+            coptic_block = cop.passage_block(passage)
+            if coptic_block:
+                parts.append(coptic_block)
         parts.append("</div>")
     return "".join(parts)
 
@@ -604,8 +619,25 @@ def day_page(
             )
         )
 
-    for section_index, section in enumerate(data.sections):
-        body.append(_render_section(section, lang, show_text, section_index))
+    sections_html = "".join(
+        _render_section(section, lang, show_text, section_index)
+        for section_index, section in enumerate(data.sections)
+    )
+    has_coptic = show_text and 'class="coptext"' in sections_html
+    if has_coptic:
+        body.append(
+            '<p class="coptic-toggle-row"><button id="coptic-toggle" type="button" '
+            'aria-pressed="true" aria-controls="main">إخفاء النص القبطي</button>'
+            '<span class="coptic-hint">العهد الجديد بالبحيري تحت كل قراءة</span></p>'
+        )
+    body.append(sections_html)
+    if has_coptic:
+        body.append(
+            '<p class="sources copcredit">النص القبطي: العهد الجديد باللهجة البحيرية، '
+            'هورنر 1898، طبعة Bohairica 1.2، <b>ملك عام</b>، عبر '
+            '<a href="https://ebible.org/find/show.php?id=copbhc" rel="noopener">eBible.org</a>. '
+            'بيتعرض تحت الآية العربية بنفس رقمها، والآيات اللي ملهاش مقابل قبطي بتظهر عربي بس.</p>'
+        )
 
     body.append(
         '<p class="sources">%s</p>'
@@ -751,6 +783,47 @@ def home_page(snapshot, day, lang: str, base: str, index: dict) -> tuple[str, st
             "قراءات اليوم في الكنيسة القبطية الأرثوذكسية، عربي وإنجليزي، بلا إعلانات ولا اشتراك."
             if lang == "ar"
             else "Today's readings in the Coptic Orthodox Church, in Arabic and English, with no ads and no subscription."
+        )
+    )
+    body.append(
+        '<p class="updated">%s <time datetime="%s">%s</time></p>'
+        % (
+            "آخر تحديث:" if lang == "ar" else "Last updated:",
+            _dt.date.today().isoformat(),
+            esc(gregorian_label(_dt.date.today(), lang)),
+        )
+    )
+    body.append("</section>")
+    body.append('<section class="install">')
+    body.append(
+        '<h2>%s</h2>'
+        % ("ثبّت الموقع على موبايلك" if lang == "ar" else "Keep it on your phone")
+    )
+    body.append(
+        '<p class="lead">%s</p>'
+        % (
+            "الموقع بيشتغل بدون إنترنت بعد أول زيارة، وممكن تفتحه من أيقونة على الشاشة الرئيسية."
+            if lang == "ar"
+            else "The site keeps working offline after the first visit, and it can sit on your home screen."
+        )
+    )
+    body.append(
+        '<ul class="install-steps">%s</ul>'
+        % "".join(
+            "<li><b>%s</b> %s</li>" % (esc(name), esc(step))
+            for name, step in (
+                (
+                    ("آيفون وآيباد (Safari)", "زر المشاركة ← «إضافة إلى الشاشة الرئيسية»"),
+                    ("أندرويد (Chrome)", "قائمة النقط الثلاث ← «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية»"),
+                    ("كمبيوتر (Chrome أو Edge)", "أيقونة التثبيت في شريط العنوان، أو قائمة المتصفح ← «تثبيت»"),
+                )
+                if lang == "ar"
+                else (
+                    ("iPhone and iPad (Safari)", "Share, then Add to Home Screen"),
+                    ("Android (Chrome)", "Three-dot menu, then Install app or Add to Home screen"),
+                    ("Desktop (Chrome or Edge)", "The install icon in the address bar, or the browser menu, then Install"),
+                )
+            )
         )
     )
     body.append("</section>")
