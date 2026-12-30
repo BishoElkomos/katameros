@@ -77,6 +77,7 @@ class NotesPage(unittest.TestCase):
             "github.com/BishoElkomos/katameros",
             "st-takla.org",
             "copticcorner.pages.dev",
+            "ebible.org",
         )
         for page in (self.ar, self.en):
             for url in re.findall(r'href="(https?://[^"]+)"', page):
