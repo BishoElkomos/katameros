@@ -2,10 +2,12 @@
    Copyright (c) 2026 Bishoy El Komos (بيشوي القمص ويصا صبحي إبراهيم)
    Service worker: keep today's page and the shell readable offline. */
 
-const VERSION = 'katameros-v13';
+const VERSION = 'katameros-v14';
 const SHELL = [
   '/assets/style.css',
   '/assets/fonts/amiri-ar.woff2',
+  '/assets/fonts/noto-coptic.woff2',
+  '/assets/site.js',
   '/assets/icon-192.png',
   '/offline.html',
 ];

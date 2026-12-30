@@ -104,3 +104,27 @@
     new Notification('برنامج القراءة', { body: 'قراءة النهارده مستنياك', icon: '/icon-192.png' });
   }, wait);
 })();
+
+/* The Coptic under each reading. Shown by default, hidden by one button, and
+   the choice is remembered. The class is set before paint from the inline
+   script in the page head, so a reader who hid it never sees it flash back. */
+(function () {
+  var button = document.getElementById('coptic-toggle');
+  if (!button) return;
+  var root = document.documentElement;
+  var KEY = 'katameros-coptic';
+
+  function paint(shown) {
+    root.classList.toggle('nocoptic', !shown);
+    button.setAttribute('aria-pressed', shown ? 'true' : 'false');
+    button.textContent = shown ? 'إخفاء النص القبطي' : 'إظهار النص القبطي';
+  }
+
+  paint(!root.classList.contains('nocoptic'));
+
+  button.addEventListener('click', function () {
+    var shown = root.classList.contains('nocoptic');
+    try { localStorage.setItem(KEY, shown ? '1' : '0'); } catch (e) {}
+    paint(shown);
+  });
+})();

@@ -538,3 +538,59 @@ footer nav { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 8px; }
   .top nav a { font-size: 11.8px; padding: 6px 0.5px; }
   .nav-more-label { font-size: 11.8px; padding: 5px 7px; }
 }
+
+/* ---------------------------------------------------------------- Coptic ---
+   The Bohairic text under each Arabic verse. Noto Sans Coptic ships with the
+   site (20 KB, OFL) so the script never falls back to a font that has no
+   Coptic glyphs and shows boxes instead. Coptic is unicase: the source is
+   printed in capitals, the page sets it in lower case, and the text itself is
+   untouched. */
+@font-face {
+  font-family: "Noto Sans Coptic";
+  src: url("/assets/fonts/noto-coptic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0300-0302, U+0304-0305, U+0307-0308, U+0311, U+0323, U+033F, U+035E-0361, U+0374-0375, U+03E2-03EF, U+1DCD, U+2010, U+2053, U+2056, U+2058-2059, U+25CC, U+2C80-2CFF, U+2E17, U+2E33-2E34, U+FE24-FE26;
+}
+
+.coptic-toggle-row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin: 20px 0 2px; }
+#coptic-toggle {
+  font: inherit; font-size: 15px; padding: 7px 15px; border-radius: 999px;
+  border: 1px solid var(--line); background: var(--card); color: var(--ink); cursor: pointer;
+}
+#coptic-toggle[aria-pressed="true"] { border-color: var(--gold-bright); color: var(--gold); }
+#coptic-toggle:focus-visible { outline: 2px solid var(--gold-bright); outline-offset: 2px; }
+.coptic-hint { color: var(--ink-soft); font-size: 14px; }
+
+.coptext {
+  margin: 12px 0 4px; padding: 10px 14px; background: #fdfcf8;
+  border-inline-start: 3px solid var(--gold-bright); border-radius: 0 10px 10px 0;
+}
+.coplabel { margin: 0 0 6px; font-size: 13px; color: var(--gold); }
+.copl {
+  margin: 0; font-family: "Noto Sans Coptic", "Segoe UI Historic", system-ui, sans-serif;
+  font-size: 17px; line-height: 2; color: var(--ink); text-transform: lowercase;
+}
+.copl .cv { margin-inline-end: 6px; }
+.copl .cv i {
+  font-style: normal; font-size: 12px; color: var(--gold);
+  font-variant-numeric: tabular-nums; vertical-align: super; margin-inline-end: 2px;
+}
+html.nocoptic .coptext { display: none; }
+html.nocoptic .coptic-hint { display: none; }
+footer .credit { font-size: 13px; color: var(--ink-soft); margin: 6px 0 0; }
+
+@media (max-width: 420px) {
+  .copl { font-size: 16px; line-height: 1.95; }
+  .coptext { padding: 9px 11px; }
+}
+
+/* ------------------------------------------------------------ install --- */
+.updated { color: var(--ink-soft); font-size: 14px; margin: 10px 0 0; }
+.install { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; margin: 18px 0; box-shadow: var(--shadow); }
+.install h2 { margin: 0 0 6px; font-size: 19px; }
+.install .lead { margin: 0 0 10px; font-size: 16px; }
+.install-steps { margin: 0; padding-inline-start: 20px; }
+.install-steps li { margin: 6px 0; font-size: 15px; color: var(--ink-soft); }
+.install-steps b { color: var(--ink); }
