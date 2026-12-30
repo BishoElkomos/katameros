@@ -286,8 +286,9 @@ def shell(
         description=esc(description),
         canonical=esc(canonical),
         base=esc(base),
-        ar="/",
-        en="/en/",
+        # Each page declares the same page in the other language, not the home.
+        ar=(path if lang == "ar" else (path[3:] or "/")),
+        en=(("/en" + path if path != "/" else "/en/") if lang == "ar" else path),
         site=esc(SITE_NAME[lang]),
         ld=ld,
         skip="انتقل إلى المحتوى" if lang == "ar" else "Skip to content",
@@ -530,7 +531,7 @@ def day_page(
 
     # What the church's reading programme asks for this day, beside the day's
     # lectionary readings. The programme is a separate table from the lectionary
-    # and covers the 2026 calendar year.
+    # and carries one file per year (2026, 2027).
     programme_portions = programme.portions(day, lang)
     programme_note = programme.note(day) if lang == "ar" else ""
     if programme_portions or programme_note:
@@ -542,9 +543,21 @@ def day_page(
         if programme_note:
             body.append('<p class="programme-note">%s</p>' % esc(programme_note))
         if programme_portions:
-            body.append('<ul class="programme-list">')
+            grouped = {}
             for portion in programme_portions:
-                body.append("<li>%s</li>" % esc(portion["label"]))
+                grouped.setdefault(portion["kind"], []).append(portion)
+            body.append('<ul class="programme-list">')
+            for kind, label_ar, label_en in programme.KINDS:
+                items = grouped.get(kind)
+                if not items:
+                    continue
+                body.append(
+                    "<li><b>%s:</b> %s</li>"
+                    % (
+                        esc(label_ar if lang == "ar" else label_en),
+                        " · ".join(esc(item["label"]) for item in items),
+                    )
+                )
             body.append("</ul>")
         body.append(
             '<div class="programme-actions" data-date="%s">' % day.isoformat()

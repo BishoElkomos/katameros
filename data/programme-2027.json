@@ -1,0 +1,10637 @@
+{
+ "source": "برنامج قراءة الكتاب المقدس ٢٠٢٧ — كنيسة العذراء ومارمينا بمنيا القمح",
+ "generated": "2026-12-30",
+ "columns": [
+  "العهد القديم",
+  "العهد الجديد",
+  "مبادئ حياة"
+ ],
+ "days": [
+  {
+   "date": "2027-01-01",
+   "coptic": "23 كيهك",
+   "weekday": "الجمعة",
+   "portions": [
+    {
+     "book": "التكوين",
+     "chapters": [
+      1,
+      2
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "متى",
+     "chapters": [
+      1
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الأمثال",
+     "chapters": [
+      1
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-01-02",
+   "coptic": "24 كيهك",
+   "weekday": "السبت",
+   "portions": [
+    {
+     "book": "التكوين",
+     "chapters": [
+      3,
+      4
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "متى",
+     "chapters": [
+      2
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الأمثال",
+     "chapters": [
+      2
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-01-03",
+   "coptic": "25 كيهك",
+   "weekday": "الأحد",
+   "portions": [
+    {
+     "book": "التكوين",
+     "chapters": [
+      5,
+      6
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "متى",
+     "chapters": [
+      3
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الأمثال",
+     "chapters": [
+      3
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-01-04",
+   "coptic": "26 كيهك",
+   "weekday": "الإثنين",
+   "portions": [
+    {
+     "book": "التكوين",
+     "chapters": [
+      7,
+      8
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "متى",
+     "chapters": [
+      4
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الأمثال",
+     "chapters": [
+      4
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-01-05",
+   "coptic": "27 كيهك",
+   "weekday": "الثلاثاء",
+   "portions": [
+    {
+     "book": "التكوين",
+     "chapters": [
+      9,
+      10
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "متى",
+     "chapters": [
+      5
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الأمثال",
+     "chapters": [
+      5
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-01-06",
+   "coptic": "28 كيهك",
+   "weekday": "الأربعاء",
+   "portions": [
+    {
+     "book": "التكوين",
+     "chapters": [
+      11,
+      12
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "متى",
+     "chapters": [
+      6
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الأمثال",
+     "chapters": [
+      6
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-01-07",
+   "coptic": "29 كيهك",
+   "weekday": "الخميس",
+   "portions": [],
+   "note": "عيد الميلاد المجيد"
+  },
+  {
+   "date": "2027-01-08",
+   "coptic": "30 كيهك",
+   "weekday": "الجمعة",
+   "portions": [
+    {
+     "book": "التكوين",
+     "chapters": [
+      13,
+      14
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "متى",
+     "chapters": [
+      7
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الأمثال",
+     "chapters": [
+      7
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-01-09",
+   "coptic": "1 طوبه",
+   "weekday": "السبت",
+   "portions": [
+    {
+     "book": "التكوين",
+     "chapters": [
+      15,
+      16
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "متى",
+     "chapters": [
+      8
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الأمثال",
+     "chapters": [
+      8
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-01-10",
+   "coptic": "2 طوبه",
+   "weekday": "الأحد",
+   "portions": [
+    {
+     "book": "التكوين",
+     "chapters": [
+      17,
+      18
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "متى",
+     "chapters": [
+      9
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الأمثال",
+     "chapters": [
+      9
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-01-11",
+   "coptic": "3 طوبه",
+   "weekday": "الإثنين",
+   "portions": [
+    {
+     "book": "التكوين",
+     "chapters": [
+      19,
+      20
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "متى",
+     "chapters": [
+      10
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الأمثال",
+     "chapters": [
+      10
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-01-12",
+   "coptic": "4 طوبه",
+   "weekday": "الثلاثاء",
+   "portions": [
+    {
+     "book": "التكوين",
+     "chapters": [
+      21,
+      22
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "متى",
+     "chapters": [
+      11
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الأمثال",
+     "chapters": [
+      11
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-01-13",
+   "coptic": "5 طوبه",
+   "weekday": "الأربعاء",
+   "portions": [
+    {
+     "book": "التكوين",
+     "chapters": [
+      23,
+      24
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "متى",
+     "chapters": [
+      12
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الأمثال",
+     "chapters": [
+      12
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-01-14",
+   "coptic": "6 طوبه",
+   "weekday": "الخميس",
+   "portions": [
+    {
+     "book": "التكوين",
+     "chapters": [
+      25,
+      26
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "متى",
+     "chapters": [
+      13
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الأمثال",
+     "chapters": [
+      13
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": "عيد الختان"
+  },
+  {
+   "date": "2027-01-15",
+   "coptic": "7 طوبه",
+   "weekday": "الجمعة",
+   "portions": [
+    {
+     "book": "التكوين",
+     "chapters": [
+      27,
+      28
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "متى",
+     "chapters": [
+      14
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الأمثال",
+     "chapters": [
+      14
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-01-16",
+   "coptic": "8 طوبه",
+   "weekday": "السبت",
+   "portions": [
+    {
+     "book": "التكوين",
+     "chapters": [
+      29,
+      30
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "متى",
+     "chapters": [
+      15
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الأمثال",
+     "chapters": [
+      15
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-01-17",
+   "coptic": "9 طوبه",
+   "weekday": "الأحد",
+   "portions": [
+    {
+     "book": "التكوين",
+     "chapters": [
+      31,
+      32
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "متى",
+     "chapters": [
+      16
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الأمثال",
+     "chapters": [
+      16
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-01-18",
+   "coptic": "10 طوبه",
+   "weekday": "الإثنين",
+   "portions": [
+    {
+     "book": "التكوين",
+     "chapters": [
+      33,
+      34
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "متى",
+     "chapters": [
+      17
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الأمثال",
+     "chapters": [
+      17
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-01-19",
+   "coptic": "11 طوبه",
+   "weekday": "الثلاثاء",
+   "portions": [
+    {
+     "book": "التكوين",
+     "chapters": [
+      35,
+      36
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "متى",
+     "chapters": [
+      18
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الأمثال",
+     "chapters": [
+      18
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": "عيد الغطاس"
+  },
+  {
+   "date": "2027-01-20",
+   "coptic": "12 طوبه",
+   "weekday": "الأربعاء",
+   "portions": [
+    {
+     "book": "التكوين",
+     "chapters": [
+      37,
+      38
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "متى",
+     "chapters": [
+      19
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الأمثال",
+     "chapters": [
+      19
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-01-21",
+   "coptic": "13 طوبه",
+   "weekday": "الخميس",
+   "portions": [
+    {
+     "book": "التكوين",
+     "chapters": [
+      39,
+      40
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "متى",
+     "chapters": [
+      20
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الأمثال",
+     "chapters": [
+      20
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": "عيد عرس قانا الجليل"
+  },
+  {
+   "date": "2027-01-22",
+   "coptic": "14 طوبه",
+   "weekday": "الجمعة",
+   "portions": [
+    {
+     "book": "التكوين",
+     "chapters": [
+      41,
+      42
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "متى",
+     "chapters": [
+      21
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الأمثال",
+     "chapters": [
+      21
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-01-23",
+   "coptic": "15 طوبه",
+   "weekday": "السبت",
+   "portions": [
+    {
+     "book": "التكوين",
+     "chapters": [
+      43,
+      44
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "متى",
+     "chapters": [
+      22
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الأمثال",
+     "chapters": [
+      22
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-01-24",
+   "coptic": "16 طوبه",
+   "weekday": "الأحد",
+   "portions": [
+    {
+     "book": "التكوين",
+     "chapters": [
+      45,
+      46
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "متى",
+     "chapters": [
+      23
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الأمثال",
+     "chapters": [
+      23
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-01-25",
+   "coptic": "17 طوبه",
+   "weekday": "الإثنين",
+   "portions": [
+    {
+     "book": "التكوين",
+     "chapters": [
+      47,
+      48
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "متى",
+     "chapters": [
+      24
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الأمثال",
+     "chapters": [
+      24
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-01-26",
+   "coptic": "18 طوبه",
+   "weekday": "الثلاثاء",
+   "portions": [
+    {
+     "book": "التكوين",
+     "chapters": [
+      49,
+      50
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "متى",
+     "chapters": [
+      25
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الأمثال",
+     "chapters": [
+      25
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-01-27",
+   "coptic": "19 طوبه",
+   "weekday": "الأربعاء",
+   "portions": [
+    {
+     "book": "الخروج",
+     "chapters": [
+      1,
+      2
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "متى",
+     "chapters": [
+      26
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الأمثال",
+     "chapters": [
+      26
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-01-28",
+   "coptic": "20 طوبه",
+   "weekday": "الخميس",
+   "portions": [
+    {
+     "book": "الخروج",
+     "chapters": [
+      3,
+      4
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "متى",
+     "chapters": [
+      27
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الأمثال",
+     "chapters": [
+      27
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-01-29",
+   "coptic": "21 طوبه",
+   "weekday": "الجمعة",
+   "portions": [
+    {
+     "book": "الخروج",
+     "chapters": [
+      5,
+      6
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "متى",
+     "chapters": [
+      28
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الأمثال",
+     "chapters": [
+      28
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": "نياحة أمنا العذراء مريم"
+  },
+  {
+   "date": "2027-01-30",
+   "coptic": "22 طوبه",
+   "weekday": "السبت",
+   "portions": [
+    {
+     "book": "الخروج",
+     "chapters": [
+      7,
+      8
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "مرقس",
+     "chapters": [
+      1
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الأمثال",
+     "chapters": [
+      29
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-01-31",
+   "coptic": "23 طوبه",
+   "weekday": "الأحد",
+   "portions": [
+    {
+     "book": "الخروج",
+     "chapters": [
+      9,
+      10
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "مرقس",
+     "chapters": [
+      2
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الأمثال",
+     "chapters": [
+      30
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-02-01",
+   "coptic": "24 طوبه",
+   "weekday": "الإثنين",
+   "portions": [
+    {
+     "book": "الخروج",
+     "chapters": [
+      11,
+      12
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "مرقس",
+     "chapters": [
+      3
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الأمثال",
+     "chapters": [
+      31
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-02-02",
+   "coptic": "25 طوبه",
+   "weekday": "الثلاثاء",
+   "portions": [
+    {
+     "book": "الخروج",
+     "chapters": [
+      13,
+      14
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "مرقس",
+     "chapters": [
+      4
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الجامعة",
+     "chapters": [
+      1
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-02-03",
+   "coptic": "26 طوبه",
+   "weekday": "الأربعاء",
+   "portions": [
+    {
+     "book": "الخروج",
+     "chapters": [
+      15,
+      16
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "مرقس",
+     "chapters": [
+      5
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الجامعة",
+     "chapters": [
+      2
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-02-04",
+   "coptic": "27 طوبه",
+   "weekday": "الخميس",
+   "portions": [
+    {
+     "book": "الخروج",
+     "chapters": [
+      17,
+      18
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "مرقس",
+     "chapters": [
+      6
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الجامعة",
+     "chapters": [
+      3
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-02-05",
+   "coptic": "28 طوبه",
+   "weekday": "الجمعة",
+   "portions": [
+    {
+     "book": "الخروج",
+     "chapters": [
+      19,
+      20
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "مرقس",
+     "chapters": [
+      7
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الجامعة",
+     "chapters": [
+      4
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-02-06",
+   "coptic": "29 طوبه",
+   "weekday": "السبت",
+   "portions": [
+    {
+     "book": "الخروج",
+     "chapters": [
+      21,
+      22
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "مرقس",
+     "chapters": [
+      8
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الجامعة",
+     "chapters": [
+      5
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-02-07",
+   "coptic": "30 طوبه",
+   "weekday": "الأحد",
+   "portions": [
+    {
+     "book": "الخروج",
+     "chapters": [
+      23,
+      24
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "مرقس",
+     "chapters": [
+      9
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الجامعة",
+     "chapters": [
+      6
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-02-08",
+   "coptic": "1 أمشير",
+   "weekday": "الإثنين",
+   "portions": [
+    {
+     "book": "الخروج",
+     "chapters": [
+      25,
+      26
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "مرقس",
+     "chapters": [
+      10
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الجامعة",
+     "chapters": [
+      7
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-02-09",
+   "coptic": "2 أمشير",
+   "weekday": "الثلاثاء",
+   "portions": [
+    {
+     "book": "الخروج",
+     "chapters": [
+      27,
+      28
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "مرقس",
+     "chapters": [
+      11
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الجامعة",
+     "chapters": [
+      8
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-02-10",
+   "coptic": "3 أمشير",
+   "weekday": "الأربعاء",
+   "portions": [
+    {
+     "book": "الخروج",
+     "chapters": [
+      29
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "مرقس",
+     "chapters": [
+      12
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الجامعة",
+     "chapters": [
+      9
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-02-11",
+   "coptic": "4 أمشير",
+   "weekday": "الخميس",
+   "portions": [
+    {
+     "book": "الخروج",
+     "chapters": [
+      30
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "مرقس",
+     "chapters": [
+      13
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الجامعة",
+     "chapters": [
+      10
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-02-12",
+   "coptic": "5 أمشير",
+   "weekday": "الجمعة",
+   "portions": [
+    {
+     "book": "الخروج",
+     "chapters": [
+      31
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "مرقس",
+     "chapters": [
+      14
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الجامعة",
+     "chapters": [
+      11
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-02-13",
+   "coptic": "6 أمشير",
+   "weekday": "السبت",
+   "portions": [
+    {
+     "book": "الخروج",
+     "chapters": [
+      32
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "مرقس",
+     "chapters": [
+      15
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الجامعة",
+     "chapters": [
+      12
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-02-14",
+   "coptic": "7 أمشير",
+   "weekday": "الأحد",
+   "portions": [
+    {
+     "book": "الخروج",
+     "chapters": [
+      33
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "مرقس",
+     "chapters": [
+      16
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "نشيد الأنشاد",
+     "chapters": [
+      1
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-02-15",
+   "coptic": "8 أمشير",
+   "weekday": "الإثنين",
+   "portions": [
+    {
+     "book": "الخروج",
+     "chapters": [
+      34
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "لوقا",
+     "chapters": [
+      1
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "نشيد الأنشاد",
+     "chapters": [
+      2
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": "دخول السيد المسيح الهيكل"
+  },
+  {
+   "date": "2027-02-16",
+   "coptic": "9 أمشير",
+   "weekday": "الثلاثاء",
+   "portions": [
+    {
+     "book": "الخروج",
+     "chapters": [
+      35
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "لوقا",
+     "chapters": [
+      2
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "نشيد الأنشاد",
+     "chapters": [
+      3
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-02-17",
+   "coptic": "10 أمشير",
+   "weekday": "الأربعاء",
+   "portions": [
+    {
+     "book": "الخروج",
+     "chapters": [
+      36
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "لوقا",
+     "chapters": [
+      3
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "نشيد الأنشاد",
+     "chapters": [
+      4
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-02-18",
+   "coptic": "11 أمشير",
+   "weekday": "الخميس",
+   "portions": [
+    {
+     "book": "الخروج",
+     "chapters": [
+      37
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "لوقا",
+     "chapters": [
+      4
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "نشيد الأنشاد",
+     "chapters": [
+      5
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-02-19",
+   "coptic": "12 أمشير",
+   "weekday": "الجمعة",
+   "portions": [
+    {
+     "book": "الخروج",
+     "chapters": [
+      38
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "لوقا",
+     "chapters": [
+      5
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "نشيد الأنشاد",
+     "chapters": [
+      6
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-02-20",
+   "coptic": "13 أمشير",
+   "weekday": "السبت",
+   "portions": [
+    {
+     "book": "الخروج",
+     "chapters": [
+      39
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "لوقا",
+     "chapters": [
+      6
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "نشيد الأنشاد",
+     "chapters": [
+      7
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-02-21",
+   "coptic": "14 أمشير",
+   "weekday": "الأحد",
+   "portions": [
+    {
+     "book": "الخروج",
+     "chapters": [
+      40
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "لوقا",
+     "chapters": [
+      7
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "نشيد الأنشاد",
+     "chapters": [
+      8
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-02-22",
+   "coptic": "15 أمشير",
+   "weekday": "الإثنين",
+   "portions": [
+    {
+     "book": "يونان",
+     "chapters": [
+      1
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "لوقا",
+     "chapters": [
+      8
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الحكمة",
+     "chapters": [
+      1
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-02-23",
+   "coptic": "16 أمشير",
+   "weekday": "الثلاثاء",
+   "portions": [
+    {
+     "book": "يونان",
+     "chapters": [
+      2
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "لوقا",
+     "chapters": [
+      9
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الحكمة",
+     "chapters": [
+      2
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": "صوم أهل نينوى (صوم يونان)"
+  },
+  {
+   "date": "2027-02-24",
+   "coptic": "17 أمشير",
+   "weekday": "الأربعاء",
+   "portions": [
+    {
+     "book": "يونان",
+     "chapters": [
+      3
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "لوقا",
+     "chapters": [
+      10
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الحكمة",
+     "chapters": [
+      3
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-02-25",
+   "coptic": "18 أمشير",
+   "weekday": "الخميس",
+   "portions": [
+    {
+     "book": "يونان",
+     "chapters": [
+      4
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "لوقا",
+     "chapters": [
+      11
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الحكمة",
+     "chapters": [
+      4
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": "فصح يونان"
+  },
+  {
+   "date": "2027-02-26",
+   "coptic": "19 أمشير",
+   "weekday": "الجمعة",
+   "portions": [
+    {
+     "book": "إرميا",
+     "chapters": [
+      1,
+      2
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "لوقا",
+     "chapters": [
+      12
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الحكمة",
+     "chapters": [
+      5
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-02-27",
+   "coptic": "20 أمشير",
+   "weekday": "السبت",
+   "portions": [
+    {
+     "book": "إرميا",
+     "chapters": [
+      3,
+      4
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "لوقا",
+     "chapters": [
+      13
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الحكمة",
+     "chapters": [
+      6
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-02-28",
+   "coptic": "21 أمشير",
+   "weekday": "الأحد",
+   "portions": [
+    {
+     "book": "إرميا",
+     "chapters": [
+      5,
+      6
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "لوقا",
+     "chapters": [
+      14
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الحكمة",
+     "chapters": [
+      7
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-03-01",
+   "coptic": "22 أمشير",
+   "weekday": "الإثنين",
+   "portions": [
+    {
+     "book": "إرميا",
+     "chapters": [
+      7,
+      8
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "لوقا",
+     "chapters": [
+      15
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الحكمة",
+     "chapters": [
+      8
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-03-02",
+   "coptic": "23 أمشير",
+   "weekday": "الثلاثاء",
+   "portions": [
+    {
+     "book": "إرميا",
+     "chapters": [
+      9,
+      10
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "لوقا",
+     "chapters": [
+      16
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الحكمة",
+     "chapters": [
+      9
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-03-03",
+   "coptic": "24 أمشير",
+   "weekday": "الأربعاء",
+   "portions": [
+    {
+     "book": "إرميا",
+     "chapters": [
+      11,
+      12
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "لوقا",
+     "chapters": [
+      17
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الحكمة",
+     "chapters": [
+      10
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-03-04",
+   "coptic": "25 أمشير",
+   "weekday": "الخميس",
+   "portions": [
+    {
+     "book": "إرميا",
+     "chapters": [
+      13,
+      14
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "لوقا",
+     "chapters": [
+      18
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الحكمة",
+     "chapters": [
+      11
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-03-05",
+   "coptic": "26 أمشير",
+   "weekday": "الجمعة",
+   "portions": [
+    {
+     "book": "إرميا",
+     "chapters": [
+      15,
+      16
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "لوقا",
+     "chapters": [
+      19
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الحكمة",
+     "chapters": [
+      12
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-03-06",
+   "coptic": "27 أمشير",
+   "weekday": "السبت",
+   "portions": [
+    {
+     "book": "إرميا",
+     "chapters": [
+      17,
+      18
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "لوقا",
+     "chapters": [
+      20
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الحكمة",
+     "chapters": [
+      13
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-03-07",
+   "coptic": "28 أمشير",
+   "weekday": "الأحد",
+   "portions": [
+    {
+     "book": "إرميا",
+     "chapters": [
+      19,
+      20
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "لوقا",
+     "chapters": [
+      21
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الحكمة",
+     "chapters": [
+      14
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-03-08",
+   "coptic": "29 أمشير",
+   "weekday": "الإثنين",
+   "portions": [
+    {
+     "book": "إرميا",
+     "chapters": [
+      21,
+      22
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "لوقا",
+     "chapters": [
+      22
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الحكمة",
+     "chapters": [
+      15
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": "الصوم المقدس"
+  },
+  {
+   "date": "2027-03-09",
+   "coptic": "30 أمشير",
+   "weekday": "الثلاثاء",
+   "portions": [
+    {
+     "book": "إرميا",
+     "chapters": [
+      23,
+      24
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "لوقا",
+     "chapters": [
+      23
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الحكمة",
+     "chapters": [
+      16
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-03-10",
+   "coptic": "1 برمهات",
+   "weekday": "الأربعاء",
+   "portions": [
+    {
+     "book": "إرميا",
+     "chapters": [
+      25,
+      26
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "لوقا",
+     "chapters": [
+      24
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الحكمة",
+     "chapters": [
+      17
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-03-11",
+   "coptic": "2 برمهات",
+   "weekday": "الخميس",
+   "portions": [
+    {
+     "book": "إرميا",
+     "chapters": [
+      27,
+      28
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "رومية",
+     "chapters": [
+      1
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الحكمة",
+     "chapters": [
+      18
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-03-12",
+   "coptic": "3 برمهات",
+   "weekday": "الجمعة",
+   "portions": [
+    {
+     "book": "إرميا",
+     "chapters": [
+      29,
+      30
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "رومية",
+     "chapters": [
+      2
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "الحكمة",
+     "chapters": [
+      19
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-03-13",
+   "coptic": "4 برمهات",
+   "weekday": "السبت",
+   "portions": [
+    {
+     "book": "إرميا",
+     "chapters": [
+      31,
+      32
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "رومية",
+     "chapters": [
+      3
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "أيوب",
+     "chapters": [
+      1
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-03-14",
+   "coptic": "5 برمهات",
+   "weekday": "الأحد",
+   "portions": [
+    {
+     "book": "إرميا",
+     "chapters": [
+      33,
+      34
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "رومية",
+     "chapters": [
+      4
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "أيوب",
+     "chapters": [
+      2
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-03-15",
+   "coptic": "6 برمهات",
+   "weekday": "الإثنين",
+   "portions": [
+    {
+     "book": "إرميا",
+     "chapters": [
+      35,
+      36
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "رومية",
+     "chapters": [
+      5
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "أيوب",
+     "chapters": [
+      3
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-03-16",
+   "coptic": "7 برمهات",
+   "weekday": "الثلاثاء",
+   "portions": [
+    {
+     "book": "إرميا",
+     "chapters": [
+      37,
+      38
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "رومية",
+     "chapters": [
+      6
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "أيوب",
+     "chapters": [
+      4
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-03-17",
+   "coptic": "8 برمهات",
+   "weekday": "الأربعاء",
+   "portions": [
+    {
+     "book": "إرميا",
+     "chapters": [
+      39,
+      40
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "رومية",
+     "chapters": [
+      7
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "أيوب",
+     "chapters": [
+      5
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-03-18",
+   "coptic": "9 برمهات",
+   "weekday": "الخميس",
+   "portions": [
+    {
+     "book": "إرميا",
+     "chapters": [
+      41,
+      42
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "رومية",
+     "chapters": [
+      8
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "أيوب",
+     "chapters": [
+      6
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-03-19",
+   "coptic": "10 برمهات",
+   "weekday": "الجمعة",
+   "portions": [
+    {
+     "book": "إرميا",
+     "chapters": [
+      43,
+      44
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "رومية",
+     "chapters": [
+      9
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "أيوب",
+     "chapters": [
+      7
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": "عيد الصليب"
+  },
+  {
+   "date": "2027-03-20",
+   "coptic": "11 برمهات",
+   "weekday": "السبت",
+   "portions": [
+    {
+     "book": "إرميا",
+     "chapters": [
+      45,
+      46
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "رومية",
+     "chapters": [
+      10
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "أيوب",
+     "chapters": [
+      8
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-03-21",
+   "coptic": "12 برمهات",
+   "weekday": "الأحد",
+   "portions": [
+    {
+     "book": "إرميا",
+     "chapters": [
+      47,
+      48
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "رومية",
+     "chapters": [
+      11
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "أيوب",
+     "chapters": [
+      9
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-03-22",
+   "coptic": "13 برمهات",
+   "weekday": "الإثنين",
+   "portions": [
+    {
+     "book": "إرميا",
+     "chapters": [
+      49,
+      50
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "رومية",
+     "chapters": [
+      12
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "أيوب",
+     "chapters": [
+      10
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-03-23",
+   "coptic": "14 برمهات",
+   "weekday": "الثلاثاء",
+   "portions": [
+    {
+     "book": "إرميا",
+     "chapters": [
+      51,
+      52
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "رومية",
+     "chapters": [
+      13
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "أيوب",
+     "chapters": [
+      11
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-03-24",
+   "coptic": "15 برمهات",
+   "weekday": "الأربعاء",
+   "portions": [
+    {
+     "book": "أشعياء",
+     "chapters": [
+      1,
+      2
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "رومية",
+     "chapters": [
+      14
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "أيوب",
+     "chapters": [
+      12
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-03-25",
+   "coptic": "16 برمهات",
+   "weekday": "الخميس",
+   "portions": [
+    {
+     "book": "أشعياء",
+     "chapters": [
+      3,
+      4
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "رومية",
+     "chapters": [
+      15
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "أيوب",
+     "chapters": [
+      13
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-03-26",
+   "coptic": "17 برمهات",
+   "weekday": "الجمعة",
+   "portions": [
+    {
+     "book": "أشعياء",
+     "chapters": [
+      5,
+      6
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "رومية",
+     "chapters": [
+      16
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "أيوب",
+     "chapters": [
+      14
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-03-27",
+   "coptic": "18 برمهات",
+   "weekday": "السبت",
+   "portions": [
+    {
+     "book": "أشعياء",
+     "chapters": [
+      7,
+      8
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "العبرانيين",
+     "chapters": [
+      1
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "أيوب",
+     "chapters": [
+      15
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-03-28",
+   "coptic": "19 برمهات",
+   "weekday": "الأحد",
+   "portions": [
+    {
+     "book": "أشعياء",
+     "chapters": [
+      9,
+      10
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "العبرانيين",
+     "chapters": [
+      2
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "أيوب",
+     "chapters": [
+      16
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-03-29",
+   "coptic": "20 برمهات",
+   "weekday": "الإثنين",
+   "portions": [
+    {
+     "book": "أشعياء",
+     "chapters": [
+      11,
+      12
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "العبرانيين",
+     "chapters": [
+      3
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "أيوب",
+     "chapters": [
+      17
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-03-30",
+   "coptic": "21 برمهات",
+   "weekday": "الثلاثاء",
+   "portions": [
+    {
+     "book": "أشعياء",
+     "chapters": [
+      13,
+      14
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "العبرانيين",
+     "chapters": [
+      4
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "أيوب",
+     "chapters": [
+      18
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-03-31",
+   "coptic": "22 برمهات",
+   "weekday": "الأربعاء",
+   "portions": [
+    {
+     "book": "أشعياء",
+     "chapters": [
+      15,
+      16
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "العبرانيين",
+     "chapters": [
+      5
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "أيوب",
+     "chapters": [
+      19
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-04-01",
+   "coptic": "23 برمهات",
+   "weekday": "الخميس",
+   "portions": [
+    {
+     "book": "أشعياء",
+     "chapters": [
+      17,
+      18
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "العبرانيين",
+     "chapters": [
+      6
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "أيوب",
+     "chapters": [
+      20
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-04-02",
+   "coptic": "24 برمهات",
+   "weekday": "الجمعة",
+   "portions": [
+    {
+     "book": "أشعياء",
+     "chapters": [
+      19,
+      20
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "العبرانيين",
+     "chapters": [
+      7
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "أيوب",
+     "chapters": [
+      21
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-04-03",
+   "coptic": "25 برمهات",
+   "weekday": "السبت",
+   "portions": [
+    {
+     "book": "أشعياء",
+     "chapters": [
+      21,
+      22
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "العبرانيين",
+     "chapters": [
+      8
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "أيوب",
+     "chapters": [
+      22
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-04-04",
+   "coptic": "26 برمهات",
+   "weekday": "الأحد",
+   "portions": [
+    {
+     "book": "أشعياء",
+     "chapters": [
+      23,
+      24
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "العبرانيين",
+     "chapters": [
+      9
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "أيوب",
+     "chapters": [
+      23
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-04-05",
+   "coptic": "27 برمهات",
+   "weekday": "الإثنين",
+   "portions": [
+    {
+     "book": "أشعياء",
+     "chapters": [
+      25,
+      26
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "العبرانيين",
+     "chapters": [
+      10
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "أيوب",
+     "chapters": [
+      24
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-04-06",
+   "coptic": "28 برمهات",
+   "weekday": "الثلاثاء",
+   "portions": [
+    {
+     "book": "أشعياء",
+     "chapters": [
+      27,
+      28
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "العبرانيين",
+     "chapters": [
+      11
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "أيوب",
+     "chapters": [
+      25
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-04-07",
+   "coptic": "29 برمهات",
+   "weekday": "الأربعاء",
+   "portions": [
+    {
+     "book": "أشعياء",
+     "chapters": [
+      29,
+      30
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "العبرانيين",
+     "chapters": [
+      12
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "أيوب",
+     "chapters": [
+      26
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-04-08",
+   "coptic": "30 برمهات",
+   "weekday": "الخميس",
+   "portions": [
+    {
+     "book": "أشعياء",
+     "chapters": [
+      31,
+      32
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "العبرانيين",
+     "chapters": [
+      13
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "أيوب",
+     "chapters": [
+      27
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-04-09",
+   "coptic": "1 برمودة",
+   "weekday": "الجمعة",
+   "portions": [
+    {
+     "book": "أشعياء",
+     "chapters": [
+      33,
+      34
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "غلاطية",
+     "chapters": [
+      1
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "أيوب",
+     "chapters": [
+      28
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-04-10",
+   "coptic": "2 برمودة",
+   "weekday": "السبت",
+   "portions": [
+    {
+     "book": "أشعياء",
+     "chapters": [
+      35,
+      36
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "غلاطية",
+     "chapters": [
+      2
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "أيوب",
+     "chapters": [
+      29
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-04-11",
+   "coptic": "3 برمودة",
+   "weekday": "الأحد",
+   "portions": [
+    {
+     "book": "أشعياء",
+     "chapters": [
+      37,
+      38
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "غلاطية",
+     "chapters": [
+      3
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "أيوب",
+     "chapters": [
+      30
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-04-12",
+   "coptic": "4 برمودة",
+   "weekday": "الإثنين",
+   "portions": [
+    {
+     "book": "أشعياء",
+     "chapters": [
+      39,
+      40
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "غلاطية",
+     "chapters": [
+      4
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "أيوب",
+     "chapters": [
+      31
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-04-13",
+   "coptic": "5 برمودة",
+   "weekday": "الثلاثاء",
+   "portions": [
+    {
+     "book": "أشعياء",
+     "chapters": [
+      41,
+      42
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "غلاطية",
+     "chapters": [
+      5
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "أيوب",
+     "chapters": [
+      32
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-04-14",
+   "coptic": "6 برمودة",
+   "weekday": "الأربعاء",
+   "portions": [
+    {
+     "book": "أشعياء",
+     "chapters": [
+      43,
+      44
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "غلاطية",
+     "chapters": [
+      6
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "أيوب",
+     "chapters": [
+      33
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-04-15",
+   "coptic": "7 برمودة",
+   "weekday": "الخميس",
+   "portions": [
+    {
+     "book": "أشعياء",
+     "chapters": [
+      45,
+      46,
+      47
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "أيوب",
+     "chapters": [
+      34
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-04-16",
+   "coptic": "8 برمودة",
+   "weekday": "الجمعة",
+   "portions": [
+    {
+     "book": "أشعياء",
+     "chapters": [
+      48,
+      49,
+      50
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "أيوب",
+     "chapters": [
+      35
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-04-17",
+   "coptic": "9 برمودة",
+   "weekday": "السبت",
+   "portions": [
+    {
+     "book": "أشعياء",
+     "chapters": [
+      51,
+      52,
+      53
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "أيوب",
+     "chapters": [
+      36
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-04-18",
+   "coptic": "10 برمودة",
+   "weekday": "الأحد",
+   "portions": [
+    {
+     "book": "أشعياء",
+     "chapters": [
+      54,
+      55,
+      56
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "أيوب",
+     "chapters": [
+      37
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-04-19",
+   "coptic": "11 برمودة",
+   "weekday": "الإثنين",
+   "portions": [
+    {
+     "book": "أشعياء",
+     "chapters": [
+      57,
+      58,
+      59
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "أيوب",
+     "chapters": [
+      38
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-04-20",
+   "coptic": "12 برمودة",
+   "weekday": "الثلاثاء",
+   "portions": [
+    {
+     "book": "أشعياء",
+     "chapters": [
+      60,
+      61,
+      62
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "أيوب",
+     "chapters": [
+      39
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-04-21",
+   "coptic": "13 برمودة",
+   "weekday": "الأربعاء",
+   "portions": [
+    {
+     "book": "أشعياء",
+     "chapters": [
+      63,
+      64
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "أيوب",
+     "chapters": [
+      40
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-04-22",
+   "coptic": "14 برمودة",
+   "weekday": "الخميس",
+   "portions": [
+    {
+     "book": "أشعياء",
+     "chapters": [
+      65,
+      66
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "أيوب",
+     "chapters": [
+      41
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-04-23",
+   "coptic": "15 برمودة",
+   "weekday": "الجمعة",
+   "portions": [
+    {
+     "book": "مراثي إرميا",
+     "chapters": [
+      1,
+      2
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "أيوب",
+     "chapters": [
+      42
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-04-24",
+   "coptic": "16 برمودة",
+   "weekday": "السبت",
+   "portions": [
+    {
+     "book": "مراثي إرميا",
+     "chapters": [
+      3,
+      4,
+      5
+     ],
+     "kind": "old"
+    }
+   ],
+   "note": "سبت لعازر"
+  },
+  {
+   "date": "2027-04-25",
+   "coptic": "17 برمودة",
+   "weekday": "الأحد",
+   "portions": [],
+   "note": "أحد الشعانين"
+  },
+  {
+   "date": "2027-04-26",
+   "coptic": "18 برمودة",
+   "weekday": "الإثنين",
+   "portions": [],
+   "note": ""
+  },
+  {
+   "date": "2027-04-27",
+   "coptic": "19 برمودة",
+   "weekday": "الثلاثاء",
+   "portions": [],
+   "note": "البصخة المقدسة (أسبوع الآلام)"
+  },
+  {
+   "date": "2027-04-28",
+   "coptic": "20 برمودة",
+   "weekday": "الأربعاء",
+   "portions": [],
+   "note": ""
+  },
+  {
+   "date": "2027-04-29",
+   "coptic": "21 برمودة",
+   "weekday": "الخميس",
+   "portions": [],
+   "note": "خميس العهد"
+  },
+  {
+   "date": "2027-04-30",
+   "coptic": "22 برمودة",
+   "weekday": "الجمعة",
+   "portions": [],
+   "note": "الجمعة العظيمة"
+  },
+  {
+   "date": "2027-05-01",
+   "coptic": "23 برمودة",
+   "weekday": "السبت",
+   "portions": [],
+   "note": "سبت النور"
+  },
+  {
+   "date": "2027-05-02",
+   "coptic": "24 برمودة",
+   "weekday": "الأحد",
+   "portions": [],
+   "note": "عيد القيامة المجيد"
+  },
+  {
+   "date": "2027-05-03",
+   "coptic": "25 برمودة",
+   "weekday": "الإثنين",
+   "portions": [
+    {
+     "book": "اللاويين",
+     "chapters": [
+      1,
+      2
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "يوحنا",
+     "chapters": [
+      1
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "يشوع بن سيراخ",
+     "chapters": [
+      1
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": "شم النسيم"
+  },
+  {
+   "date": "2027-05-04",
+   "coptic": "26 برمودة",
+   "weekday": "الثلاثاء",
+   "portions": [
+    {
+     "book": "اللاويين",
+     "chapters": [
+      3,
+      4
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "يوحنا",
+     "chapters": [
+      2
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "يشوع بن سيراخ",
+     "chapters": [
+      2
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-05-05",
+   "coptic": "27 برمودة",
+   "weekday": "الأربعاء",
+   "portions": [
+    {
+     "book": "اللاويين",
+     "chapters": [
+      5,
+      6
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "يوحنا",
+     "chapters": [
+      3
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "يشوع بن سيراخ",
+     "chapters": [
+      3
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-05-06",
+   "coptic": "28 برمودة",
+   "weekday": "الخميس",
+   "portions": [
+    {
+     "book": "اللاويين",
+     "chapters": [
+      7,
+      8
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "يوحنا",
+     "chapters": [
+      4
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "يشوع بن سيراخ",
+     "chapters": [
+      4
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-05-07",
+   "coptic": "29 برمودة",
+   "weekday": "الجمعة",
+   "portions": [
+    {
+     "book": "اللاويين",
+     "chapters": [
+      9,
+      10
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "يوحنا",
+     "chapters": [
+      5
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "يشوع بن سيراخ",
+     "chapters": [
+      5
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-05-08",
+   "coptic": "30 برمودة",
+   "weekday": "السبت",
+   "portions": [
+    {
+     "book": "اللاويين",
+     "chapters": [
+      11,
+      12
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "يوحنا",
+     "chapters": [
+      6
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "يشوع بن سيراخ",
+     "chapters": [
+      6
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-05-09",
+   "coptic": "1 بشنس",
+   "weekday": "الأحد",
+   "portions": [
+    {
+     "book": "اللاويين",
+     "chapters": [
+      13,
+      14
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "يوحنا",
+     "chapters": [
+      7
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "يشوع بن سيراخ",
+     "chapters": [
+      7
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": "أحد توما · ميلاد العذراء"
+  },
+  {
+   "date": "2027-05-10",
+   "coptic": "2 بشنس",
+   "weekday": "الإثنين",
+   "portions": [
+    {
+     "book": "اللاويين",
+     "chapters": [
+      15,
+      16
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "يوحنا",
+     "chapters": [
+      8
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "يشوع بن سيراخ",
+     "chapters": [
+      8
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-05-11",
+   "coptic": "3 بشنس",
+   "weekday": "الثلاثاء",
+   "portions": [
+    {
+     "book": "اللاويين",
+     "chapters": [
+      17,
+      18
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "يوحنا",
+     "chapters": [
+      9
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "يشوع بن سيراخ",
+     "chapters": [
+      9
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-05-12",
+   "coptic": "4 بشنس",
+   "weekday": "الأربعاء",
+   "portions": [
+    {
+     "book": "اللاويين",
+     "chapters": [
+      19,
+      20
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "يوحنا",
+     "chapters": [
+      10
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "يشوع بن سيراخ",
+     "chapters": [
+      10
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-05-13",
+   "coptic": "5 بشنس",
+   "weekday": "الخميس",
+   "portions": [
+    {
+     "book": "اللاويين",
+     "chapters": [
+      21,
+      22
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "يوحنا",
+     "chapters": [
+      11
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "يشوع بن سيراخ",
+     "chapters": [
+      11
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-05-14",
+   "coptic": "6 بشنس",
+   "weekday": "الجمعة",
+   "portions": [
+    {
+     "book": "اللاويين",
+     "chapters": [
+      23,
+      24
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "يوحنا",
+     "chapters": [
+      12
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "يشوع بن سيراخ",
+     "chapters": [
+      12
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-05-15",
+   "coptic": "7 بشنس",
+   "weekday": "السبت",
+   "portions": [
+    {
+     "book": "اللاويين",
+     "chapters": [
+      25,
+      26
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "يوحنا",
+     "chapters": [
+      13
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "يشوع بن سيراخ",
+     "chapters": [
+      13
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-05-16",
+   "coptic": "8 بشنس",
+   "weekday": "الأحد",
+   "portions": [
+    {
+     "book": "اللاويين",
+     "chapters": [
+      27
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "يوحنا",
+     "chapters": [
+      14
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "يشوع بن سيراخ",
+     "chapters": [
+      14
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-05-17",
+   "coptic": "9 بشنس",
+   "weekday": "الإثنين",
+   "portions": [
+    {
+     "book": "العدد",
+     "chapters": [
+      1,
+      2
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "يوحنا",
+     "chapters": [
+      15
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "يشوع بن سيراخ",
+     "chapters": [
+      15
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-05-18",
+   "coptic": "10 بشنس",
+   "weekday": "الثلاثاء",
+   "portions": [
+    {
+     "book": "العدد",
+     "chapters": [
+      3,
+      4
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "يوحنا",
+     "chapters": [
+      16
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "يشوع بن سيراخ",
+     "chapters": [
+      16
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-05-19",
+   "coptic": "11 بشنس",
+   "weekday": "الأربعاء",
+   "portions": [
+    {
+     "book": "العدد",
+     "chapters": [
+      5,
+      6
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "يوحنا",
+     "chapters": [
+      17
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "يشوع بن سيراخ",
+     "chapters": [
+      17
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-05-20",
+   "coptic": "12 بشنس",
+   "weekday": "الخميس",
+   "portions": [
+    {
+     "book": "العدد",
+     "chapters": [
+      7,
+      8
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "يوحنا",
+     "chapters": [
+      18
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "يشوع بن سيراخ",
+     "chapters": [
+      18
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-05-21",
+   "coptic": "13 بشنس",
+   "weekday": "الجمعة",
+   "portions": [
+    {
+     "book": "العدد",
+     "chapters": [
+      9,
+      10
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "يوحنا",
+     "chapters": [
+      19
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "يشوع بن سيراخ",
+     "chapters": [
+      19
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-05-22",
+   "coptic": "14 بشنس",
+   "weekday": "السبت",
+   "portions": [
+    {
+     "book": "العدد",
+     "chapters": [
+      11,
+      12
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "يوحنا",
+     "chapters": [
+      20
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "يشوع بن سيراخ",
+     "chapters": [
+      20
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-05-23",
+   "coptic": "15 بشنس",
+   "weekday": "الأحد",
+   "portions": [
+    {
+     "book": "العدد",
+     "chapters": [
+      13,
+      14
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "يوحنا",
+     "chapters": [
+      21
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "يشوع بن سيراخ",
+     "chapters": [
+      21
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-05-24",
+   "coptic": "16 بشنس",
+   "weekday": "الإثنين",
+   "portions": [
+    {
+     "book": "العدد",
+     "chapters": [
+      15,
+      16
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "يوحنا الأولى",
+     "chapters": [
+      1
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "يشوع بن سيراخ",
+     "chapters": [
+      22
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-05-25",
+   "coptic": "17 بشنس",
+   "weekday": "الثلاثاء",
+   "portions": [
+    {
+     "book": "العدد",
+     "chapters": [
+      17,
+      18
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "يوحنا الأولى",
+     "chapters": [
+      2
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "يشوع بن سيراخ",
+     "chapters": [
+      23
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-05-26",
+   "coptic": "18 بشنس",
+   "weekday": "الأربعاء",
+   "portions": [
+    {
+     "book": "العدد",
+     "chapters": [
+      19,
+      20
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "يوحنا الأولى",
+     "chapters": [
+      3
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "يشوع بن سيراخ",
+     "chapters": [
+      24
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-05-27",
+   "coptic": "19 بشنس",
+   "weekday": "الخميس",
+   "portions": [
+    {
+     "book": "العدد",
+     "chapters": [
+      21,
+      22
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "يوحنا الأولى",
+     "chapters": [
+      4
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "يشوع بن سيراخ",
+     "chapters": [
+      25
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-05-28",
+   "coptic": "20 بشنس",
+   "weekday": "الجمعة",
+   "portions": [
+    {
+     "book": "العدد",
+     "chapters": [
+      23,
+      24
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "يوحنا الأولى",
+     "chapters": [
+      5
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "يشوع بن سيراخ",
+     "chapters": [
+      26
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-05-29",
+   "coptic": "21 بشنس",
+   "weekday": "السبت",
+   "portions": [
+    {
+     "book": "العدد",
+     "chapters": [
+      25,
+      26
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "",
+     "chapters": [],
+     "raw": "يوحنا الثانية يوحنا الثالثة",
+     "kind": "new"
+    },
+    {
+     "book": "يشوع بن سيراخ",
+     "chapters": [
+      27
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-05-30",
+   "coptic": "22 بشنس",
+   "weekday": "الأحد",
+   "portions": [
+    {
+     "book": "العدد",
+     "chapters": [
+      27,
+      28
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "الرؤيا",
+     "chapters": [
+      1
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "يشوع بن سيراخ",
+     "chapters": [
+      28
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-05-31",
+   "coptic": "23 بشنس",
+   "weekday": "الإثنين",
+   "portions": [
+    {
+     "book": "العدد",
+     "chapters": [
+      29,
+      30
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "الرؤيا",
+     "chapters": [
+      2
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "يشوع بن سيراخ",
+     "chapters": [
+      29
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-06-01",
+   "coptic": "24 بشنس",
+   "weekday": "الثلاثاء",
+   "portions": [
+    {
+     "book": "العدد",
+     "chapters": [
+      31,
+      32
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "الرؤيا",
+     "chapters": [
+      3
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "يشوع بن سيراخ",
+     "chapters": [
+      30
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": "دخول المسيح أرض مصر"
+  },
+  {
+   "date": "2027-06-02",
+   "coptic": "25 بشنس",
+   "weekday": "الأربعاء",
+   "portions": [
+    {
+     "book": "العدد",
+     "chapters": [
+      33,
+      34
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "الرؤيا",
+     "chapters": [
+      4
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "يشوع بن سيراخ",
+     "chapters": [
+      31
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-06-03",
+   "coptic": "26 بشنس",
+   "weekday": "الخميس",
+   "portions": [
+    {
+     "book": "العدد",
+     "chapters": [
+      35,
+      36
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "الرؤيا",
+     "chapters": [
+      5
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "يشوع بن سيراخ",
+     "chapters": [
+      32
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-06-04",
+   "coptic": "27 بشنس",
+   "weekday": "الجمعة",
+   "portions": [
+    {
+     "book": "التثنية",
+     "chapters": [
+      1,
+      2
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "الرؤيا",
+     "chapters": [
+      6
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "يشوع بن سيراخ",
+     "chapters": [
+      33
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-06-05",
+   "coptic": "28 بشنس",
+   "weekday": "السبت",
+   "portions": [
+    {
+     "book": "التثنية",
+     "chapters": [
+      3,
+      4
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "الرؤيا",
+     "chapters": [
+      7
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "يشوع بن سيراخ",
+     "chapters": [
+      34
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-06-06",
+   "coptic": "29 بشنس",
+   "weekday": "الأحد",
+   "portions": [
+    {
+     "book": "التثنية",
+     "chapters": [
+      5,
+      6
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "الرؤيا",
+     "chapters": [
+      8
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "يشوع بن سيراخ",
+     "chapters": [
+      35
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-06-07",
+   "coptic": "30 بشنس",
+   "weekday": "الإثنين",
+   "portions": [
+    {
+     "book": "التثنية",
+     "chapters": [
+      7,
+      8
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "الرؤيا",
+     "chapters": [
+      9
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "يشوع بن سيراخ",
+     "chapters": [
+      36
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-06-08",
+   "coptic": "1 بؤونة",
+   "weekday": "الثلاثاء",
+   "portions": [
+    {
+     "book": "التثنية",
+     "chapters": [
+      9,
+      10
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "الرؤيا",
+     "chapters": [
+      10
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "يشوع بن سيراخ",
+     "chapters": [
+      37
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-06-09",
+   "coptic": "2 بؤونة",
+   "weekday": "الأربعاء",
+   "portions": [
+    {
+     "book": "التثنية",
+     "chapters": [
+      11,
+      12
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "الرؤيا",
+     "chapters": [
+      11
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "يشوع بن سيراخ",
+     "chapters": [
+      38
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-06-10",
+   "coptic": "3 بؤونة",
+   "weekday": "الخميس",
+   "portions": [
+    {
+     "book": "التثنية",
+     "chapters": [
+      13,
+      14
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "الرؤيا",
+     "chapters": [
+      12
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "يشوع بن سيراخ",
+     "chapters": [
+      39
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": "عيد الصعود"
+  },
+  {
+   "date": "2027-06-11",
+   "coptic": "4 بؤونة",
+   "weekday": "الجمعة",
+   "portions": [
+    {
+     "book": "التثنية",
+     "chapters": [
+      15,
+      16
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "الرؤيا",
+     "chapters": [
+      13
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "يشوع بن سيراخ",
+     "chapters": [
+      40
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-06-12",
+   "coptic": "5 بؤونة",
+   "weekday": "السبت",
+   "portions": [
+    {
+     "book": "التثنية",
+     "chapters": [
+      17,
+      18
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "الرؤيا",
+     "chapters": [
+      14
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "يشوع بن سيراخ",
+     "chapters": [
+      41
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-06-13",
+   "coptic": "6 بؤونة",
+   "weekday": "الأحد",
+   "portions": [
+    {
+     "book": "التثنية",
+     "chapters": [
+      19,
+      20
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "الرؤيا",
+     "chapters": [
+      15
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "يشوع بن سيراخ",
+     "chapters": [
+      42
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-06-14",
+   "coptic": "7 بؤونة",
+   "weekday": "الإثنين",
+   "portions": [
+    {
+     "book": "التثنية",
+     "chapters": [
+      21,
+      22
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "الرؤيا",
+     "chapters": [
+      16
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "يشوع بن سيراخ",
+     "chapters": [
+      43
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-06-15",
+   "coptic": "8 بؤونة",
+   "weekday": "الثلاثاء",
+   "portions": [
+    {
+     "book": "التثنية",
+     "chapters": [
+      23,
+      24
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "الرؤيا",
+     "chapters": [
+      17
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "يشوع بن سيراخ",
+     "chapters": [
+      44
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-06-16",
+   "coptic": "9 بؤونة",
+   "weekday": "الأربعاء",
+   "portions": [
+    {
+     "book": "التثنية",
+     "chapters": [
+      25,
+      26
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "الرؤيا",
+     "chapters": [
+      18
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "يشوع بن سيراخ",
+     "chapters": [
+      45
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-06-17",
+   "coptic": "10 بؤونة",
+   "weekday": "الخميس",
+   "portions": [
+    {
+     "book": "التثنية",
+     "chapters": [
+      27,
+      28
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "الرؤيا",
+     "chapters": [
+      19
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "يشوع بن سيراخ",
+     "chapters": [
+      46
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-06-18",
+   "coptic": "11 بؤونة",
+   "weekday": "الجمعة",
+   "portions": [
+    {
+     "book": "التثنية",
+     "chapters": [
+      29,
+      30
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "الرؤيا",
+     "chapters": [
+      20
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "يشوع بن سيراخ",
+     "chapters": [
+      47
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-06-19",
+   "coptic": "12 بؤونة",
+   "weekday": "السبت",
+   "portions": [
+    {
+     "book": "التثنية",
+     "chapters": [
+      31,
+      32
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "الرؤيا",
+     "chapters": [
+      21
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "يشوع بن سيراخ",
+     "chapters": [
+      48
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-06-20",
+   "coptic": "13 بؤونة",
+   "weekday": "الأحد",
+   "portions": [
+    {
+     "book": "التثنية",
+     "chapters": [
+      33,
+      34
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "الرؤيا",
+     "chapters": [
+      22
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "يشوع بن سيراخ",
+     "chapters": [
+      49
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": "عيد العنصرة"
+  },
+  {
+   "date": "2027-06-21",
+   "coptic": "14 بؤونة",
+   "weekday": "الإثنين",
+   "portions": [
+    {
+     "book": "يشوع",
+     "chapters": [
+      1,
+      2
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "أعمال الرسل",
+     "chapters": [
+      1
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "يشوع بن سيراخ",
+     "chapters": [
+      50
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": "صوم الرسل"
+  },
+  {
+   "date": "2027-06-22",
+   "coptic": "15 بؤونة",
+   "weekday": "الثلاثاء",
+   "portions": [
+    {
+     "book": "يشوع",
+     "chapters": [
+      3,
+      4
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "أعمال الرسل",
+     "chapters": [
+      2
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "يشوع بن سيراخ",
+     "chapters": [
+      51
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-06-23",
+   "coptic": "16 بؤونة",
+   "weekday": "الأربعاء",
+   "portions": [
+    {
+     "book": "يشوع",
+     "chapters": [
+      5,
+      6
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "أعمال الرسل",
+     "chapters": [
+      3
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "باروخ",
+     "chapters": [
+      1
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-06-24",
+   "coptic": "17 بؤونة",
+   "weekday": "الخميس",
+   "portions": [
+    {
+     "book": "يشوع",
+     "chapters": [
+      7,
+      8
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "أعمال الرسل",
+     "chapters": [
+      4
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "باروخ",
+     "chapters": [
+      2
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-06-25",
+   "coptic": "18 بؤونة",
+   "weekday": "الجمعة",
+   "portions": [
+    {
+     "book": "يشوع",
+     "chapters": [
+      9,
+      10
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "أعمال الرسل",
+     "chapters": [
+      5
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "باروخ",
+     "chapters": [
+      3
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-06-26",
+   "coptic": "19 بؤونة",
+   "weekday": "السبت",
+   "portions": [
+    {
+     "book": "يشوع",
+     "chapters": [
+      11,
+      12
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "أعمال الرسل",
+     "chapters": [
+      6
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "باروخ",
+     "chapters": [
+      4
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-06-27",
+   "coptic": "20 بؤونة",
+   "weekday": "الأحد",
+   "portions": [
+    {
+     "book": "يشوع",
+     "chapters": [
+      13,
+      14
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "أعمال الرسل",
+     "chapters": [
+      7
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "باروخ",
+     "chapters": [
+      5
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-06-28",
+   "coptic": "21 بؤونة",
+   "weekday": "الإثنين",
+   "portions": [
+    {
+     "book": "يشوع",
+     "chapters": [
+      15,
+      16
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "أعمال الرسل",
+     "chapters": [
+      8
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "باروخ",
+     "chapters": [
+      6
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-06-29",
+   "coptic": "22 بؤونة",
+   "weekday": "الثلاثاء",
+   "portions": [
+    {
+     "book": "يشوع",
+     "chapters": [
+      17,
+      18
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "أعمال الرسل",
+     "chapters": [
+      9
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      1
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-06-30",
+   "coptic": "23 بؤونة",
+   "weekday": "الأربعاء",
+   "portions": [
+    {
+     "book": "يشوع",
+     "chapters": [
+      19,
+      20
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "أعمال الرسل",
+     "chapters": [
+      10
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      2
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-07-01",
+   "coptic": "24 بؤونة",
+   "weekday": "الخميس",
+   "portions": [
+    {
+     "book": "يشوع",
+     "chapters": [
+      21,
+      22
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "أعمال الرسل",
+     "chapters": [
+      11
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      3
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-07-02",
+   "coptic": "25 بؤونة",
+   "weekday": "الجمعة",
+   "portions": [
+    {
+     "book": "يشوع",
+     "chapters": [
+      23,
+      24
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "أعمال الرسل",
+     "chapters": [
+      12
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      4
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-07-03",
+   "coptic": "26 بؤونة",
+   "weekday": "السبت",
+   "portions": [
+    {
+     "book": "القضاة",
+     "chapters": [
+      1,
+      2
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "أعمال الرسل",
+     "chapters": [
+      13
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      5
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-07-04",
+   "coptic": "27 بؤونة",
+   "weekday": "الأحد",
+   "portions": [
+    {
+     "book": "القضاة",
+     "chapters": [
+      3,
+      4
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "أعمال الرسل",
+     "chapters": [
+      14
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      6
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-07-05",
+   "coptic": "28 بؤونة",
+   "weekday": "الإثنين",
+   "portions": [
+    {
+     "book": "القضاة",
+     "chapters": [
+      5,
+      6
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "أعمال الرسل",
+     "chapters": [
+      15
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      7
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-07-06",
+   "coptic": "29 بؤونة",
+   "weekday": "الثلاثاء",
+   "portions": [
+    {
+     "book": "القضاة",
+     "chapters": [
+      7,
+      8
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "أعمال الرسل",
+     "chapters": [
+      16
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      8
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-07-07",
+   "coptic": "30 بؤونة",
+   "weekday": "الأربعاء",
+   "portions": [
+    {
+     "book": "القضاة",
+     "chapters": [
+      9,
+      10
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "أعمال الرسل",
+     "chapters": [
+      17
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      9
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-07-08",
+   "coptic": "1 أبيب",
+   "weekday": "الخميس",
+   "portions": [
+    {
+     "book": "القضاة",
+     "chapters": [
+      11,
+      12
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "أعمال الرسل",
+     "chapters": [
+      18
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      10
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-07-09",
+   "coptic": "2 أبيب",
+   "weekday": "الجمعة",
+   "portions": [
+    {
+     "book": "القضاة",
+     "chapters": [
+      13,
+      14
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "أعمال الرسل",
+     "chapters": [
+      19
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      11
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-07-10",
+   "coptic": "3 أبيب",
+   "weekday": "السبت",
+   "portions": [
+    {
+     "book": "القضاة",
+     "chapters": [
+      15,
+      16
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "أعمال الرسل",
+     "chapters": [
+      20
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      12
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-07-11",
+   "coptic": "4 أبيب",
+   "weekday": "الأحد",
+   "portions": [
+    {
+     "book": "القضاة",
+     "chapters": [
+      17,
+      18
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "أعمال الرسل",
+     "chapters": [
+      21
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      13
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-07-12",
+   "coptic": "5 أبيب",
+   "weekday": "الإثنين",
+   "portions": [
+    {
+     "book": "القضاة",
+     "chapters": [
+      19,
+      20
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "أعمال الرسل",
+     "chapters": [
+      22
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      14
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": "عيد الرسل"
+  },
+  {
+   "date": "2027-07-13",
+   "coptic": "6 أبيب",
+   "weekday": "الثلاثاء",
+   "portions": [
+    {
+     "book": "القضاة",
+     "chapters": [
+      21
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "أعمال الرسل",
+     "chapters": [
+      23
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      15
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-07-14",
+   "coptic": "7 أبيب",
+   "weekday": "الأربعاء",
+   "portions": [
+    {
+     "book": "راعوث",
+     "chapters": [
+      1,
+      2
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "أعمال الرسل",
+     "chapters": [
+      24
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      16
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-07-15",
+   "coptic": "8 أبيب",
+   "weekday": "الخميس",
+   "portions": [
+    {
+     "book": "راعوث",
+     "chapters": [
+      3,
+      4
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "أعمال الرسل",
+     "chapters": [
+      25
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      17
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-07-16",
+   "coptic": "9 أبيب",
+   "weekday": "الجمعة",
+   "portions": [
+    {
+     "book": "صموئيل الأول",
+     "chapters": [
+      1,
+      2
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "أعمال الرسل",
+     "chapters": [
+      26
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      18
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-07-17",
+   "coptic": "10 أبيب",
+   "weekday": "السبت",
+   "portions": [
+    {
+     "book": "صموئيل الأول",
+     "chapters": [
+      3,
+      4
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "أعمال الرسل",
+     "chapters": [
+      27
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      19
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-07-18",
+   "coptic": "11 أبيب",
+   "weekday": "الأحد",
+   "portions": [
+    {
+     "book": "صموئيل الأول",
+     "chapters": [
+      5,
+      6
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "أعمال الرسل",
+     "chapters": [
+      28
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      20
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-07-19",
+   "coptic": "12 أبيب",
+   "weekday": "الإثنين",
+   "portions": [
+    {
+     "book": "صموئيل الأول",
+     "chapters": [
+      7,
+      8
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "يعقوب",
+     "chapters": [
+      1
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      21
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-07-20",
+   "coptic": "13 أبيب",
+   "weekday": "الثلاثاء",
+   "portions": [
+    {
+     "book": "صموئيل الأول",
+     "chapters": [
+      9,
+      10
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "يعقوب",
+     "chapters": [
+      2
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      22
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-07-21",
+   "coptic": "14 أبيب",
+   "weekday": "الأربعاء",
+   "portions": [
+    {
+     "book": "صموئيل الأول",
+     "chapters": [
+      11,
+      12
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "يعقوب",
+     "chapters": [
+      3
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      23
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-07-22",
+   "coptic": "15 أبيب",
+   "weekday": "الخميس",
+   "portions": [
+    {
+     "book": "صموئيل الأول",
+     "chapters": [
+      13,
+      14
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "يعقوب",
+     "chapters": [
+      4
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      24
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-07-23",
+   "coptic": "16 أبيب",
+   "weekday": "الجمعة",
+   "portions": [
+    {
+     "book": "صموئيل الأول",
+     "chapters": [
+      15,
+      16
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "يعقوب",
+     "chapters": [
+      5
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      25
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-07-24",
+   "coptic": "17 أبيب",
+   "weekday": "السبت",
+   "portions": [
+    {
+     "book": "صموئيل الأول",
+     "chapters": [
+      17,
+      18
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "بطرس الأولى",
+     "chapters": [
+      1
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      26
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-07-25",
+   "coptic": "18 أبيب",
+   "weekday": "الأحد",
+   "portions": [
+    {
+     "book": "صموئيل الأول",
+     "chapters": [
+      19,
+      20
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "بطرس الأولى",
+     "chapters": [
+      2
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      27
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-07-26",
+   "coptic": "19 أبيب",
+   "weekday": "الإثنين",
+   "portions": [
+    {
+     "book": "صموئيل الأول",
+     "chapters": [
+      21,
+      22
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "بطرس الأولى",
+     "chapters": [
+      3
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      28
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-07-27",
+   "coptic": "20 أبيب",
+   "weekday": "الثلاثاء",
+   "portions": [
+    {
+     "book": "صموئيل الأول",
+     "chapters": [
+      23,
+      24
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "بطرس الأولى",
+     "chapters": [
+      4
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      29
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-07-28",
+   "coptic": "21 أبيب",
+   "weekday": "الأربعاء",
+   "portions": [
+    {
+     "book": "صموئيل الأول",
+     "chapters": [
+      25,
+      26
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "بطرس الأولى",
+     "chapters": [
+      5
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      30
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-07-29",
+   "coptic": "22 أبيب",
+   "weekday": "الخميس",
+   "portions": [
+    {
+     "book": "صموئيل الأول",
+     "chapters": [
+      27,
+      28
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "بطرس الثانية",
+     "chapters": [
+      1
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      31
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-07-30",
+   "coptic": "23 أبيب",
+   "weekday": "الجمعة",
+   "portions": [
+    {
+     "book": "صموئيل الأول",
+     "chapters": [
+      29,
+      30
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "بطرس الثانية",
+     "chapters": [
+      2
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      32
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-07-31",
+   "coptic": "24 أبيب",
+   "weekday": "السبت",
+   "portions": [
+    {
+     "book": "صموئيل الأول",
+     "chapters": [
+      31
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "بطرس الثانية",
+     "chapters": [
+      3
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      33
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-08-01",
+   "coptic": "25 أبيب",
+   "weekday": "الأحد",
+   "portions": [
+    {
+     "book": "صموئيل الثاني",
+     "chapters": [
+      1,
+      2
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "",
+     "chapters": [],
+     "raw": "يهوذا",
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      34
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-08-02",
+   "coptic": "26 أبيب",
+   "weekday": "الإثنين",
+   "portions": [
+    {
+     "book": "صموئيل الثاني",
+     "chapters": [
+      3,
+      4
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "كورنثوس الأولى",
+     "chapters": [
+      1
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      35
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-08-03",
+   "coptic": "27 أبيب",
+   "weekday": "الثلاثاء",
+   "portions": [
+    {
+     "book": "صموئيل الثاني",
+     "chapters": [
+      5,
+      6
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "كورنثوس الأولى",
+     "chapters": [
+      2
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      36
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-08-04",
+   "coptic": "28 أبيب",
+   "weekday": "الأربعاء",
+   "portions": [
+    {
+     "book": "صموئيل الثاني",
+     "chapters": [
+      7,
+      8
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "كورنثوس الأولى",
+     "chapters": [
+      3
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      37
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-08-05",
+   "coptic": "29 أبيب",
+   "weekday": "الخميس",
+   "portions": [
+    {
+     "book": "صموئيل الثاني",
+     "chapters": [
+      9,
+      10
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "كورنثوس الأولى",
+     "chapters": [
+      4
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      38
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-08-06",
+   "coptic": "30 أبيب",
+   "weekday": "الجمعة",
+   "portions": [
+    {
+     "book": "صموئيل الثاني",
+     "chapters": [
+      11,
+      12
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "كورنثوس الأولى",
+     "chapters": [
+      5
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      39
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-08-07",
+   "coptic": "1 مسرى",
+   "weekday": "السبت",
+   "portions": [
+    {
+     "book": "صموئيل الثاني",
+     "chapters": [
+      13,
+      14
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "كورنثوس الأولى",
+     "chapters": [
+      6
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      40
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": "صوم العذراء"
+  },
+  {
+   "date": "2027-08-08",
+   "coptic": "2 مسرى",
+   "weekday": "الأحد",
+   "portions": [
+    {
+     "book": "صموئيل الثاني",
+     "chapters": [
+      15,
+      16
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "كورنثوس الأولى",
+     "chapters": [
+      7
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      41
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-08-09",
+   "coptic": "3 مسرى",
+   "weekday": "الإثنين",
+   "portions": [
+    {
+     "book": "صموئيل الثاني",
+     "chapters": [
+      17,
+      18
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "كورنثوس الأولى",
+     "chapters": [
+      8
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      42
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-08-10",
+   "coptic": "4 مسرى",
+   "weekday": "الثلاثاء",
+   "portions": [
+    {
+     "book": "صموئيل الثاني",
+     "chapters": [
+      19,
+      20
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "كورنثوس الأولى",
+     "chapters": [
+      9
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      43
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-08-11",
+   "coptic": "5 مسرى",
+   "weekday": "الأربعاء",
+   "portions": [
+    {
+     "book": "صموئيل الثاني",
+     "chapters": [
+      21,
+      22
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "كورنثوس الأولى",
+     "chapters": [
+      10
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      44
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-08-12",
+   "coptic": "6 مسرى",
+   "weekday": "الخميس",
+   "portions": [
+    {
+     "book": "صموئيل الثاني",
+     "chapters": [
+      23,
+      24
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "كورنثوس الأولى",
+     "chapters": [
+      11
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      45
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-08-13",
+   "coptic": "7 مسرى",
+   "weekday": "الجمعة",
+   "portions": [
+    {
+     "book": "الملوك الأول",
+     "chapters": [
+      1,
+      2
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "كورنثوس الأولى",
+     "chapters": [
+      12
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      46
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-08-14",
+   "coptic": "8 مسرى",
+   "weekday": "السبت",
+   "portions": [
+    {
+     "book": "الملوك الأول",
+     "chapters": [
+      3,
+      4
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "كورنثوس الأولى",
+     "chapters": [
+      13
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      47
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-08-15",
+   "coptic": "9 مسرى",
+   "weekday": "الأحد",
+   "portions": [
+    {
+     "book": "الملوك الأول",
+     "chapters": [
+      5,
+      6
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "كورنثوس الأولى",
+     "chapters": [
+      14
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      48
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-08-16",
+   "coptic": "10 مسرى",
+   "weekday": "الإثنين",
+   "portions": [
+    {
+     "book": "الملوك الأول",
+     "chapters": [
+      7,
+      8
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "كورنثوس الأولى",
+     "chapters": [
+      15
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      49
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-08-17",
+   "coptic": "11 مسرى",
+   "weekday": "الثلاثاء",
+   "portions": [
+    {
+     "book": "الملوك الأول",
+     "chapters": [
+      9,
+      10
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "كورنثوس الأولى",
+     "chapters": [
+      16
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      50
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-08-18",
+   "coptic": "12 مسرى",
+   "weekday": "الأربعاء",
+   "portions": [
+    {
+     "book": "الملوك الأول",
+     "chapters": [
+      11,
+      12
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "كورنثوس الثانية",
+     "chapters": [
+      1
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      51
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-08-19",
+   "coptic": "13 مسرى",
+   "weekday": "الخميس",
+   "portions": [
+    {
+     "book": "الملوك الأول",
+     "chapters": [
+      13,
+      14
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "كورنثوس الثانية",
+     "chapters": [
+      2
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      52
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-08-20",
+   "coptic": "14 مسرى",
+   "weekday": "الجمعة",
+   "portions": [
+    {
+     "book": "الملوك الأول",
+     "chapters": [
+      15,
+      16
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "كورنثوس الثانية",
+     "chapters": [
+      3
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      53
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-08-21",
+   "coptic": "15 مسرى",
+   "weekday": "السبت",
+   "portions": [
+    {
+     "book": "الملوك الأول",
+     "chapters": [
+      17,
+      18
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "كورنثوس الثانية",
+     "chapters": [
+      4
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      54
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-08-22",
+   "coptic": "16 مسرى",
+   "weekday": "الأحد",
+   "portions": [
+    {
+     "book": "الملوك الأول",
+     "chapters": [
+      19,
+      20
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "كورنثوس الثانية",
+     "chapters": [
+      5
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      55
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": "عيد العذراء"
+  },
+  {
+   "date": "2027-08-23",
+   "coptic": "17 مسرى",
+   "weekday": "الإثنين",
+   "portions": [
+    {
+     "book": "الملوك الأول",
+     "chapters": [
+      21,
+      22
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "كورنثوس الثانية",
+     "chapters": [
+      6
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      56
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-08-24",
+   "coptic": "18 مسرى",
+   "weekday": "الثلاثاء",
+   "portions": [
+    {
+     "book": "الملوك الثاني",
+     "chapters": [
+      1,
+      2
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "كورنثوس الثانية",
+     "chapters": [
+      7
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      57
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-08-25",
+   "coptic": "19 مسرى",
+   "weekday": "الأربعاء",
+   "portions": [
+    {
+     "book": "الملوك الثاني",
+     "chapters": [
+      3,
+      4
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "كورنثوس الثانية",
+     "chapters": [
+      8
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      58
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-08-26",
+   "coptic": "20 مسرى",
+   "weekday": "الخميس",
+   "portions": [
+    {
+     "book": "الملوك الثاني",
+     "chapters": [
+      5,
+      6
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "كورنثوس الثانية",
+     "chapters": [
+      9
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      59
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-08-27",
+   "coptic": "21 مسرى",
+   "weekday": "الجمعة",
+   "portions": [
+    {
+     "book": "الملوك الثاني",
+     "chapters": [
+      7,
+      8
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "كورنثوس الثانية",
+     "chapters": [
+      10
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      60
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-08-28",
+   "coptic": "22 مسرى",
+   "weekday": "السبت",
+   "portions": [
+    {
+     "book": "الملوك الثاني",
+     "chapters": [
+      9,
+      10
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "كورنثوس الثانية",
+     "chapters": [
+      11
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      61
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-08-29",
+   "coptic": "23 مسرى",
+   "weekday": "الأحد",
+   "portions": [
+    {
+     "book": "الملوك الثاني",
+     "chapters": [
+      11,
+      12
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "كورنثوس الثانية",
+     "chapters": [
+      12
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      62
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-08-30",
+   "coptic": "24 مسرى",
+   "weekday": "الإثنين",
+   "portions": [
+    {
+     "book": "الملوك الثاني",
+     "chapters": [
+      13,
+      14
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "كورنثوس الثانية",
+     "chapters": [
+      13
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      63
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-08-31",
+   "coptic": "25 مسرى",
+   "weekday": "الثلاثاء",
+   "portions": [
+    {
+     "book": "الملوك الثاني",
+     "chapters": [
+      15,
+      16
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "أفسس",
+     "chapters": [
+      1
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      64
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-09-01",
+   "coptic": "26 مسرى",
+   "weekday": "الأربعاء",
+   "portions": [
+    {
+     "book": "الملوك الثاني",
+     "chapters": [
+      17,
+      18
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "أفسس",
+     "chapters": [
+      2
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      65
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-09-02",
+   "coptic": "27 مسرى",
+   "weekday": "الخميس",
+   "portions": [
+    {
+     "book": "الملوك الثاني",
+     "chapters": [
+      19,
+      20
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "أفسس",
+     "chapters": [
+      3
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      66
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-09-03",
+   "coptic": "28 مسرى",
+   "weekday": "الجمعة",
+   "portions": [
+    {
+     "book": "الملوك الثاني",
+     "chapters": [
+      21,
+      22
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "أفسس",
+     "chapters": [
+      4
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      67
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-09-04",
+   "coptic": "29 مسرى",
+   "weekday": "السبت",
+   "portions": [
+    {
+     "book": "الملوك الثاني",
+     "chapters": [
+      23,
+      24
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "أفسس",
+     "chapters": [
+      5
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      68
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-09-05",
+   "coptic": "30 مسرى",
+   "weekday": "الأحد",
+   "portions": [
+    {
+     "book": "الملوك الثاني",
+     "chapters": [
+      25
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "أفسس",
+     "chapters": [
+      6
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      69
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-09-06",
+   "coptic": "1 النسئ",
+   "weekday": "الإثنين",
+   "portions": [
+    {
+     "book": "أخبار الأيام الأول",
+     "chapters": [
+      1,
+      2
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "فيلبي",
+     "chapters": [
+      1
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      70
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-09-07",
+   "coptic": "2 النسئ",
+   "weekday": "الثلاثاء",
+   "portions": [
+    {
+     "book": "أخبار الأيام الأول",
+     "chapters": [
+      3,
+      4
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "فيلبي",
+     "chapters": [
+      2
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      71
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-09-08",
+   "coptic": "3 النسئ",
+   "weekday": "الأربعاء",
+   "portions": [
+    {
+     "book": "أخبار الأيام الأول",
+     "chapters": [
+      5,
+      6
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "فيلبي",
+     "chapters": [
+      3
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      72
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-09-09",
+   "coptic": "4 النسئ",
+   "weekday": "الخميس",
+   "portions": [
+    {
+     "book": "أخبار الأيام الأول",
+     "chapters": [
+      7,
+      8
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "فيلبي",
+     "chapters": [
+      4
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      73
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-09-10",
+   "coptic": "5 النسئ",
+   "weekday": "الجمعة",
+   "portions": [
+    {
+     "book": "أخبار الأيام الأول",
+     "chapters": [
+      9,
+      10
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "كولوسي",
+     "chapters": [
+      1
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      74
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-09-11",
+   "coptic": "6 النسئ",
+   "weekday": "السبت",
+   "portions": [
+    {
+     "book": "أخبار الأيام الأول",
+     "chapters": [
+      11,
+      12
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "كولوسي",
+     "chapters": [
+      2
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      75
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-09-12",
+   "coptic": "1 توت",
+   "weekday": "الأحد",
+   "portions": [
+    {
+     "book": "أخبار الأيام الأول",
+     "chapters": [
+      13,
+      14
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "كولوسي",
+     "chapters": [
+      3
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      76
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": "عيد النيروز"
+  },
+  {
+   "date": "2027-09-13",
+   "coptic": "2 توت",
+   "weekday": "الإثنين",
+   "portions": [
+    {
+     "book": "أخبار الأيام الأول",
+     "chapters": [
+      15,
+      16
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "كولوسي",
+     "chapters": [
+      4
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      77
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-09-14",
+   "coptic": "3 توت",
+   "weekday": "الثلاثاء",
+   "portions": [
+    {
+     "book": "أخبار الأيام الأول",
+     "chapters": [
+      17,
+      18
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "تسالونيكي الأولى",
+     "chapters": [
+      1
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      78
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-09-15",
+   "coptic": "4 توت",
+   "weekday": "الأربعاء",
+   "portions": [
+    {
+     "book": "أخبار الأيام الأول",
+     "chapters": [
+      19,
+      20
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "تسالونيكي الأولى",
+     "chapters": [
+      2
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      79
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-09-16",
+   "coptic": "5 توت",
+   "weekday": "الخميس",
+   "portions": [
+    {
+     "book": "أخبار الأيام الأول",
+     "chapters": [
+      21,
+      22
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "تسالونيكي الأولى",
+     "chapters": [
+      3
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      80
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-09-17",
+   "coptic": "6 توت",
+   "weekday": "الجمعة",
+   "portions": [
+    {
+     "book": "أخبار الأيام الأول",
+     "chapters": [
+      23,
+      24
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "تسالونيكي الأولى",
+     "chapters": [
+      4
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      81
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-09-18",
+   "coptic": "7 توت",
+   "weekday": "السبت",
+   "portions": [
+    {
+     "book": "أخبار الأيام الأول",
+     "chapters": [
+      25,
+      26
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "تسالونيكي الأولى",
+     "chapters": [
+      5
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      82
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-09-19",
+   "coptic": "8 توت",
+   "weekday": "الأحد",
+   "portions": [
+    {
+     "book": "أخبار الأيام الأول",
+     "chapters": [
+      27,
+      28
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "تسالونيكي الثانية",
+     "chapters": [
+      1
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      83
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-09-20",
+   "coptic": "9 توت",
+   "weekday": "الإثنين",
+   "portions": [
+    {
+     "book": "أخبار الأيام الأول",
+     "chapters": [
+      29
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "تسالونيكي الثانية",
+     "chapters": [
+      2
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      84
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-09-21",
+   "coptic": "10 توت",
+   "weekday": "الثلاثاء",
+   "portions": [
+    {
+     "book": "أخبار الأيام الثاني",
+     "chapters": [
+      1,
+      2
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "تسالونيكي الثانية",
+     "chapters": [
+      3
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      85
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-09-22",
+   "coptic": "11 توت",
+   "weekday": "الأربعاء",
+   "portions": [
+    {
+     "book": "أخبار الأيام الثاني",
+     "chapters": [
+      3,
+      4
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "تيموثاوس الأولى",
+     "chapters": [
+      1
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      86
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-09-23",
+   "coptic": "12 توت",
+   "weekday": "الخميس",
+   "portions": [
+    {
+     "book": "أخبار الأيام الثاني",
+     "chapters": [
+      5,
+      6
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "تيموثاوس الأولى",
+     "chapters": [
+      2
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      87
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-09-24",
+   "coptic": "13 توت",
+   "weekday": "الجمعة",
+   "portions": [
+    {
+     "book": "أخبار الأيام الثاني",
+     "chapters": [
+      7,
+      8
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "تيموثاوس الأولى",
+     "chapters": [
+      3
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      88
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-09-25",
+   "coptic": "14 توت",
+   "weekday": "السبت",
+   "portions": [
+    {
+     "book": "أخبار الأيام الثاني",
+     "chapters": [
+      9,
+      10
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "تيموثاوس الأولى",
+     "chapters": [
+      4
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      89
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-09-26",
+   "coptic": "15 توت",
+   "weekday": "الأحد",
+   "portions": [
+    {
+     "book": "أخبار الأيام الثاني",
+     "chapters": [
+      11,
+      12
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "تيموثاوس الأولى",
+     "chapters": [
+      5
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      90
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-09-27",
+   "coptic": "16 توت",
+   "weekday": "الإثنين",
+   "portions": [
+    {
+     "book": "أخبار الأيام الثاني",
+     "chapters": [
+      13,
+      14
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "تيموثاوس الأولى",
+     "chapters": [
+      6
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      91
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-09-28",
+   "coptic": "17 توت",
+   "weekday": "الثلاثاء",
+   "portions": [
+    {
+     "book": "أخبار الأيام الثاني",
+     "chapters": [
+      15,
+      16
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "تيموثاوس الثانية",
+     "chapters": [
+      1
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      92
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": "عيد الصليب"
+  },
+  {
+   "date": "2027-09-29",
+   "coptic": "18 توت",
+   "weekday": "الأربعاء",
+   "portions": [
+    {
+     "book": "أخبار الأيام الثاني",
+     "chapters": [
+      17,
+      18
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "تيموثاوس الثانية",
+     "chapters": [
+      2
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      93
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-09-30",
+   "coptic": "19 توت",
+   "weekday": "الخميس",
+   "portions": [
+    {
+     "book": "أخبار الأيام الثاني",
+     "chapters": [
+      19,
+      20
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "تيموثاوس الثانية",
+     "chapters": [
+      3
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      94
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-10-01",
+   "coptic": "20 توت",
+   "weekday": "الجمعة",
+   "portions": [
+    {
+     "book": "أخبار الأيام الثاني",
+     "chapters": [
+      21,
+      22
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "تيموثاوس الثانية",
+     "chapters": [
+      4
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      95
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-10-02",
+   "coptic": "21 توت",
+   "weekday": "السبت",
+   "portions": [
+    {
+     "book": "أخبار الأيام الثاني",
+     "chapters": [
+      23,
+      24
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "تيطس",
+     "chapters": [
+      1
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      96
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-10-03",
+   "coptic": "22 توت",
+   "weekday": "الأحد",
+   "portions": [
+    {
+     "book": "أخبار الأيام الثاني",
+     "chapters": [
+      25,
+      26
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "تيطس",
+     "chapters": [
+      2
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      97
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-10-04",
+   "coptic": "23 توت",
+   "weekday": "الإثنين",
+   "portions": [
+    {
+     "book": "أخبار الأيام الثاني",
+     "chapters": [
+      27,
+      28
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "تيطس",
+     "chapters": [
+      3
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      98
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-10-05",
+   "coptic": "24 توت",
+   "weekday": "الثلاثاء",
+   "portions": [
+    {
+     "book": "أخبار الأيام الثاني",
+     "chapters": [
+      29,
+      30
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "",
+     "chapters": [],
+     "raw": "فليمون",
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      99
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-10-06",
+   "coptic": "25 توت",
+   "weekday": "الأربعاء",
+   "portions": [
+    {
+     "book": "أخبار الأيام الثاني",
+     "chapters": [
+      31,
+      32
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "عزرا",
+     "chapters": [
+      1
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      100
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-10-07",
+   "coptic": "26 توت",
+   "weekday": "الخميس",
+   "portions": [
+    {
+     "book": "أخبار الأيام الثاني",
+     "chapters": [
+      33,
+      34
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "عزرا",
+     "chapters": [
+      2
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      101
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-10-08",
+   "coptic": "27 توت",
+   "weekday": "الجمعة",
+   "portions": [
+    {
+     "book": "أخبار الأيام الثاني",
+     "chapters": [
+      35,
+      36
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "عزرا",
+     "chapters": [
+      3
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      102
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-10-09",
+   "coptic": "28 توت",
+   "weekday": "السبت",
+   "portions": [
+    {
+     "book": "نحميا",
+     "chapters": [
+      1,
+      2
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "عزرا",
+     "chapters": [
+      4
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      103
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-10-10",
+   "coptic": "29 توت",
+   "weekday": "الأحد",
+   "portions": [
+    {
+     "book": "نحميا",
+     "chapters": [
+      3,
+      4
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "عزرا",
+     "chapters": [
+      5
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      104
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-10-11",
+   "coptic": "30 توت",
+   "weekday": "الإثنين",
+   "portions": [
+    {
+     "book": "نحميا",
+     "chapters": [
+      5,
+      6
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "عزرا",
+     "chapters": [
+      6
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      105
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-10-12",
+   "coptic": "1 بابه",
+   "weekday": "الثلاثاء",
+   "portions": [
+    {
+     "book": "نحميا",
+     "chapters": [
+      7,
+      8
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "عزرا",
+     "chapters": [
+      7
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      106
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-10-13",
+   "coptic": "2 بابه",
+   "weekday": "الأربعاء",
+   "portions": [
+    {
+     "book": "نحميا",
+     "chapters": [
+      9,
+      10
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "عزرا",
+     "chapters": [
+      8
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      107
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-10-14",
+   "coptic": "3 بابه",
+   "weekday": "الخميس",
+   "portions": [
+    {
+     "book": "نحميا",
+     "chapters": [
+      11,
+      12
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "عزرا",
+     "chapters": [
+      9
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      108
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-10-15",
+   "coptic": "4 بابه",
+   "weekday": "الجمعة",
+   "portions": [
+    {
+     "book": "نحميا",
+     "chapters": [
+      13
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "عزرا",
+     "chapters": [
+      10
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      109
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-10-16",
+   "coptic": "5 بابه",
+   "weekday": "السبت",
+   "portions": [
+    {
+     "book": "يهوديت",
+     "chapters": [
+      1,
+      2
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "طوبيا",
+     "chapters": [
+      1
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      110
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-10-17",
+   "coptic": "6 بابه",
+   "weekday": "الأحد",
+   "portions": [
+    {
+     "book": "يهوديت",
+     "chapters": [
+      3,
+      4
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "طوبيا",
+     "chapters": [
+      2
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      111
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-10-18",
+   "coptic": "7 بابه",
+   "weekday": "الإثنين",
+   "portions": [
+    {
+     "book": "يهوديت",
+     "chapters": [
+      5,
+      6
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "طوبيا",
+     "chapters": [
+      3
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      112
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-10-19",
+   "coptic": "8 بابه",
+   "weekday": "الثلاثاء",
+   "portions": [
+    {
+     "book": "يهوديت",
+     "chapters": [
+      7,
+      8
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "طوبيا",
+     "chapters": [
+      4
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      113
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-10-20",
+   "coptic": "9 بابه",
+   "weekday": "الأربعاء",
+   "portions": [
+    {
+     "book": "يهوديت",
+     "chapters": [
+      9,
+      10
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "طوبيا",
+     "chapters": [
+      5
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      114
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-10-21",
+   "coptic": "10 بابه",
+   "weekday": "الخميس",
+   "portions": [
+    {
+     "book": "يهوديت",
+     "chapters": [
+      11,
+      12
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "طوبيا",
+     "chapters": [
+      6
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      115
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-10-22",
+   "coptic": "11 بابه",
+   "weekday": "الجمعة",
+   "portions": [
+    {
+     "book": "يهوديت",
+     "chapters": [
+      13,
+      14
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "طوبيا",
+     "chapters": [
+      7
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      116
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-10-23",
+   "coptic": "12 بابه",
+   "weekday": "السبت",
+   "portions": [
+    {
+     "book": "يهوديت",
+     "chapters": [
+      15,
+      16
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "طوبيا",
+     "chapters": [
+      8
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      117
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-10-24",
+   "coptic": "13 بابه",
+   "weekday": "الأحد",
+   "portions": [
+    {
+     "book": "أستير",
+     "chapters": [
+      1,
+      2
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "طوبيا",
+     "chapters": [
+      9
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      118
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-10-25",
+   "coptic": "14 بابه",
+   "weekday": "الإثنين",
+   "portions": [
+    {
+     "book": "أستير",
+     "chapters": [
+      3,
+      4
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "طوبيا",
+     "chapters": [
+      10
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير 119: 1-",
+     "chapters": [
+      40
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-10-26",
+   "coptic": "15 بابه",
+   "weekday": "الثلاثاء",
+   "portions": [
+    {
+     "book": "أستير",
+     "chapters": [
+      5,
+      6
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "طوبيا",
+     "chapters": [
+      11
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير 119: 41-",
+     "chapters": [
+      80
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-10-27",
+   "coptic": "16 بابه",
+   "weekday": "الأربعاء",
+   "portions": [
+    {
+     "book": "أستير",
+     "chapters": [
+      7,
+      8
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "طوبيا",
+     "chapters": [
+      12
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير 119: 81-",
+     "chapters": [
+      112
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-10-28",
+   "coptic": "17 بابه",
+   "weekday": "الخميس",
+   "portions": [
+    {
+     "book": "أستير",
+     "chapters": [
+      9,
+      10
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "طوبيا",
+     "chapters": [
+      13
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير 119: 113-",
+     "chapters": [
+      144
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-10-29",
+   "coptic": "18 بابه",
+   "weekday": "الجمعة",
+   "portions": [
+    {
+     "book": "تتمة أستير",
+     "chapters": [
+      11,
+      12
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "طوبيا",
+     "chapters": [
+      14
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير 119: 145-",
+     "chapters": [
+      176
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-10-30",
+   "coptic": "19 بابه",
+   "weekday": "السبت",
+   "portions": [
+    {
+     "book": "تتمة أستير",
+     "chapters": [
+      13,
+      14
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "هوشع",
+     "chapters": [
+      1
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      120
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-10-31",
+   "coptic": "20 بابه",
+   "weekday": "الأحد",
+   "portions": [
+    {
+     "book": "تتمة أستير",
+     "chapters": [
+      15,
+      16
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "هوشع",
+     "chapters": [
+      2
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      121
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-11-01",
+   "coptic": "21 بابه",
+   "weekday": "الإثنين",
+   "portions": [
+    {
+     "book": "حزقيال",
+     "chapters": [
+      1,
+      2
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "هوشع",
+     "chapters": [
+      3
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      122
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-11-02",
+   "coptic": "22 بابه",
+   "weekday": "الثلاثاء",
+   "portions": [
+    {
+     "book": "حزقيال",
+     "chapters": [
+      3
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "هوشع",
+     "chapters": [
+      4
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      123
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-11-03",
+   "coptic": "23 بابه",
+   "weekday": "الأربعاء",
+   "portions": [
+    {
+     "book": "حزقيال",
+     "chapters": [
+      4
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "هوشع",
+     "chapters": [
+      5
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      124
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-11-04",
+   "coptic": "24 بابه",
+   "weekday": "الخميس",
+   "portions": [
+    {
+     "book": "حزقيال",
+     "chapters": [
+      5
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "هوشع",
+     "chapters": [
+      6
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      125
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-11-05",
+   "coptic": "25 بابه",
+   "weekday": "الجمعة",
+   "portions": [
+    {
+     "book": "حزقيال",
+     "chapters": [
+      6
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "هوشع",
+     "chapters": [
+      7
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      126
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-11-06",
+   "coptic": "26 بابه",
+   "weekday": "السبت",
+   "portions": [
+    {
+     "book": "حزقيال",
+     "chapters": [
+      7
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "هوشع",
+     "chapters": [
+      8
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      127
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-11-07",
+   "coptic": "27 بابه",
+   "weekday": "الأحد",
+   "portions": [
+    {
+     "book": "حزقيال",
+     "chapters": [
+      8
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "هوشع",
+     "chapters": [
+      9
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      128
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-11-08",
+   "coptic": "28 بابه",
+   "weekday": "الإثنين",
+   "portions": [
+    {
+     "book": "حزقيال",
+     "chapters": [
+      9
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "هوشع",
+     "chapters": [
+      10
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      129
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-11-09",
+   "coptic": "29 بابه",
+   "weekday": "الثلاثاء",
+   "portions": [
+    {
+     "book": "حزقيال",
+     "chapters": [
+      10
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "هوشع",
+     "chapters": [
+      11
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      130
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-11-10",
+   "coptic": "30 بابه",
+   "weekday": "الأربعاء",
+   "portions": [
+    {
+     "book": "حزقيال",
+     "chapters": [
+      11
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "هوشع",
+     "chapters": [
+      12
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      131
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-11-11",
+   "coptic": "1 هاتور",
+   "weekday": "الخميس",
+   "portions": [
+    {
+     "book": "حزقيال",
+     "chapters": [
+      12
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "هوشع",
+     "chapters": [
+      13
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      132
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-11-12",
+   "coptic": "2 هاتور",
+   "weekday": "الجمعة",
+   "portions": [
+    {
+     "book": "حزقيال",
+     "chapters": [
+      13
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "هوشع",
+     "chapters": [
+      14
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      133
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-11-13",
+   "coptic": "3 هاتور",
+   "weekday": "السبت",
+   "portions": [
+    {
+     "book": "حزقيال",
+     "chapters": [
+      14
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "يوئيل",
+     "chapters": [
+      1
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      134
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-11-14",
+   "coptic": "4 هاتور",
+   "weekday": "الأحد",
+   "portions": [
+    {
+     "book": "حزقيال",
+     "chapters": [
+      15
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "يوئيل",
+     "chapters": [
+      2
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      135
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-11-15",
+   "coptic": "5 هاتور",
+   "weekday": "الإثنين",
+   "portions": [
+    {
+     "book": "حزقيال",
+     "chapters": [
+      16
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "يوئيل",
+     "chapters": [
+      3
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      136
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-11-16",
+   "coptic": "6 هاتور",
+   "weekday": "الثلاثاء",
+   "portions": [
+    {
+     "book": "حزقيال",
+     "chapters": [
+      17
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "عاموس",
+     "chapters": [
+      1
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      137
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-11-17",
+   "coptic": "7 هاتور",
+   "weekday": "الأربعاء",
+   "portions": [
+    {
+     "book": "حزقيال",
+     "chapters": [
+      18
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "عاموس",
+     "chapters": [
+      2
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      138
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-11-18",
+   "coptic": "8 هاتور",
+   "weekday": "الخميس",
+   "portions": [
+    {
+     "book": "حزقيال",
+     "chapters": [
+      19
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "عاموس",
+     "chapters": [
+      3
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      139
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-11-19",
+   "coptic": "9 هاتور",
+   "weekday": "الجمعة",
+   "portions": [
+    {
+     "book": "حزقيال",
+     "chapters": [
+      20
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "عاموس",
+     "chapters": [
+      4
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      140
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-11-20",
+   "coptic": "10 هاتور",
+   "weekday": "السبت",
+   "portions": [
+    {
+     "book": "حزقيال",
+     "chapters": [
+      21
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "عاموس",
+     "chapters": [
+      5
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      141
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-11-21",
+   "coptic": "11 هاتور",
+   "weekday": "الأحد",
+   "portions": [
+    {
+     "book": "حزقيال",
+     "chapters": [
+      22
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "عاموس",
+     "chapters": [
+      6
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      142
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-11-22",
+   "coptic": "12 هاتور",
+   "weekday": "الإثنين",
+   "portions": [
+    {
+     "book": "حزقيال",
+     "chapters": [
+      23
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "عاموس",
+     "chapters": [
+      7
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      143
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-11-23",
+   "coptic": "13 هاتور",
+   "weekday": "الثلاثاء",
+   "portions": [
+    {
+     "book": "حزقيال",
+     "chapters": [
+      24
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "عاموس",
+     "chapters": [
+      8
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      144
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-11-24",
+   "coptic": "14 هاتور",
+   "weekday": "الأربعاء",
+   "portions": [
+    {
+     "book": "حزقيال",
+     "chapters": [
+      25
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "عاموس",
+     "chapters": [
+      9
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      145
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-11-25",
+   "coptic": "15 هاتور",
+   "weekday": "الخميس",
+   "portions": [
+    {
+     "book": "حزقيال",
+     "chapters": [
+      26
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "",
+     "chapters": [],
+     "raw": "عوبيديا",
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      146
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-11-26",
+   "coptic": "16 هاتور",
+   "weekday": "الجمعة",
+   "portions": [
+    {
+     "book": "حزقيال",
+     "chapters": [
+      27
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "ميخا",
+     "chapters": [
+      1
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      147
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": "صوم الميلاد"
+  },
+  {
+   "date": "2027-11-27",
+   "coptic": "17 هاتور",
+   "weekday": "السبت",
+   "portions": [
+    {
+     "book": "حزقيال",
+     "chapters": [
+      28
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "ميخا",
+     "chapters": [
+      2
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      148
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-11-28",
+   "coptic": "18 هاتور",
+   "weekday": "الأحد",
+   "portions": [
+    {
+     "book": "حزقيال",
+     "chapters": [
+      29
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "ميخا",
+     "chapters": [
+      3
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      149
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-11-29",
+   "coptic": "19 هاتور",
+   "weekday": "الإثنين",
+   "portions": [
+    {
+     "book": "حزقيال",
+     "chapters": [
+      30
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "ميخا",
+     "chapters": [
+      4
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزامير",
+     "chapters": [
+      150
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-11-30",
+   "coptic": "20 هاتور",
+   "weekday": "الثلاثاء",
+   "portions": [
+    {
+     "book": "حزقيال",
+     "chapters": [
+      31
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "ميخا",
+     "chapters": [
+      5
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المزمور",
+     "chapters": [
+      151
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-12-01",
+   "coptic": "21 هاتور",
+   "weekday": "الأربعاء",
+   "portions": [
+    {
+     "book": "حزقيال",
+     "chapters": [
+      32
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "ميخا",
+     "chapters": [
+      6
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المكابيين الأول",
+     "chapters": [
+      1
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-12-02",
+   "coptic": "22 هاتور",
+   "weekday": "الخميس",
+   "portions": [
+    {
+     "book": "حزقيال",
+     "chapters": [
+      33
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "ميخا",
+     "chapters": [
+      7
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المكابيين الأول",
+     "chapters": [
+      2
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-12-03",
+   "coptic": "23 هاتور",
+   "weekday": "الجمعة",
+   "portions": [
+    {
+     "book": "حزقيال",
+     "chapters": [
+      34
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "ناحوم",
+     "chapters": [
+      1
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المكابيين الأول",
+     "chapters": [
+      3
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-12-04",
+   "coptic": "24 هاتور",
+   "weekday": "السبت",
+   "portions": [
+    {
+     "book": "حزقيال",
+     "chapters": [
+      35
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "ناحوم",
+     "chapters": [
+      2
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المكابيين الأول",
+     "chapters": [
+      4
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-12-05",
+   "coptic": "25 هاتور",
+   "weekday": "الأحد",
+   "portions": [
+    {
+     "book": "حزقيال",
+     "chapters": [
+      36
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "ناحوم",
+     "chapters": [
+      3
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المكابيين الأول",
+     "chapters": [
+      5
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-12-06",
+   "coptic": "26 هاتور",
+   "weekday": "الإثنين",
+   "portions": [
+    {
+     "book": "حزقيال",
+     "chapters": [
+      37
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "حبقوق",
+     "chapters": [
+      1
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المكابيين الأول",
+     "chapters": [
+      6
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-12-07",
+   "coptic": "27 هاتور",
+   "weekday": "الثلاثاء",
+   "portions": [
+    {
+     "book": "حزقيال",
+     "chapters": [
+      38
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "حبقوق",
+     "chapters": [
+      2
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المكابيين الأول",
+     "chapters": [
+      7
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-12-08",
+   "coptic": "28 هاتور",
+   "weekday": "الأربعاء",
+   "portions": [
+    {
+     "book": "حزقيال",
+     "chapters": [
+      39
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "حبقوق",
+     "chapters": [
+      3
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المكابيين الأول",
+     "chapters": [
+      8
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-12-09",
+   "coptic": "29 هاتور",
+   "weekday": "الخميس",
+   "portions": [
+    {
+     "book": "حزقيال",
+     "chapters": [
+      40
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "صفنيا",
+     "chapters": [
+      1
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المكابيين الأول",
+     "chapters": [
+      9
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-12-10",
+   "coptic": "30 هاتور",
+   "weekday": "الجمعة",
+   "portions": [
+    {
+     "book": "حزقيال",
+     "chapters": [
+      41
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "صفنيا",
+     "chapters": [
+      2
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المكابيين الأول",
+     "chapters": [
+      10
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-12-11",
+   "coptic": "1 كيهك",
+   "weekday": "السبت",
+   "portions": [
+    {
+     "book": "حزقيال",
+     "chapters": [
+      42
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "صفنيا",
+     "chapters": [
+      3
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المكابيين الأول",
+     "chapters": [
+      11
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-12-12",
+   "coptic": "2 كيهك",
+   "weekday": "الأحد",
+   "portions": [
+    {
+     "book": "حزقيال",
+     "chapters": [
+      43
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "حجي",
+     "chapters": [
+      1
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المكابيين الأول",
+     "chapters": [
+      12
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-12-13",
+   "coptic": "3 كيهك",
+   "weekday": "الإثنين",
+   "portions": [
+    {
+     "book": "حزقيال",
+     "chapters": [
+      44
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "حجي",
+     "chapters": [
+      2
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المكابيين الأول",
+     "chapters": [
+      13
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-12-14",
+   "coptic": "4 كيهك",
+   "weekday": "الثلاثاء",
+   "portions": [
+    {
+     "book": "حزقيال",
+     "chapters": [
+      45
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "زكريا",
+     "chapters": [
+      1
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المكابيين الأول",
+     "chapters": [
+      14
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-12-15",
+   "coptic": "5 كيهك",
+   "weekday": "الأربعاء",
+   "portions": [
+    {
+     "book": "حزقيال",
+     "chapters": [
+      46
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "زكريا",
+     "chapters": [
+      2
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المكابيين الأول",
+     "chapters": [
+      15
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-12-16",
+   "coptic": "6 كيهك",
+   "weekday": "الخميس",
+   "portions": [
+    {
+     "book": "حزقيال",
+     "chapters": [
+      47
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "زكريا",
+     "chapters": [
+      3
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المكابيين الأول",
+     "chapters": [
+      16
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-12-17",
+   "coptic": "7 كيهك",
+   "weekday": "الجمعة",
+   "portions": [
+    {
+     "book": "حزقيال",
+     "chapters": [
+      48
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "زكريا",
+     "chapters": [
+      4
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المكابيين الثاني",
+     "chapters": [
+      1
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-12-18",
+   "coptic": "8 كيهك",
+   "weekday": "السبت",
+   "portions": [
+    {
+     "book": "دانيال",
+     "chapters": [
+      1
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "زكريا",
+     "chapters": [
+      5
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المكابيين الثاني",
+     "chapters": [
+      2
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-12-19",
+   "coptic": "9 كيهك",
+   "weekday": "الأحد",
+   "portions": [
+    {
+     "book": "دانيال",
+     "chapters": [
+      2
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "زكريا",
+     "chapters": [
+      6
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المكابيين الثاني",
+     "chapters": [
+      3
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-12-20",
+   "coptic": "10 كيهك",
+   "weekday": "الإثنين",
+   "portions": [
+    {
+     "book": "دانيال",
+     "chapters": [
+      3
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "زكريا",
+     "chapters": [
+      7
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المكابيين الثاني",
+     "chapters": [
+      4
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-12-21",
+   "coptic": "11 كيهك",
+   "weekday": "الثلاثاء",
+   "portions": [
+    {
+     "book": "دانيال",
+     "chapters": [
+      4
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "زكريا",
+     "chapters": [
+      8
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المكابيين الثاني",
+     "chapters": [
+      5
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-12-22",
+   "coptic": "12 كيهك",
+   "weekday": "الأربعاء",
+   "portions": [
+    {
+     "book": "دانيال",
+     "chapters": [
+      5
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "زكريا",
+     "chapters": [
+      9
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المكابيين الثاني",
+     "chapters": [
+      6
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-12-23",
+   "coptic": "13 كيهك",
+   "weekday": "الخميس",
+   "portions": [
+    {
+     "book": "دانيال",
+     "chapters": [
+      6
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "زكريا",
+     "chapters": [
+      10
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المكابيين الثاني",
+     "chapters": [
+      7
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-12-24",
+   "coptic": "14 كيهك",
+   "weekday": "الجمعة",
+   "portions": [
+    {
+     "book": "دانيال",
+     "chapters": [
+      7
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "زكريا",
+     "chapters": [
+      11
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المكابيين الثاني",
+     "chapters": [
+      8
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-12-25",
+   "coptic": "15 كيهك",
+   "weekday": "السبت",
+   "portions": [
+    {
+     "book": "دانيال",
+     "chapters": [
+      8
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "زكريا",
+     "chapters": [
+      12
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المكابيين الثاني",
+     "chapters": [
+      9
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-12-26",
+   "coptic": "16 كيهك",
+   "weekday": "الأحد",
+   "portions": [
+    {
+     "book": "دانيال",
+     "chapters": [
+      9
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "زكريا",
+     "chapters": [
+      13
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المكابيين الثاني",
+     "chapters": [
+      10
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-12-27",
+   "coptic": "17 كيهك",
+   "weekday": "الإثنين",
+   "portions": [
+    {
+     "book": "دانيال",
+     "chapters": [
+      10
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "زكريا",
+     "chapters": [
+      14
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المكابيين الثاني",
+     "chapters": [
+      11
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-12-28",
+   "coptic": "18 كيهك",
+   "weekday": "الثلاثاء",
+   "portions": [
+    {
+     "book": "دانيال",
+     "chapters": [
+      11
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "ملاخي",
+     "chapters": [
+      1
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المكابيين الثاني",
+     "chapters": [
+      12
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-12-29",
+   "coptic": "19 كيهك",
+   "weekday": "الأربعاء",
+   "portions": [
+    {
+     "book": "دانيال",
+     "chapters": [
+      12
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "ملاخي",
+     "chapters": [
+      2
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المكابيين الثاني",
+     "chapters": [
+      13
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-12-30",
+   "coptic": "20 كيهك",
+   "weekday": "الخميس",
+   "portions": [
+    {
+     "book": "تتمة دانيال",
+     "chapters": [
+      13
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "ملاخي",
+     "chapters": [
+      3
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المكابيين الثاني",
+     "chapters": [
+      14
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "date": "2027-12-31",
+   "coptic": "21 كيهك",
+   "weekday": "الجمعة",
+   "portions": [
+    {
+     "book": "تتمة دانيال",
+     "chapters": [
+      14
+     ],
+     "kind": "old"
+    },
+    {
+     "book": "ملاخي",
+     "chapters": [
+      4
+     ],
+     "kind": "new"
+    },
+    {
+     "book": "المكابيين الثاني",
+     "chapters": [
+      15
+     ],
+     "kind": "principles"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "unreadable": [
+  {
+   "date": "2027-04-30",
+   "column": "العهد الجديد",
+   "text": "حلن فاي ايطاف اينف )("
+  },
+  {
+   "date": "2027-05-01",
+   "column": "العهد القديم",
+   "text": "المسيح قام باحلقيقة قام"
+  }
+ ],
+ "note_fixes": [
+  {
+   "date": "2027-01-07",
+   "raw": "عيد الميالد المجيد",
+   "fixed": "عيد الميلاد المجيد"
+  },
+  {
+   "date": "2027-02-23",
+   "raw": "صوم أهل نينوي (صوم ) يونان",
+   "fixed": "صوم أهل نينوى (صوم يونان)"
+  },
+  {
+   "date": "2027-04-27",
+   "raw": "ا لبصخة المقدسة (أسبوع )اآلالم",
+   "fixed": "البصخة المقدسة (أسبوع الآلام)"
+  },
+  {
+   "date": "2027-05-09",
+   "raw": "أحد توما ميالد العذراء",
+   "fixed": "أحد توما · ميلاد العذراء"
+  },
+  {
+   "date": "2027-11-26",
+   "raw": "صوم الميالد",
+   "fixed": "صوم الميلاد"
+  }
+ ]
+}
