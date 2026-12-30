@@ -70,7 +70,9 @@ class GeneratedSite(unittest.TestCase):
                     or "BishoElkomos/katameros" in url
                     or "katameros.pages.dev" in url
                     or "st-takla.org" in url
-                    or "copticcorner.pages.dev" in url,
+                    or "copticcorner.pages.dev" in url
+                    # the Bohairic Coptic text is credited where it is shown
+                    or "ebible.org" in url,
                     url,
                 )
             self.assertNotIn("fonts.googleapis.com", text)
