@@ -138,12 +138,12 @@
     button.parentNode.parentNode.removeChild(button.parentNode);
     return;
   }
-  var box = document.querySelector('.bible .text');
-  if (!box) { button.parentNode.parentNode.removeChild(button.parentNode); return; }
+  var verses = document.querySelectorAll('.bible .text span.v, .passage .text span.v');
+  if (!verses.length) { button.parentNode.parentNode.removeChild(button.parentNode); return; }
 
   var chunks = [];
   var buffer = '';
-  Array.prototype.forEach.call(box.querySelectorAll('span.v'), function (span) {
+  Array.prototype.forEach.call(verses, function (span) {
     var copy = span.cloneNode(true);
     var number = copy.querySelector('i');
     if (number) number.parentNode.removeChild(number);
@@ -164,16 +164,20 @@
     button.setAttribute('aria-pressed', on ? 'true' : 'false');
     button.textContent = on ? 'إيقاف الاستماع' : 'استمع للإصحاح';
   }
-  function arabicVoice() {
+  function speakingLanguage() {
+    return document.documentElement.lang === 'en' ? 'en-US' : 'ar-EG';
+  }
+  function spokenVoice(language) {
     var list = window.speechSynthesis.getVoices() || [];
-    for (var i = 0; i < list.length; i++) if (/^ar/i.test(list[i].lang)) return list[i];
+    var short = language.slice(0, 2);
+    for (var i = 0; i < list.length; i++) if (list[i].lang.slice(0, 2) === short) return list[i];
     return null;
   }
   function next() {
     if (index >= chunks.length) { stop(); return; }
     var line = new SpeechSynthesisUtterance(chunks[index++]);
-    line.lang = 'ar-EG';
-    var found = arabicVoice();
+    line.lang = speakingLanguage();
+    var found = spokenVoice(line.lang);
     if (found) line.voice = found;
     line.rate = 0.95;
     line.onend = next;

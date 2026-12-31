@@ -706,3 +706,8 @@ html.m-dark .m-quiz-actions input { background: #202a3b; color: var(--ink); bord
 html.m-dark .m-result.ok { color: #7fd6a1; }
 html.m-fs-1 body { font-size: 15.5px; }
 html.m-fs-3 body { font-size: 19.5px; }
+.m-remind { font-size: 14px; color: var(--ink-soft); margin: 14px 0 0; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.m-remind input { font: inherit; padding: 5px 9px; border: 1px solid var(--line); border-radius: 8px; background: #fff; color: var(--ink); }
+.m-hint { font-size: 13px; }
+#m-test { margin: 4px 0 10px; }
+html.m-dark .m-remind input { background: #202a3b; color: var(--ink); border-color: #33405a; }

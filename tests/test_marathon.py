@@ -88,6 +88,15 @@ class Page(unittest.TestCase):
     def test_the_page_stays_under_the_size_the_check_allows(self):
         self.assertLess(len(self.page), 200_000)
 
+    def test_the_question_hides_the_answer_in_the_page(self):
+        self.assertIn('<div class="m-quiz" id="m-quiz" hidden>', self.page)
+        self.assertIn('id="m-test"', self.page)
+        self.assertIn("$('m-verse-text').textContent = '';", self.page)
+
+    def test_the_reminder_follows_the_plan(self):
+        self.assertIn('id="m-remind"', self.page)
+        self.assertIn('new Notification', self.page)
+
     def test_there_is_no_english_marathon_page(self):
         path, page = marathon.page("en", BASE)
         self.assertEqual(page, "")
@@ -104,7 +113,25 @@ class Page(unittest.TestCase):
         self.assertIn("theme", data["plans"])
 
 
+class ArabicOnly(unittest.TestCase):
+    def test_the_arabic_only_sections_carry_no_english_link(self):
+        for path, page in (
+            render.bible_index_page("ar", BASE),
+            render.agpeya_index_page("ar", BASE),
+            render.rites_index_page("ar", BASE),
+            marathon.page("ar", BASE),
+        ):
+            self.assertNotIn('class="lang"', page, path)
+            self.assertNotIn('hreflang="en"', page, path)
+
+
 class Listening(unittest.TestCase):
+    def test_the_day_page_reads_aloud_too(self):
+        with open(os.path.join(ROOT, "assets", "site.js"), encoding="utf-8") as handle:
+            script = handle.read()
+        self.assertIn(".passage .text span.v", script)
+        self.assertIn(".bible .text span.v", script)
+
     def test_a_chapter_page_carries_the_listen_button(self):
         path, page = render.bible_chapter_page("john", 3, "ar", BASE)
         self.assertEqual(path, "/bible/john/3")

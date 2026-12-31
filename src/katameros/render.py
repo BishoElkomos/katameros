@@ -72,6 +72,10 @@ GREGORIAN_MONTHS_EN = (
 
 ARABIC_DIGITS = str.maketrans("0123456789", "٠١٢٣٤٥٦٧٨٩")
 
+#: The sections that publish Arabic only: the Bible text, the Agpeya, the
+#: rites library and the reading marathon.  Their pages carry no English link.
+ARABIC_ONLY = {"bible", "agpeya", "rites", "marathon"}
+
 #: The links a reader reaches for most, kept in the bar on a phone.
 NAV_PRIMARY = {
     "ar": ["/", "/agpeya", "/synaxarion", "/notes"],
@@ -175,6 +179,10 @@ def shell(
     page then says so instead of pointing a reader at a translation that is not
     there.
     """
+    # The sections that exist in Arabic only say so: no link to a translation
+    # that is not there, and no alternate pointing at a 404.
+    if lang == "ar" and path.strip("/").split("/")[0] in ARABIC_ONLY:
+        other_language = False
     other = "en" if lang == "ar" else "ar"
     alt = alternate_path if alternate_path is not None else path
     if lang == "ar":
@@ -540,6 +548,11 @@ def day_page(
                 + gregorian_label(day, lang)
             ),
         )
+    )
+    body.append(
+        '<div class="listen"><button type="button" id="listen" class="listen-button" '
+        'aria-pressed="false">%s</button></div>'
+        % ("استمع لقراءات اليوم" if lang == "ar" else "Listen to today's readings")
     )
     body.append("</header>")
 

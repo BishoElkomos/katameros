@@ -453,6 +453,16 @@ SCRIPT = r"""
     var answer = normalise(core);
     $('m-answer').value = '';
     $('m-quiz-result').textContent = '';
+    // The full verse is what the reader memorises, so it is on the page. While
+    // the question is open it leaves the page: nothing in the rendered document
+    // gives the missing word away.
+    $('m-quiz').hidden = true;
+    $('m-test').hidden = false;
+    $('m-test').onclick = function () {
+      $('m-verse-text').textContent = '';
+      $('m-quiz').hidden = false;
+      $('m-test').hidden = true;
+    };
     $('m-check').onclick = function () {
       var given = normalise($('m-answer').value);
       if (!given) { $('m-quiz-result').textContent = 'اكتب الكلمة الأول.'; return; }
@@ -460,6 +470,7 @@ SCRIPT = r"""
       $('m-quiz-result').className = 'm-result' + (given === answer ? ' ok' : '');
     };
     $('m-reveal').onclick = function () {
+      $('m-verse-text').textContent = pick.t;
       $('m-quiz-text').textContent = pick.t;
       $('m-quiz-result').textContent = 'الكلمة: ' + core;
       $('m-quiz-result').className = 'm-result';
@@ -562,9 +573,42 @@ SCRIPT = r"""
   $('m-bigger').addEventListener('click', function () { setSize(3); });
   $('m-normal').addEventListener('click', function () { setSize(0); });
 
+  // A daily nudge that follows the plan: if the reminder time comes round and
+  // today's portion is not marked done, the device says so. The same stored
+  // time as the day page, so the reader sets it once.
+  var remind = $('m-remind');
+  remind.value = localStorage.getItem('katameros:reminder') || '17:00';
+  remind.addEventListener('change', function () {
+    try { localStorage.setItem('katameros:reminder', remind.value); } catch (e) {}
+    if (window.Notification && Notification.permission === 'default') Notification.requestPermission();
+  });
+
+  function scheduleReminder() {
+    if (!window.Notification || Notification.permission !== 'granted') return;
+    var parts = (localStorage.getItem('katameros:reminder') || '17:00').split(':');
+    var now = new Date();
+    var target = new Date(now.getFullYear(), now.getMonth(), now.getDate(),
+                          Number(parts[0]), Number(parts[1]), 0, 0);
+    var wait = target - now;
+    if (wait <= 0 || wait > 12 * 60 * 60 * 1000) return;
+    setTimeout(function () {
+      var index = dayNumber(today()) - dayNumber(state.start);
+      var perDay = Number(state.cpd) || 1;
+      var from = index * perDay;
+      if (from < 0 || from >= seq.length) return;
+      var left = seq.slice(from, from + perDay).filter(function (key) { return !state.done[key]; });
+      if (!left.length) return;
+      new Notification('ماراثون القراءة', {
+        body: 'قراية النهارده لسه مستنياك: ' + arabicDigits(left.length) + ' إصحاح',
+        icon: '/assets/icon-192.png'
+      });
+    }, wait);
+  }
+
   syncControls();
   paint();
   paintVerse();
+  scheduleReminder();
 })();
 """
 
@@ -690,6 +734,10 @@ def body() -> str:
     parts.append('<p class="m-percent-line"><b id="m-percent">٠٪</b> من الخطة</p>')
     parts.append('<p class="m-badge-line">شاراتك: <b id="m-badge-count">٠ من ١٠</b></p>')
     parts.append('<div class="m-badges" id="m-badges"></div>')
+    parts.append(
+        '<p class="m-remind">تذكير يومي: <input type="time" id="m-remind"/> '
+        '<span class="m-hint">لو لسه ماقريتش، المتصفح ينبهك في الوقت ده</span></p>'
+    )
     parts.append("</section>")
 
     # verse
@@ -697,7 +745,8 @@ def body() -> str:
     parts.append("<h2>٥. آية النهارده للحفظ</h2>")
     parts.append('<p class="m-verse-text" id="m-verse-text"></p>')
     parts.append('<p class="m-verse-ref" id="m-verse-ref"></p>')
-    parts.append('<div class="m-quiz">')
+    parts.append('<button type="button" class="m-btn" id="m-test">اختبر حفظي</button>')
+    parts.append('<div class="m-quiz" id="m-quiz" hidden>')
     parts.append('<p class="m-quiz-label">في كلمة واحدة مخفية. افتكرها:</p>')
     parts.append('<p class="m-quiz-text" id="m-quiz-text"></p>')
     parts.append('<div class="m-quiz-actions">')
