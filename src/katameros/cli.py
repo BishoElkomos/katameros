@@ -211,6 +211,12 @@ def build(args) -> int:
         )
 
 
+    # The reading marathon: one Arabic page, its own script, nothing to log in to.
+    path, page = render.marathon_page("ar", args.base)
+    if page:
+        _write_file(out, "marathon/index.html", page)
+        count += 1
+
     sitemap_pairs = pairs + [
         ("/", "/en/"),
         ("/calendar", "/en/calendar"),
@@ -222,6 +228,7 @@ def build(args) -> int:
         ("/bible", "/bible"),
         ("/rights", "/en/rights"),
         ("/notes", "/en/notes"),
+        ("/marathon/", "/marathon/"),
     ]
     for item in render.rit.books():
         sitemap_pairs.append(("/rites/%s" % item["id"], "/rites/%s" % item["id"]))

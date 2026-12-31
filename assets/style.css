@@ -594,3 +594,115 @@ footer .credit { font-size: 13px; color: var(--ink-soft); margin: 6px 0 0; }
 .install-steps { margin: 0; padding-inline-start: 20px; }
 .install-steps li { margin: 6px 0; font-size: 15px; color: var(--ink-soft); }
 .install-steps b { color: var(--ink); }
+
+/* --------------------------------------------------- reading marathon --- */
+.marathon { --accent: #a3123a; }
+.m-toolbar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 0 0 22px; }
+.m-size { display: inline-flex; gap: 6px; }
+.m-btn {
+  font: inherit; font-size: 15px; padding: 7px 15px; border-radius: 999px;
+  border: 1px solid var(--accent, #a3123a); background: transparent;
+  color: var(--accent, #a3123a); cursor: pointer;
+}
+.m-btn:hover { background: rgba(163, 18, 58, .08); }
+.m-btn[aria-pressed="true"] { background: var(--accent, #a3123a); color: #fff; }
+.m-quiet { border-color: var(--line); color: var(--ink-soft); }
+.m-block { margin: 0 0 30px; }
+.m-block > h2 { font-size: 20px; margin: 0 0 12px; }
+.m-plans { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
+.m-plan {
+  display: block; padding: 12px 14px; border: 1px solid var(--line);
+  border-radius: 12px; background: var(--card); cursor: pointer;
+}
+.m-plan:has(input:checked) { border-color: var(--gold-bright); box-shadow: var(--shadow); }
+.m-plan input { margin-inline-end: 6px; }
+.m-plan b { display: block; margin: 2px 0 4px; color: var(--ink); }
+.m-plan span { display: block; color: var(--ink-soft); font-size: 14px; line-height: 1.6; }
+.m-check { display: block; margin-top: 12px; font-size: 15px; color: var(--ink-soft); }
+.m-free-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 0 0 14px; }
+.m-group-title { margin: 16px 0 8px; font-weight: 600; color: var(--gold); font-size: 15px; }
+.m-books { display: grid; gap: 4px; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); }
+.m-book { font-size: 14px; color: var(--ink); padding: 3px 0; }
+.m-book em { color: var(--ink-soft); font-style: normal; font-size: 12px; }
+.m-settings { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; font-size: 15px; }
+.m-settings input, .m-settings select {
+  font: inherit; padding: 6px 10px; border: 1px solid var(--line);
+  border-radius: 8px; background: #fff; color: var(--ink);
+}
+.m-eta { color: var(--ink-soft); font-size: 14px; margin: 10px 0 0; }
+.m-today-count { color: var(--gold); font-size: 14px; margin: 0 0 10px; }
+.m-row {
+  display: flex; align-items: center; gap: 10px; padding: 9px 12px;
+  border: 1px solid var(--line); border-radius: 10px; margin: 0 0 8px;
+  background: var(--card);
+}
+.m-row.is-done { border-color: var(--gold-bright); }
+.m-row.is-done label a { color: var(--ink-soft); text-decoration: line-through; }
+.m-row input { width: 18px; height: 18px; }
+.m-row label { font-size: 17px; }
+.m-empty { color: var(--ink-soft); font-size: 15px; }
+.m-today .m-btn { margin-top: 6px; }
+.m-progress-top { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; font-size: 15px; margin: 0 0 12px; }
+.m-flame { font-size: 22px; filter: grayscale(1); opacity: .45; }
+.m-flame.lit { filter: none; opacity: 1; }
+.m-bar-wrap { height: 14px; border-radius: 999px; background: var(--line); overflow: hidden; }
+.m-bar { height: 100%; width: 0; background: linear-gradient(90deg, var(--gold-bright), var(--accent, #a3123a)); transition: width .25s ease; }
+.m-percent-line { margin: 8px 0 0; font-size: 15px; color: var(--ink-soft); }
+.m-badge-line { margin: 14px 0 8px; font-size: 15px; color: var(--ink-soft); }
+.m-badges { display: flex; flex-wrap: wrap; gap: 8px; }
+.m-badge {
+  font-size: 13px; padding: 5px 12px; border-radius: 999px;
+  border: 1px dashed var(--line); color: var(--ink-soft);
+}
+.m-badge.got { border: 1px solid var(--gold-bright); color: var(--gold); background: rgba(184, 137, 47, .1); }
+.m-verse { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; box-shadow: var(--shadow); }
+.m-verse-text { font-family: var(--serif); font-size: 21px; line-height: 1.9; margin: 0 0 6px; }
+.m-verse-ref { color: var(--gold); font-size: 14px; margin: 0 0 14px; }
+.m-quiz { border-top: 1px dashed var(--line); padding-top: 12px; }
+.m-quiz-label { font-size: 14px; color: var(--ink-soft); margin: 0 0 6px; }
+.m-quiz-text { font-family: var(--serif); font-size: 19px; margin: 0 0 12px; }
+.m-quiz-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.m-quiz-actions input {
+  font: inherit; min-width: 10em; padding: 7px 12px; border: 1px solid var(--line);
+  border-radius: 10px; background: #fff; color: var(--ink);
+}
+.m-result { font-size: 15px; margin: 10px 0 0; color: var(--ink-soft); min-height: 1.2em; }
+.m-result.ok { color: #1d6b3f; font-weight: 600; }
+.m-note ul { margin: 0; padding-inline-start: 20px; color: var(--ink-soft); font-size: 15px; }
+.m-note li { margin: 6px 0; }
+
+/* The listen button on a chapter page */
+.listen { margin: 0 0 16px; }
+.listen-button {
+  font: inherit; font-size: 15px; padding: 7px 16px; border-radius: 999px;
+  border: 1px solid var(--line); background: var(--card); color: var(--ink); cursor: pointer;
+}
+.listen-button[aria-pressed="true"] { border-color: var(--accent, #a3123a); color: var(--accent, #a3123a); }
+.listen-note { font-size: 13px; color: var(--ink-soft); margin-inline-start: 10px; }
+
+/* Night mode and text size, only where the reader asks for them */
+html.m-dark {
+  --ink: #e9edf6; --ink-soft: #a7b2c6; --paper: #111722; --card: #1a2230;
+  --line: #2a3547; --gold: #d8b26a; --gold-bright: #b8892f;
+  --shadow: none;
+}
+html.m-dark body { background: var(--paper); color: var(--ink); }
+html.m-dark .top { background: #0c1017; }
+/* The site follows the system theme; these two classes let a reader pick the
+   other one on this page, whichever way the system is set. */
+html.m-light {
+  --ink: #1b2436; --ink-soft: #4a5468; --paper: #fbf9f4; --card: #ffffff;
+  --line: #e6e0d4; --gold: #8a6418; --gold-bright: #b8892f;
+  --shadow: 0 1px 2px rgba(27, 36, 54, .06), 0 8px 24px rgba(27, 36, 54, .05);
+}
+html.m-light body { background: var(--paper); color: var(--ink); }
+html.m-light .top { background: #1b2436; }
+html.m-light a { color: #1f4b8f; }
+html.m-dark a { color: #8fb8f2; }
+html.m-dark .m-btn { border-color: #3a4760; color: #cfd8e8; }
+html.m-dark .m-btn[aria-pressed="true"] { background: var(--accent, #a3123a); color: #fff; }
+html.m-dark .m-settings input, html.m-dark .m-settings select,
+html.m-dark .m-quiz-actions input { background: #202a3b; color: var(--ink); border-color: #33405a; }
+html.m-dark .m-result.ok { color: #7fd6a1; }
+html.m-fs-1 body { font-size: 15.5px; }
+html.m-fs-3 body { font-size: 19.5px; }

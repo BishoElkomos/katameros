@@ -96,6 +96,7 @@ NAV = {
         ("/synaxarion", "السنكسار"),
         ("/agpeya", "الأجبية"),
         ("/bible", "الكتاب المقدس"),
+        ("/marathon/", "ماراثون القراءة"),
         ("/rites", "مكتبة الطقوس"),
         ("/notes", "ملاحظات"),
         ("/search", "بحث"),
@@ -166,8 +167,14 @@ def shell(
     alternate_path: str | None = None,
     json_ld: dict | None = None,
     sources: list | None = None,
+    other_language: bool = True,
 ) -> str:
-    """Wrap a page body in the shared document shell."""
+    """Wrap a page body in the shared document shell.
+
+    ``other_language`` is False for the sections that exist in Arabic only: the
+    page then says so instead of pointing a reader at a translation that is not
+    there.
+    """
     other = "en" if lang == "ar" else "ar"
     alt = alternate_path if alternate_path is not None else path
     if lang == "ar":
@@ -240,9 +247,7 @@ def shell(
 <title>{title}</title>
 <meta name="description" content="{description}"/>
 <link rel="canonical" href="{canonical}"/>
-<link rel="alternate" hreflang="ar" href="{base}{ar}"/>
-<link rel="alternate" hreflang="en" href="{base}{en}"/>
-<link rel="alternate" hreflang="x-default" href="{base}{ar}"/>
+{alternates}
 <meta property="og:type" content="article"/>
 <meta property="og:site_name" content="{site}"/>
 <meta property="og:title" content="{title}"/>
@@ -265,7 +270,7 @@ def shell(
 <header class="top">
   <a class="brand" href="{home}">{brand}</a>
   <nav aria-label="{navlabel}">{nav}</nav>
-  <a class="lang" href="{base}{alt}" hreflang="{other}" lang="{other}">{langlink}</a>
+{langlink_html}
 </header>
 <main id="main">
 {body}
@@ -301,6 +306,29 @@ def shell(
         alt=esc(alt),
         other=other,
         langlink="EN" if lang == "ar" else "عربي",
+        alternates=(
+            '<link rel="alternate" hreflang="%s" href="%s"/>\n'
+            '<link rel="alternate" hreflang="%s" href="%s"/>\n'
+            '<link rel="alternate" hreflang="x-default" href="%s"/>'
+            % (
+                lang,
+                esc(canonical),
+                other,
+                esc(base + alt),
+                # x-default is the Arabic page, the way the rest of the site does it
+                esc(base + (path if lang == "ar" else alt)),
+            )
+            if other_language
+            else '<link rel="alternate" hreflang="%s" href="%s"/>\n'
+            '<link rel="alternate" hreflang="x-default" href="%s"/>'
+            % (lang, esc(canonical), esc(base + (path if lang == "ar" else alt)))
+        ),
+        langlink_html=(
+            '  <a class="lang" href="%s" hreflang="%s" lang="%s">%s</a>'
+            % (esc(base + alt), other, other, "EN" if lang == "ar" else "عربي")
+            if other_language
+            else ""
+        ),
         body=body,
         author=AUTHOR_AR if lang == "ar" else AUTHOR_EN,
         rights=esc(base + ("/rights" if lang == "ar" else "/en/rights")),
@@ -1313,6 +1341,10 @@ def bible_chapter_page(book_id: str, number: int, lang: str, base: str) -> tuple
         nav.append('<a href="/bible/%s/%d">%s التالي ←</a>' % (item["id"], number + 1, label))
     nav.append("</nav>")
     body.append("".join(nav))
+    body.append(
+        '<div class="listen"><button type="button" id="listen" class="listen-button" '
+        'aria-pressed="false">استمع للإصحاح</button></div>'
+    )
     rendered = " ".join(
         '<span class="v"><i>%s</i> %s</span>' % (esc(digits(str(verse), lang)), esc(text))
         for verse, text in verses
@@ -2290,6 +2322,13 @@ def bible_attribution(lang: str) -> str:
 # --------------------------------------------------------------------------- #
 # site-wide files
 # --------------------------------------------------------------------------- #
+def marathon_page(lang: str, base: str) -> tuple:
+    """The reading marathon page, built by its own module."""
+    from . import marathon
+
+    return marathon.page(lang, base)
+
+
 def sitemap_xml(pairs, base: str) -> str:
     lines = [
         '<?xml version="1.0" encoding="UTF-8"?>',

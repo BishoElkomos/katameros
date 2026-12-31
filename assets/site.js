@@ -128,3 +128,71 @@
     paint(shown);
   });
 })();
+
+/* "Listen" on a chapter page: the device reads the chapter aloud.
+   No audio files and no server: the browser's own Arabic voice. */
+(function () {
+  var button = document.getElementById('listen');
+  if (!button) return;
+  if (!('speechSynthesis' in window) || !window.SpeechSynthesisUtterance) {
+    button.parentNode.parentNode.removeChild(button.parentNode);
+    return;
+  }
+  var box = document.querySelector('.bible .text');
+  if (!box) { button.parentNode.parentNode.removeChild(button.parentNode); return; }
+
+  var chunks = [];
+  var buffer = '';
+  Array.prototype.forEach.call(box.querySelectorAll('span.v'), function (span) {
+    var copy = span.cloneNode(true);
+    var number = copy.querySelector('i');
+    if (number) number.parentNode.removeChild(number);
+    var text = (copy.textContent || '').trim();
+    if (!text) return;
+    if ((buffer + ' ' + text).length > 180) {
+      if (buffer) chunks.push(buffer);
+      buffer = text;
+    } else {
+      buffer = buffer ? buffer + ' ' + text : text;
+    }
+  });
+  if (buffer) chunks.push(buffer);
+  if (!chunks.length) { button.parentNode.parentNode.removeChild(button.parentNode); return; }
+
+  var speaking = false, index = 0;
+  function paint(on) {
+    button.setAttribute('aria-pressed', on ? 'true' : 'false');
+    button.textContent = on ? 'إيقاف الاستماع' : 'استمع للإصحاح';
+  }
+  function arabicVoice() {
+    var list = window.speechSynthesis.getVoices() || [];
+    for (var i = 0; i < list.length; i++) if (/^ar/i.test(list[i].lang)) return list[i];
+    return null;
+  }
+  function next() {
+    if (index >= chunks.length) { stop(); return; }
+    var line = new SpeechSynthesisUtterance(chunks[index++]);
+    line.lang = 'ar-EG';
+    var found = arabicVoice();
+    if (found) line.voice = found;
+    line.rate = 0.95;
+    line.onend = next;
+    line.onerror = stop;
+    window.speechSynthesis.speak(line);
+  }
+  function stop() {
+    speaking = false;
+    index = 0;
+    window.speechSynthesis.cancel();
+    paint(false);
+  }
+  button.addEventListener('click', function () {
+    if (speaking) { stop(); return; }
+    speaking = true;
+    index = 0;
+    paint(true);
+    window.speechSynthesis.cancel();
+    next();
+  });
+  window.addEventListener('pagehide', stop);
+})();
