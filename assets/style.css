@@ -335,6 +335,10 @@ footer nav { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 8px; }
   color: var(--accent, #a3123a); cursor: pointer;
 }
 .done-button.is-done { background: var(--accent, #a3123a); color: #fff; }
+.progress-line { flex-basis: 100%; margin: 6px 0 0; padding-top: 8px; font-size: 15px;
+  color: var(--muted, #4b5563); border-top: 1px solid rgba(20, 36, 58, .08); }
+.progress-line b { color: var(--fg, #1f2937); font-variant-numeric: tabular-nums; }
+.done-button:disabled { opacity: .45; cursor: default; }
 .reminder { font-size: 14px; color: var(--ink-soft); display: inline-flex; gap: 6px; align-items: center; }
 .reminder select {
   font: inherit;
