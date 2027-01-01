@@ -55,42 +55,200 @@
   input.addEventListener('input', function () { if (rows) search(input.value); });
 })();
 
-/* The reading programme on a day page: a local "done" mark and a daily
-   reminder. Both live in localStorage; nothing leaves the device. */
+/* The reading programme on a day page: one progress record on the device, the
+   "done" mark, and the daily reminder. Nothing leaves the device.
+
+   The record is a single object under `katameros:progress`:
+
+     {v:1, start:"2027-01-01", name:"", y:{"2027":"<bits>"}}
+
+   Each year's bits are one bit per day of that year's programme, in the order
+   the build wrote to /progress-<year>.json. A day whose row asks for no
+   reading is in that list but can never be marked, so it is never missed and
+   never counts in the denominator. The older per-day keys
+   (`katameros:done:<date>`) are folded into the record the first time a page
+   from that year is opened, and then removed. */
 (function () {
   var box = document.querySelector('.programme-actions');
   if (!box) return;
   var date = box.getAttribute('data-date');
-  var doneKey = 'katameros:done:' + date;
+  var year = box.getAttribute('data-year') || date.slice(0, 4);
+  var index = Number(box.getAttribute('data-index'));
   var button = box.querySelector('.done-button');
-  var timeInput = box.querySelector('.reminder-time');  /* a select of the day's hours */
+  var timeInput = box.querySelector('.reminder-time');
+  var line = box.querySelector('.progress-line');
+  var arabic = (document.documentElement.lang || 'ar').indexOf('ar') === 0;
 
-  function paint() {
-    var done = localStorage.getItem(doneKey) === '1';
-    button.classList.toggle('is-done', done);
-    button.textContent = done ? 'تم ✓' : 'تم القراءة';
-    button.setAttribute('aria-pressed', done ? 'true' : 'false');
+  var KEY = 'katameros:progress';
+  var OLD = 'katameros:done:';
+  var B64 = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_';
+  var days = null;
+
+  function empty() { return {v: 1, start: '', name: '', y: {}}; }
+
+  function read() {
+    try {
+      var rec = JSON.parse(localStorage.getItem(KEY) || 'null');
+      if (!rec || rec.v !== 1 || typeof rec.y !== 'object' || !rec.y) return empty();
+      return rec;
+    } catch (e) { return empty(); }
   }
 
-  button.addEventListener('click', function () {
-    if (localStorage.getItem(doneKey) === '1') {
-      localStorage.removeItem(doneKey);
-    } else {
-      localStorage.setItem(doneKey, '1');
+  function write(rec) {
+    try { localStorage.setItem(KEY, JSON.stringify(rec)); } catch (e) {}
+  }
+
+  function decode(str, count) {
+    var out = [], buf = 0, held = 0, i, v;
+    for (i = 0; i < str.length; i++) {
+      v = B64.indexOf(str.charAt(i));
+      if (v < 0) continue;
+      buf = (buf << 6) | v; held += 6;
+      if (held >= 8) { held -= 8; out.push((buf >> held) & 255); }
     }
-    paint();
-  });
+    while (out.length < count) out.push(0);
+    return out;
+  }
+
+  function encode(bytes, count) {
+    var out = '', buf = 0, held = 0, i;
+    for (i = 0; i < count; i++) {
+      buf = (buf << 8) | (bytes[i] || 0); held += 8;
+      while (held >= 6) { held -= 6; out += B64.charAt((buf >> held) & 63); }
+    }
+    if (held > 0) out += B64.charAt((buf << (6 - held)) & 63);
+    return out;
+  }
+
+  function yearBytes(rec) {
+    var need = Math.ceil((days ? days.length : 366) / 8);
+    return decode((rec.y && rec.y[year]) || '', need);
+  }
+
+  function isDone(rec, at) {
+    if (at < 0) return false;
+    var bytes = yearBytes(rec);
+    return ((bytes[at >> 3] >> (at & 7)) & 1) === 1;
+  }
+
+  function setDone(rec, at, on) {
+    if (at < 0) return;
+    var bytes = yearBytes(rec);
+    var i = at >> 3, mask = 1 << (at & 7);
+    bytes[i] = on ? (bytes[i] | mask) : (bytes[i] & ~mask);
+    rec.y = rec.y || {};
+    rec.y[year] = encode(bytes, bytes.length);
+  }
+
+  function hasReading(at) {
+    return !days || !days[at] ? true : !!days[at].h;
+  }
+
+  /* Older pages wrote one key per day. Fold the ones from this year into the
+     record, so a reader who used the button before keeps every mark. */
+  function migrate(rec) {
+    if (!days) return 0;
+    var moved = 0, i, key, at;
+    var stale = [];
+    for (i = 0; i < localStorage.length; i++) {
+      key = localStorage.key(i);
+      if (key && key.indexOf(OLD) === 0) stale.push(key);
+    }
+    for (i = 0; i < stale.length; i++) {
+      at = indexOfDate(stale[i].slice(OLD.length));
+      if (at >= 0 && hasReading(at)) { setDone(rec, at, true); moved++; }
+      if (at >= 0) localStorage.removeItem(stale[i]);
+    }
+    return moved;
+  }
+
+  function indexOfDate(iso) {
+    if (!days) return -1;
+    for (var i = 0; i < days.length; i++) if (days[i].d === iso) return i;
+    return -1;
+  }
+
+  function digits(n) {
+    var text = String(n);
+    if (!arabic) return text;
+    return text.replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'.charAt(Number(d)); });
+  }
+
+  function count(rec) {
+    if (!days) return null;
+    var start = rec.start || '';
+    var total = 0, read_ = 0, i;
+    for (i = 0; i < days.length; i++) {
+      if (!days[i].h) continue;
+      if (start && days[i].d < start) continue;
+      total++;
+      if (isDone(rec, i)) read_++;
+    }
+    return {total: total, read: read_};
+  }
+
+  function paint() {
+    var rec = read();
+    var done = isDone(rec, index);
+    if (button) {
+      button.classList.toggle('is-done', done);
+      button.textContent = done
+        ? (arabic ? 'تم ✓' : 'Done ✓')
+        : (arabic ? 'تم القراءة' : 'Mark as read');
+      button.setAttribute('aria-pressed', done ? 'true' : 'false');
+      button.disabled = !hasReading(index);
+    }
+    if (!line) return;
+    var tally = count(rec);
+    if (!tally) { line.textContent = ''; return; }
+    if (!hasReading(index)) {
+      line.textContent = arabic
+        ? 'النهارده مافيش قراءة في البرنامج.'
+        : 'The programme asks for no reading today.';
+      return;
+    }
+    if (!tally.total) { line.textContent = ''; return; }
+    var percent = Math.round(tally.read / tally.total * 100);
+    line.innerHTML = arabic
+      ? 'قرأت <b>' + digits(tally.read) + '</b> من <b>' + digits(tally.total) + '</b> يومًا · ' + digits(percent) + '٪'
+      : 'Read <b>' + digits(tally.read) + '</b> of <b>' + digits(tally.total) + '</b> days · ' + digits(percent) + '%';
+  }
+
+  if (button) {
+    button.addEventListener('click', function () {
+      var rec = read();
+      var done = isDone(rec, index);
+      setDone(rec, index, !done);
+      if (!done && !rec.start) rec.start = date;
+      write(rec);
+      paint();
+    });
+  }
 
   var saved = localStorage.getItem('katameros:reminder');
-  if (saved) timeInput.value = saved;
-  timeInput.addEventListener('change', function () {
-    localStorage.setItem('katameros:reminder', timeInput.value);
-    if (window.Notification && Notification.permission === 'default') {
-      Notification.requestPermission();
-    }
-  });
+  if (saved && timeInput) timeInput.value = saved;
+  if (timeInput) {
+    timeInput.addEventListener('change', function () {
+      localStorage.setItem('katameros:reminder', timeInput.value);
+      if (window.Notification && Notification.permission === 'default') {
+        Notification.requestPermission();
+      }
+    });
+  }
 
   paint();
+
+  if (window.fetch) {
+    fetch('/progress-' + year + '.json', {cache: 'force-cache'})
+      .then(function (response) { return response.json(); })
+      .then(function (data) {
+        days = data && data.days ? data.days : null;
+        var rec = read();
+        if (migrate(rec)) write(rec);
+        paint();
+      })
+      .catch(function () {});
+  }
 
   if (!window.Notification || Notification.permission !== 'granted') return;
   var parts = (localStorage.getItem('katameros:reminder') || '17:00').split(':');
@@ -100,7 +258,7 @@
   var wait = target - now;
   if (wait <= 0 || wait > 12 * 60 * 60 * 1000) return;
   setTimeout(function () {
-    if (localStorage.getItem(doneKey) === '1') return;
+    if (isDone(read(), index)) return;
     new Notification('برنامج القراءة', { body: 'قراءة النهارده مستنياك', icon: '/icon-192.png' });
   }, wait);
 })();
