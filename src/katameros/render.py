@@ -1617,6 +1617,11 @@ def notes_page(lang: str, base: str, first=None, last=None) -> tuple[str, str]:
     there.
     """
     arabic = lang == "ar"
+    # الأرقام من البيانات نفسها — مش نسخة مكتوبة بإيد بتتقادم لما DISPUTED يتغير.
+    disputed_days = len(disputed.DISPUTED)
+    # السنة القبطية ١٧٤٣ اللي المقارنة اتعملت عليها: ١١ سبتمبر ٢٠٢٦ → ١١ سبتمبر ٢٠٢٧.
+    compared_days = (_dt.date(2027, 9, 11) - _dt.date(2026, 9, 11)).days
+    agreed_days = compared_days - disputed_days
 
     def day_link(day: _dt.date) -> str:
         if first is not None and last is not None and not (first <= day <= last):
@@ -1661,16 +1666,16 @@ def notes_page(lang: str, base: str, first=None, last=None) -> tuple[str, str]:
         ]
         days_head = "أيام المصادر بتختلف عليها"
         days_lede = (
-            "قبل النشر قارنّا القراءات بمصادر مستقلة: ٣١٧ يوم من ٣٦٦ اتفقوا في كل القراءات، "
-            "و٤٩ يوم فيهم خلاف. تلاتة منهم الخلاف في مجموعة القراءات كلها، والباقي فرق آية "
+            "قبل النشر قارنّا القراءات بمصادر مستقلة: %s يوم من %s اتفقوا في كل القراءات، "
+            "و%s يوم فيهم خلاف. تلاتة منهم الخلاف في مجموعة القراءات كلها، والباقي فرق آية "
             "واحدة في أول القراءة أو آخرها. نصوص القراءات من بيانات katameros-api، "
             "وقواعد اختيار قراءة اليوم هي نفس قواعد التطبيق اللي البيانات جاية منه."
-        )
+        ) % (digits(agreed_days, "ar"), digits(compared_days, "ar"), digits(disputed_days, "ar"))
         days_note = (
-            "الورقة الكاملة بالـ٤٩ يوم، النسختين جنب بعض، بتتراجع على القطمارس المطبوع، "
+            "الورقة الكاملة بالـ%s يوم، النسختين جنب بعض، بتتراجع على القطمارس المطبوع، "
             "وهتتضاف هنا في جدول لوحده أول ما تخلص المراجعة. "
             "ولو يوم عندك مختلف مع كتاب كنيستك، ابعته وهنراجعه."
-        )
+        ) % digits(disputed_days, "ar")
         corr_head = "تصحيحات في نص الكتاب المقدس"
         corr_lede = (
             "النص المنشور هو النسخة المشكولة اللي وصلت من المالك. اللي اتغيّر فيه أربع مواضع، "
@@ -1686,9 +1691,9 @@ def notes_page(lang: str, base: str, first=None, last=None) -> tuple[str, str]:
         )
         review_labels = ("اليوم", "عندنا زيادة", "عندهم زيادة")
         review_note = (
-            "٧١ يوم من ٣٦٥. اللي يتحسم بعد المراجعة يتشال من الجدول ده، ويتحوّل لملاحظة على "
+            "%s يوم من %s. اللي يتحسم بعد المراجعة يتشال من الجدول ده، ويتحوّل لملاحظة على "
             "صفحة اليوم نفسه."
-        )
+        ) % (digits(disputed_days, "ar"), digits(compared_days, "ar"))
         bright_head = "سبت النور: نطاق مختلف"
         bright_text = (
             "في ٢٣ برمودة ١٧٤٣ (١ مايو ٢٠٢٧) عندنا ست قراءات: ١ كورنثوس ١٥: ١-٢٢، "
@@ -1747,18 +1752,18 @@ def notes_page(lang: str, base: str, first=None, last=None) -> tuple[str, str]:
         ]
         days_head = "Days the sources disagree on"
         days_lede = (
-            "Before publishing, the readings were compared with independent sources: 317 of "
-            "366 days agreed in every reading, and 49 differed. Three of those differ in the "
+            "Before publishing, the readings were compared with independent sources: %d of "
+            "%d days agreed in every reading, and %d differed. Three of those differ in the "
             "whole set of readings; the rest differ by one verse at the start or the end of a "
             "reading. The reading texts come from the katameros-api data, and the rules that "
             "choose a day's readings are the ones the application behind that data uses."
-        )
+        ) % (agreed_days, compared_days, disputed_days)
         days_note = (
-            "The full sheet of the 49 days, both versions side by side, is being checked "
+            "The full sheet of the %d days, both versions side by side, is being checked "
             "against the printed Katameros and will be added here as its own table once that "
             "review is done. If a day here differs from your church's book, send it and it will "
             "be reviewed."
-        )
+        ) % disputed_days
         corr_head = "Corrections to the Bible text"
         corr_lede = (
             "The published text is the diacritised edition supplied by the owner. Four places "
