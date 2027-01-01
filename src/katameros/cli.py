@@ -19,7 +19,7 @@ import shutil
 import sys
 import time
 
-from . import calendar as cal
+from . import calendar as cal, progress
 from . import render
 from .lectionary import day_title, readings_for_day
 from .readings import Snapshot
@@ -209,6 +209,12 @@ def build(args) -> int:
                 + (agpeya_search_rows() if lang == "ar" else []),
             ),
         )
+
+    # The progress record's day list: one small file per programme year, so a
+    # day page can map its own date to a bit without carrying the programme.
+    for year in progress.years():
+        _write_file(out, "progress-%d.json" % year, progress.payload(year))
+        count += 1
 
 
     # The reading marathon: one Arabic page, its own script, nothing to log in to.

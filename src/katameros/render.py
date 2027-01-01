@@ -25,7 +25,7 @@ import json
 import os
 import re
 
-from . import agpeya as agp
+from . import agpeya as agp, progress
 from . import rites as rit
 from . import bible as bib
 from . import calendar as cal
@@ -601,7 +601,8 @@ def day_page(
                 )
             body.append("</ul>")
         body.append(
-            '<div class="programme-actions" data-date="%s">' % day.isoformat()
+            '<div class="programme-actions" data-date="%s" data-year="%d" data-index="%d">'
+            % (day.isoformat(), day.year, progress.index_of(day))
         )
         body.append(
             '<button type="button" class="done-button">%s</button>'
@@ -611,6 +612,7 @@ def day_page(
             "تذكير يومي" if lang == "ar" else "Daily reminder",
             reminder_select(lang),
         ))
+        body.append('<p class="progress-line" aria-live="polite"></p>')
         body.append("</div>")
         body.append("</section>")
 
